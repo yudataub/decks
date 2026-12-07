@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: מוזיאון מגדל דוד - סיפורה של ירושלים – מוזיאון מגדל דוד המחודש שואף לספר את סיפורה המקיף של ירושלים באמצעות תערוכות אינטראקטיביות, ממצאים ארכיאולוגיים וסיורים ייחודיים, המטפחים אהבה וידע על…"><title>מוזיאון מגדל דוד - סיפורה של ירושלים</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>מוזיאון מגדל דוד - סיפורה של ירושלים</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="מוזיאון מגדל דוד - סיפורה של ירושלים">
-<meta property="og:description" content="מצגת: מוזיאון מגדל דוד - סיפורה של ירושלים – מוזיאון מגדל דוד המחודש שואף לספר את סיפורה המקיף של ירושלים באמצעות תערוכות אינטראקטיביות, ממצאים ארכיאולוגיים וסיורים ייחודיים, המטפחים אהבה וידע על…">
+<meta property="og:description" content="מוזיאון מגדל דוד - סיפורה של ירושלים">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-timmg3izz3nno1m.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,57 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/timmg3izz3nno1m.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">מוזיאון מגדל דוד - סיפורה של ירושלים</h2><div class="fit"><p class="txt p">מוזיאון מגדל דוד המחודש שואף לספר את סיפורה המקיף של ירושלים באמצעות תערוכות אינטראקטיביות, ממצאים ארכיאולוגיים וסיורים ייחודיים, המטפחים אהבה וידע על העיר.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/7ciCntOBBos7o6OkIjGup.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">סיור &quot;עיר מקדש וגעגוע&quot;</h2><div class="fit"><p class="txt p">סיור זה בוחן את הקשר המיוחד בין ירושלים לעם היהודי מימי המקרא ועד ימינו, ומבקש להבין את השפעת חורבן ירושלים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">נושאי הסיור</h2><div class="fit"><p class="txt sub">קדושת העיר</p><p class="txt sub">משמעות המטבעות</p><p class="txt sub">הקשר למקדש</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">אמצעי המחשה בסיור</h2><div class="fit"><p class="txt sub">דגמים</p><p class="txt sub">מיצגים</p><p class="txt sub">שרידים ארכיאולוגיים</p><p class="txt sub">תצפית פנורמית</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">קהל היעד לסיור</h2><div class="fit"><p class="txt p">הסיור מיועד בעיקר למבוגרים, אך מספק הקשר חשוב למשפחות המתעניינות בנרטיב ההיסטורי הרחב יותר.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/IBrEAyygJIjPKDGrhCa2T.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">פעילויות ממוקדות משפחה</h2><div class="fit"><p class="txt p">המוזיאון מציע מגוון פעילויות מותאמות לילדים ומשפחות</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;שומרי המצודה&quot;</h2><div class="fit"><p class="txt p">פעילות חווייתית לילדי גן וכיתה א', בה הם לומדים על בית המקדש, מגלים סודות במצודה, משחקים ונוגעים בחפצים עתיקים.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/w2VmfKbkka8Fn1A6Mhn30.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מה כוללת הפעילות &quot;שומרי המצודה&quot;?</h2><div class="fit"><p class="txt sub">למידה על בית המקדש</p><p class="txt sub">גילוי סודות במצודה</p><p class="txt sub">משחקים חווייתיים</p><p class="txt sub">מגע עם חפצים עתיקים</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">&quot;כל ישראל חברים&quot;</h2><div class="fit"><p class="txt p">סיור מודרך וחווייתי לכיתות ב'-ג', המתמקד בתפקידה של ירושלים באיחוד העם היהודי וחשיבות בתי המקדש.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מה כולל הסיור &quot;כל ישראל חברים&quot;?</h2><div class="fit"><p class="txt sub">ביקור במוזיאון</p><p class="txt sub">פעילות יצירה</p><p class="txt sub">משחקים חינוכיים</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;הרפתקה במבצר הזמן&quot;</h2><div class="fit"><p class="txt p">משחק בריחה ברחבי המצודה, המשלב חידות ומשימות לכל המשפחה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/fubC_UoAL2xjTI5XXvXRf.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">&quot;ירושלים של משחק&quot;</h2><div class="fit"><p class="txt p">פעילות קבוצתית הכוללת חידות ומשימות על ירושלים.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">מופעי לילה אור-קוליים</h2><div class="fit"><p class="txt p">"מופע המלך דוד" ו"החיזיון הלילי" מקרינים נרטיבים מרהיבים של אור וצליל על קירות המצודה העתיקים.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/yu9ZgoDx3h30DoW0LG22X.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">סיפורה של ירושלים</h2><div class="fit"><p class="txt p">המופעים מספרים את סיפורה הכובש של ירושלים לאורך ההיסטוריה.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">פרטים מעשיים</h2><div class="fit"><p class="txt p">מידע חשוב למבקרים במוזיאון מגדל דוד</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">מיקום</h2><div class="fit"><p class="txt p">סמוך לשער יפו, ירושלים.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Z2Pwc-Vpte3ZYwgWtClw_.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">יצירת קשר</h2><div class="fit"><p class="txt p">טלפון: 02-6265333</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">שעות פתיחה</h2><div class="fit"><p class="txt sub">א&#x27;: 12:00-18:00</p><p class="txt sub">ב&#x27;, ד&#x27;, ה&#x27;: 9:00-18:00</p><p class="txt sub">ג&#x27;: 9:00-20:00</p><p class="txt sub">ו&#x27;, שבת: 9:00-15:00</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מחירים</h2><div class="fit"><p class="txt p">דמי כניסה למוזיאון. לפעילויות ספציפיות עשויות להיות עלויות נוספות.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הטבה לתושבי ירושלים</h2><div class="fit"><p class="txt p">תושבי ירושלים (ילדים ונוער) נכנסים חינם בשנת 2025.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הזמנה מראש</h2><div class="fit"><p class="txt p">מומלץ להזמין מקום מראש לפעילויות ולמופעים ספציפיים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">משוב מבקרים</h2><div class="fit"><p class="txt p">המבקרים משבחים בדרך כלל את האופי המרתק של המופעים והפעילויות האינטראקטיביות לילדים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הבנות מרכזיות</h2><div class="fit"><p class="txt p">מוזיאון מגדל דוד מתאים את תכניו הקשורים למקדש לקבוצות גיל ספציפיות מאוד.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">התאמה לגילאים</h2><div class="fit"><p class="txt sub">גן-כיתה א&#x27;</p><p class="txt sub">כיתות ב&#x27;-ג&#x27;</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הבנה פדגוגית</h2><div class="fit"><p class="txt p">התאמה זו משקפת הבנה עמוקה של ההבדלים הפדגוגיים הנדרשים כדי ללמד נרטיבים היסטוריים ודתיים מורכבים לילדים צעירים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">יתרונות הגישה המותאמת</h2><div class="fit"><p class="txt p">גישה מפורטת זו מבטיחה שהתוכן לא רק נגיש, אלא גם בעל השפעה מרבית ומובן לכל שלב התפתחותי, ובכך מטפח למידה וחיבור אמיתיים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">שיטות למידה חדשניות</h2><div class="fit"><p class="txt p">השימוש של המוזיאון בחיפוש מטמונים, משחקי בריחה ופעילויות מבוססות חידות מדגים הבנה כי משחק ותחרות ידידותית יכולים לשפר משמעותית את הלמידה והשימור, במיוחד עבור ילדים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">דוגמאות לפעילויות חווייתיות</h2><div class="fit"><p class="txt sub">סודות המצודה – פעילות חפש את המטמון</p><p class="txt sub">הרפתקה במבצר הזמן</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">למידה חווייתית</h2><div class="fit"><p class="txt p">פעילויות אלו הופכות את הלימוד על ירושלים והמקדש למהנה ואינטראקטיבי, ומענה ישיר לדרישה ל"למידה חווייתית".</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">חשיבות הקשר לירושלים</h2><div class="fit"><p class="txt p">המוזיאון מדגיש את הקשר המיוחד בין ירושלים לעם היהודי לאורך ההיסטוריה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/mYY5m2vp0Lmt_yZyZNYp1.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מימי המקרא ועד ימינו</h2><div class="fit"><p class="txt p">הסיורים והפעילויות מציגים את התפתחות הקשר לירושלים מתקופת המקרא ועד לימינו.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">השפעת חורבן ירושלים</h2><div class="fit"><p class="txt p">המוזיאון מעמיק בהבנת ההשפעה של חורבן ירושלים על העם היהודי לאורך הדורות.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">קדושת העיר</h2><div class="fit"><p class="txt p">אחד הנושאים המרכזיים בסיורים הוא הבנת משמעות קדושתה של ירושלים.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">משמעות המטבעות</h2><div class="fit"><p class="txt p">המוזיאון מציג מטבעות עתיקים ומסביר את משמעותם ההיסטורית והתרבותית.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Rw1YKgwkSBx2k0qWHlVzf.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הקשר למקדש</h2><div class="fit"><p class="txt p">הפעילויות השונות מדגישות את חשיבות בית המקדש בהיסטוריה היהודית.</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/timmg3izz3nno1m" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='lazy'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 מוזיאון מגדל דוד - סיפורה של ירושלים</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "jgeUlqjO/YQ7frJc8TDtTw==", "i": "LWRyNkbE4/bOd/SH", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

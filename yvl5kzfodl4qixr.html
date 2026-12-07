@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: המים השואגים והלב הרואה כל — רבי פנחס בן יאיר – סיפור על נס, מסע, ועיניים פקוחות לראות את כולם רבי פנחס בן יאיר היה חכם גדול ועדין-לב, שהיה ידוע בכך שעשה ניסים ובמסירותו לכל אדם — גדול כקטן, ידוע כז…"><title>המים השואגים והלב הרואה כל — רבי פנחס בן יאיר</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>המים השואגים והלב הרואה כל — רבי פנחס בן יאיר</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="המים השואגים והלב הרואה כל — רבי פנחס בן יאיר">
-<meta property="og:description" content="מצגת: המים השואגים והלב הרואה כל — רבי פנחס בן יאיר – סיפור על נס, מסע, ועיניים פקוחות לראות את כולם רבי פנחס בן יאיר היה חכם גדול ועדין-לב, שהיה ידוע בכך שעשה ניסים ובמסירותו לכל אדם — גדול כקטן, ידוע כז…">
+<meta property="og:description" content="המים השואגים והלב הרואה כל — רבי פנחס בן יאיר">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-yvl5kzfodl4qixr.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,58 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/yvl5kzfodl4qixr.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">הַמַּיִם הַשּׁוֹאֲגִים וְהַלֵּב הָרוֹאֶה כֹּל</h2><div class="fit"><p class="txt p">סיפור על נס, מסע, ועיניים פקוחות לראות את כולם</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/wnme7B5xC22TJXOuYqeKT.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מי היה רבי פנחס בן יאיר?</h2><div class="fit"><p class="txt p">רבי פנחס בן יאיר היה חכם גדול ועדין-לב, שהיה ידוע בכך שעשה ניסים ובמסירותו לכל אדם — גדול כקטן, ידוע כזר.</p><p class="txt p">יום אחד יצא למסע חשוב מאוד: לפדות יהודים שנשבו ולהביאם הביתה בשלום.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/MI7McBG86rAAP-OP5nZ6o.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הנהר שחסם את הדרך</h2><div class="fit"><p class="txt p">בדרכו נתקל רבי פנחס בן יאיר בנהר <b>גינאי</b> — נהר גועש וסוחף שחסם לפניו את הדרך.</p><p class="txt p">רבי פנחס פנה אל הנהר ואמר לו: "גינאי, בקע מימיך ואעבור!"</p><p class="txt p">הנהר "ענה" לו: "אתה הולך לעשות רצון בוראך — וגם אני זורם ועושה רצון בוראי! מדוע אני צריך לפנות לך?"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/qZd4JysVfhD8FZnGVfrmk.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הנהר נבקע!</h2><div class="fit"><p class="txt p">רבי פנחס לא וויתר. הוא גזר על הנהר — ומיד, כמו קריעת ים סוף, נבקעו המים לשני צדדים ופרש לפניו שביל יבש.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/beEwFq5T3YTpAAuxUONAi.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הלב שרואה מעבר למשימה</h2><div class="fit"><p class="txt p">רבי פנחס יכול היה למהר לעבור ולהמשיך במסע הפדיון — אך עצר.</p><p class="txt p">הוא הבחין ביהודי פשוט שעמד מן הצד, ושק <b>חיטים לפסח</b> על גבו, ופחד לחצות את הנהר.</p><p class="txt p">אפילו בתוך משימה גדולה — הוא ראה את האדם הקטן שלידו.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/tYOkU2Qp5-0VPDNIuQuZJ.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">גם הזר מגיע לחסד</h2><div class="fit"><p class="txt p">כשהנהר נבקע שוב עבור היהודי עם החיטים, הבחין רבי פנחס שסוחר נכרי שהתלווה אליהם <b>נשאר לבד בעבר השני</b> — מבוהל ומפוחד.</p><p class="txt p">רבי פנחס ביקש מהנהר לפנות דרך גם עבורו.</p><p class="txt p">מדוע? "שלא יאמרו: כך יהודים מתנהגים למי שמתלווה אליהם!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ehqgI04z7A_v0Obxr6bHx.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">שלושה עברו בשלום</h2><div class="fit"><p class="txt sub">רבי פנחס</p><p class="txt p">שלוחה גדולה לפדיון שבויים</p><p class="txt sub">היהודי עם החיטים</p><p class="txt p">מכין לפסח, חסר ביטחון</p><p class="txt sub">הסוחר הנכרי</p><p class="txt p">זר שנלווה לדרך</p><p class="txt p">רק לאחר שכולם — כל אחד מהשלושה — עברו את הנהר בשלום, המשיך רבי פנחס בן יאיר לשחרר את השבויים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מה לומדים מהנהר?</h2><div class="fit"><p class="txt sub">הנהר וטענתו</p><p class="txt p">גם הנהר עושה את רצון ה׳</p><p class="txt sub">השיעור של ר׳ פנחס</p><p class="txt p">צדקה ומצילה קודמות לכל</p><p class="txt p">הנהר לימד אותנו שיש ערך בכל מה שנברא — אך כשמדובר בהצלת אדם, זה בא ראשון.</p><p class="txt sub">גם הנהר עושה רצון ה&#x27;</p><p class="txt p">כל בריאה יש לה תפקיד וחשיבות.</p><p class="txt sub">אבל אדם קודם</p><p class="txt p">עזרה לאדם — תמיד קודמת.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">מה אנחנו לומדים?</h2><div class="fit"><p class="txt p">גם כשאנחנו עסוקים במשהו חשוב — שיעורים, משחק, מטלה — אפשר <b>לפקוח עיניים</b> ולראות מי צריך עזרה לידנו.</p><p class="txt p">לא רק חבר קרוב — גם מי שאנחנו פחות מכירים.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/nuGE0txmkcANfmJdxUMzj.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">לב פקוח — מה זה אומר?</h2><div class="fit"><p class="txt sub">לראות</p><p class="txt p">לשים לב למה שקורה סביבנו, ולא רק למה שלפנינו.</p><p class="txt sub">להרגיש</p><p class="txt p">לחוש שאדם אחר מפחד, לבד, או זקוק לעזרה.</p><p class="txt sub">לפעול</p><p class="txt p">לא להמשיך הלאה — אלא לעצור ולהושיט יד.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">בואו נחשוב יחד 🤔</h2><div class="fit"><p class="txt sub">מתי אתם &quot;עסוקים מדי&quot;?</p><p class="txt p">תחשבו על רגע שהייתם בתוך משהו חשוב — מה קרה סביבכם שאולי פספסתם?</p><p class="txt sub">מי הזקוק לעזרה לידכם?</p><p class="txt p">בכיתה, בבית, בחצר — מי עלול להיות כמו הסוחר הנכרי, לבד ומחוץ לעניין?</p><p class="txt sub">מה אתם יכולים לעשות?</p><p class="txt p">דבר קטן אחד שתעשו השבוע — לראות מישהו ולעזור לו.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">הַלֵּב הָרוֹאֶה כֹּל</h2><div class="fit"><p class="txt p">רבי פנחס בן יאיר לימד אותנו: <b>אדם גדול באמת</b> לא רק עושה דברים גדולים — הוא גם רואה את הקטן, את הזר, את המפחד.</p><p class="txt p">גם אנחנו יכולים להיות כאלה — עם לב פקוח ועיניים שרואות הכול.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/38CPe65Y30HhFMpcKhEc0.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/yvl5kzfodl4qixr" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 המים השואגים והלב הרואה כל — רבי פנחס בן יאיר</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "cKurNMFsy5aclMYdDJWTVQ==", "i": "XkymkSTtJDrciOXZ", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: רשימת המצגות - להודיה אחרי הלידה – סדרת שיעורים מרתקת על חשיבות ההודיה לאחר לידת תינוק גילוי עומק ההודיה מתוך מקורות היהדות - הארה רוחנית על נס הלידה Last edited about 2 months ago Gamm…"><title>רשימת המצגות - להודיה אחרי הלידה</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>רשימת המצגות - להודיה אחרי הלידה</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="רשימת המצגות - להודיה אחרי הלידה">
-<meta property="og:description" content="מצגת: רשימת המצגות - להודיה אחרי הלידה – סדרת שיעורים מרתקת על חשיבות ההודיה לאחר לידת תינוק גילוי עומק ההודיה מתוך מקורות היהדות - הארה רוחנית על נס הלידה Last edited about 2 months ago Gamm…">
+<meta property="og:description" content="רשימת המצגות - להודיה אחרי הלידה">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-hjbdczs7z92u6r9.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,57 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/hjbdczs7z92u6r9.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">רשימת המצגות - להודיה אחרי הלידה</h2><div class="fit"><p class="txt p">סדרת שיעורים מרתקת על חשיבות ההודיה לאחר לידת תינוק</p><p class="txt p">גילוי עומק ההודיה מתוך מקורות היהדות - הארה רוחנית על נס הלידה</p><p class="txt p">Last edited about 2 months ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/o7nVY-yXkYCL10OUcbDsn.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">חסדי ה&#x27; בלידה</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">חסדי ה׳ בלידה - פלאי יצירת אדם</p><p class="txt p">הודו לה׳ כי טוב, כי לעולם חסדו! במצגת זו נתבונן יחד בפלאי הבריאה ובחסדי ה׳ הנפלאים בתהליך הלידה והיצירה.  כל תינוק הוא עולם ומלואו, נס מופלא שמעיד על אהבתו האינסופית של הבורא אלינו. בואו נתבונן יחד בנפלאות הבריאה ונודה מעומק הלב.</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/cca26a105fca42cabffee278154eadf4/original/TpXuhfuuWV4ydiG14rU76IO5RGE.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">ברכת שהחיינו והטוב והמטיב לאחר הלידה</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">שער הלידה: מעלתה של ברכת שהחיינו על הולדת הילדים</p><p class="txt p">ברוכים הבאים לשער הלידה, בו נעסוק בחשיבותה הרבה של ההודיה לבורא עולם בעת הזכות הגדולה שניתנת לנו בהולדת ילדים. בהרצאה זו נלמד יחד על ברכות השהחיינו והטוב והמטיב, על משמעותן העמוקה ועל החובה המוטלת עלינו להודות לקב"ה על המתנה הנפלאה של הבאת חיים חדשים לעולם.  יחד נבחן את ההלכות המעשיות, נעמיק בהבנת ה</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/12d43f65affb45928e96b73610a0c8a1/original/bQGQjakXDZPhFUsrY7nQl5ai5fA.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">מעלת וחשיבות ואופן ההודיה לאחר הלידה</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">ברכת התודה - הודיה להשם אחרי הלידה</p><p class="txt p">בעזרת השם, נעורר את לבבנו להודות ולהלל לבורא עולם על חסדו הגדול בפקידת היולדת ובהולדת תינוק למזל טוב.</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/ee54c71a3d3f4f0690c749316648f319/original/9rVyGs_ABHRwPrtTjrtKjsgS1jI.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">נשמת כל חי - מבואר</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">נשמת כל חי מבואר- מהרב הרבסט</p><p class="txt p">על השבח הקדוש  נשמת כל חי</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/29b020bdec4e415a97c898e3587d8e0d/original/jB-1CQdtjLhVn0Fr1Z1OfSB69cE.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">חסדי ה&#x27; בלידה המבוארים במדרש - בצורה קלה ומרתק</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">חסדי היצירה: מסע אל פלאי הלידה - א</p><p class="txt p">שלום לכולם וברוכים הבאים. אנחנו נכנסים היום לעומק של דברים. אנחנו ממש נצלול למקורות שלנו, בעיקר למדרש רבא על פרשת תזריע.  המטרה היא לנסות ולהבין יחד את החסדים, את כל הטוב שהבורא יתברך נותן לנו בתהליך הזה של יצירת האדם, של הלידה. איך חז"ל קוראים לנו להתבונן בזה?</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/6f1007ff58664e448845aac52107efcf/original/29Z75jawPSVyG7mTWiLGdKc_l_8.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">חסדי ה&#x27; ביצירה - ממדרש תנחומא - בשפה מרתקת</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">מדרש תנחומא: יצירת האדם כעולם קטן</p><p class="txt p">אז בואו נצלול ישר לעניין. היום אנחנו מסתכלים על מקור עתיק ומפעים ממדרש תנחומה. הוא מתאר את יצירת האדם, מה שנקרא עולם קטן, במקביל לבריאת העולם הגדול. אנסה לחשוף יחד את הפלאים, אולי את החסדים המיוחדים שהשם טמן בתהליך הזה. זה מפרשת פקודי, נכון?  מדרש תנחומא יצירת האדם כעולם קטן</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/fb5b26aaee924295b5e449f3409aa15b/original/OTQ7-ZASOjf8psh4Z2Zp5-jKqA8.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">נשמת כל חי מבואר</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">נשמת כל חי - מבואר הרב הרבסט</p><p class="txt p">גלו איתנו את הפלא שבכל רגע ורגע. "נשמת כל חי" - תפילת הודיה שתעורר בכם רגשות של אהבה עמוקה לבורא</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/dd09bbd440b24bd486fe4130d62f23f5/original/InURGWCsNy1LbDJBzaQEs2txCJM.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">נשמת כל חי: שירת הנשמה</p><p class="txt p">בתפילת נשמת כל חי מתעוררת הנשמה להלל ולהודות לבורא עולם מתוך עומק הלב והנפש</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/fc200a34ad5f46faa2f1d62f207b3e6c/original/dr9SRwU55rMzL0OOr67euD3x_MI.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">מזמור לתודה</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">אמירת מזמור לתודה בעת שמחה</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/8c66c453d758422b9cf2bb0eb7307700/original/o_vGRRAPXf4YV8ARIiJTaDKWz90.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">מעלת בשורות טובות</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">כוחה הרוחני של השמחה ובשורות טובות</p><p class="txt p">שלום לכולם וברוכים הבאים. א היום אנחנו באמת יוצאים למסע כזה, צוללים לתוך כמה מקורות מרתקים שקיבלנו. כן, מקורות שמנסים לפענח משהו די עמוק, נכון? את הכוח הרוחני הזה שנמצא בשמחה ובמיוחד אולי בפעולה הזאת של א לספר בשורה טובה, איך שזה נדפס במסורת היהודית. ויש לנו פה באמת חומר מגוון. יש קטעים מטעמי המנהגי</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/f8dcb873a51e4475899b9cef5e334e86/original/ZRyyERkGV-NmLlmXn679W-uBYtE.jpg" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">הטוב והמטיב בהולדת נכד</h2><div class="fit"><p class="txt p">Gamma embed</p><p class="txt p">בשמחה ובהודיה - ברכת הטוב והמטיב בלידת נכד</p><p class="txt p">ברוכים הבאים לשיעור מיוחד זה העוסק בנושא מרגש - ברכת הטוב והמטיב בלידת נכד. כאשר זוכה אדם לראות דור שלישי, לבו מתמלא שמחה עצומה והכרת הטוב לבורא עולם.  בשיעור זה נעמיק בשאלה האם ניתן לברך ברכת הטוב והמטיב על שמחה רגשית שאינה כרוכה בהנאה גשמית, ננתח את דעות הפוסקים, ונבחן את הקושיה המעניינת העולה מדב</p></div></div><div class="pic"><img src="https://assets.api.gamma.app/2u4dd0h6zyv5ciz/screenshots/l84s1hpjg1kvkav/i4yieun02mxaywb/slide/DhTL5vV7tWLuZOUwRq2nb-uRSKc" alt="" loading="lazy"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/hjbdczs7z92u6r9" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='lazy'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 רשימת המצגות - להודיה אחרי הלידה</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "MhF+Ux6aOfaLHkzWu08g2A==", "i": "qbIx2vm21Lz+s+in", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

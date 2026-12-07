@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: למוד פרקי אבות עם חברות – כבוד וחברות בכתה גלי איך לשלב למוד משניות מפרקי אבות עם יחסים טובים בין חברות! תלמדי על כבוד, עלבונות, ואיך להיות חברה טובה. נתחיל בהגדרה פשוטה: עלבון…"><title>למוד פרקי אבות עם חברות</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>למוד פרקי אבות עם חברות</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="למוד פרקי אבות עם חברות">
-<meta property="og:description" content="מצגת: למוד פרקי אבות עם חברות – כבוד וחברות בכתה גלי איך לשלב למוד משניות מפרקי אבות עם יחסים טובים בין חברות! תלמדי על כבוד, עלבונות, ואיך להיות חברה טובה. נתחיל בהגדרה פשוטה: עלבון…">
+<meta property="og:description" content="למוד פרקי אבות עם חברות">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-1beclyrygx1wgnk.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,58 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/1beclyrygx1wgnk.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">לִמּוּד פִּרְקֵי אָבוֹת עִם חֲבֵרוּת</h2><div class="fit"><p class="txt sub">כָּבוֹד וְחֲבֵרוּת בַּכִּתָּה</p><p class="txt p">גִּלִּי אֵיךְ לְשַׁלֵּב לִמּוּד מִשְׁנָיוֹת מִפִּרְקֵי אָבוֹת עִם יַחֲסִים טוֹבִים בֵּין חֲבֵרוֹת! תְּלַמְדִי עַל כָּבוֹד, עַלְבּוֹנוֹת, וְאֵיךְ לִהְיוֹת חֲבֵרָה טוֹבָה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/2JWTS3qX_QB4n7W-lcYWr.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">פֶּרֶק 1</div><h2 class="">מָה זֶה עַלְבּוֹן?</h2><div class="fit"><p class="txt p">נָתְחִיל בְּהַגְדָּרָה פְּשׁוּטָה: <b>עַלְבּוֹן</b> = כְּשֶׁמִּישֶׁהוּ אוֹמֵר אוֹ עוֹשֶׂה מַשֶּׁהוּ שֶׁגּוֹרֵם לִי לְהַרְגִּישׁ פְּגוּעָה אוֹ לֹא חֲשׁוּבָה. זֶה יָכוֹל לִהְיוֹת מִלִּים קָשׁוֹת, צְחוֹק עַל מִישֶׁהוּ, אוֹ הִתְעַלְּמוּת מֵחֲבֵרָה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/NxolxHlCcfmF9eH7GQLWG.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הַמִּשְׁנָה הָרִאשׁוֹנָה</h2><div class="fit"><p class="txt p">"יְהִי כְבוֹד חֲבֵרְךָ חָבִיב עָלֶיךָ כְּשֶׁלָּךְ"רַבִּי יִשְׁמָעֵאל, אָבוֹת ב, י</p><p class="txt sub">&quot;יְהִי כְבוֹד חֲבֵרְךָ חָבִיב עָלֶיךָ כְּשֶׁלָּךְ&quot;</p><p class="txt p">מַה זֹּאת אוֹמֶרֶת הַמִּשְׁנָה הַזֹּאת? שֶׁהַכָּבוֹד שֶׁל הַחֲבֵרָה שֶׁלִּי צָרִיךְ לִהְיוֹת חָשׁוּב לִי בְּדִיּוּק כְּמוֹ הַכָּבוֹד שֶׁלִּי! אִם אֲנִי לֹא רוֹצָה שֶׁיִּצְחֲקוּ עָלַי – אֲנִי לֹא צוֹחֶקֶת עַל חֲבֵרָה. אִם אֲנִי לֹא רוֹצָה שֶׁיַּגִּידוּ לִי מִלִּים קָשׁוֹת – אֲנִי לֹא אוֹמֶרֶת לָהּ מִלִּים קָשׁוֹת.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/8ko-UyIGW772EX7mtfzTL.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">שְׁאֵלוֹת לְמַחֲשָׁבָה</h2><div class="fit"><p class="txt sub">מָה זֶה כָּבוֹד?</p><p class="txt p">לְהַרְגִּישׁ חֲשׁוּבָה וּמְכֻבֶּדֶת</p><p class="txt sub">אֵיךְ אֲנִי מַרְגִּישָׁה כְּשֶׁלֹּא מְכַבְּדִים אוֹתִי?</p><p class="txt p">עֲצוּבָה, פְּגוּעָה, לֹא חֲשׁוּבָה</p><p class="txt sub">מָה אָסוּר לִי לַעֲשׂוֹת לַחֲבֵרָה?</p><p class="txt p">כָּל דָּבָר שֶׁלֹּא הָיִיתִי רוֹצָה שֶׁיַּעֲשׂוּ לִי</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/Msxa8Tr4CmQ-vYtuZkwBY.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">פְּעִילוּת כַּרְטִיסִיּוֹת</h2><div class="fit"><p class="txt sub">מְחַבְּרִים מִשְׁנָה לְמַצָּבִים</p><p class="txt p">עַכְשָׁיו נִשְׁתַּמֵּשׁ בְּכַרְטִיסִיּוֹת "מַעֲלִיב / נָעִים" וּנְחַבֵּר אוֹתָן לַמִּשְׁנָה. בְּכָל כַּרְטִיסִיָּה נִשְׁאַל: הָאִם מִי שֶׁאוֹמֵר אוֹ עוֹשֶׂה כָּאן זוֹכֵר אֶת הַמִּשְׁנָה "יְהִי כְבוֹד חֲבֵרְךָ חָבִיב עָלֶיךָ כְּשֶׁלָּךְ", אוֹ שׁוֹכֵחַ אוֹתָהּ?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/7By9ecZqdtahdNOMsA4bU.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">דּוּגְמָאוֹת מֵהַכַּרְטִיסִיּוֹת</h2><div class="fit"><p class="txt sub">מַעֲלִיב ❌</p><p class="txt p">"אַתְּ לֹא מְשַׂחֶקֶת, אֲנִי לֹא רוֹצָה אוֹתָךְ" – שׁוֹכֵחַ אֶת "כְּבוֹד חֲבֵרְךָ"</p><p class="txt sub">נָעִים ✓</p><p class="txt p">"טָעִית, אֲבָל זֶה בְּסֵדֶר, לוֹמְדִים מִטְּעוּיוֹת" – זוֹכֵר אֶת הַמִּשְׁנָה</p><p class="txt p">אַחֲרֵי כָּל כַּרְטִיס נִשְׁאַל: אֵיךְ מַרְגִּישָׁה הַחֲבֵרָה? אֵיךְ הַיַּלְדָּה הָיְתָה מִתְנַהֶגֶת אִם הָיְתָה בֶּאֱמֶת זוֹכֶרֶת שֶׁהַכָּבוֹד שֶׁל הַחֲבֵרָה חָשׁוּב כְּמוֹ שֶׁלָּהּ?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/b-vYVJ8coJSbhMZ9BaD4c.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><div class="num">פֶּרֶק 2</div><h2 class="">מִשְׁנָה נוֹסֶפֶת</h2><div class="fit"></div></div></section><section class="slide plain"><div class="content"><h2 class="">הֱוֵי מְקַדֵּם בְּשָׁלוֹם כָּל אָדָם</h2><div class="fit"><p class="txt p">"הֱוֵי מְקַדֵּם בְּשָׁלוֹם כָּל אָדָם"הִלֵּל, אָבוֹת א, טו</p><p class="txt sub">&quot;הֱוֵי מְקַדֵּם בְּשָׁלוֹם כָּל אָדָם&quot;</p><p class="txt p">מַה זֹּאת אוֹמֶרֶת? לִהְיוֹת זוֹ שֶׁאוֹמֶרֶת "שָׁלוֹם", מְחַיֶּכֶת, מַזְמִינָה לְמִשְׂחָק – לֹא מִתְעַלֶּמֶת, לֹא פּוֹנָה גַּב. אֵיךְ אֶפְשָׁר "לְהַקְדִּים שָׁלוֹם" לַחֲבֵרָה חֲדָשָׁה בַּכִּתָּה? הָאִם לִצְחֹק עַל חֲבֵרָה אוֹ לְהַגִּיד "אַתְּ לֹא חֲבֵרָה שֶׁלִּי" זֶה "שָׁלוֹם"?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/p0cXb_G86f0p4ATWozJ-B.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מִשְׁפָּטִים מוֹדֶרְנִיִּים מֵהַמִּשְׁנָיוֹת</h2><div class="fit"><p class="txt p">"בַּכִּתָּה שֶׁלָּנוּ, כָּבוֹד שֶׁל חֲבֵרָה חָשׁוּב כְּמוֹ שֶׁלִּי"</p><p class="txt p">"בַּכִּתָּה שֶׁלָּנוּ אוֹמְרוֹת שָׁלוֹם וְלֹא מַעֲלִיבוֹת"</p><p class="txt p">יַחַד אֶפְשָׁר לְהַמְצִיא מִשְׁפָּטִים שֶׁמְּתַאֲרִים אֵיךְ אֲנַחְנוּ רוֹצוֹת לְהִתְנַהֵג בַּכִּתָּה שֶׁלָּנוּ, בְּהִתְבַּסֵּס עַל הַמִּשְׁנָיוֹת שֶׁלָּמַדְנוּ.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/zp0pdewdlGbIkMETOuG4b.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מִשְׂחַק תַּפְקִידִים</h2><div class="fit"><p class="txt sub">מַלְבִּין פְּנֵי חֲבֵרוֹ / מְכַבֵּד אֶת חֲבֵרוֹ</p><p class="txt p">יֵשׁ בִּיטוּי חָזָק בַּחֲכָמִים: "מִי שֶׁמַּלְבִּין פְּנֵי חֲבֵרוֹ בָּרַבִּים" – זוֹ פְּגִיעָה מְאֹד חֲמוּרָה. לְהַלְבִּין = לְגָרֹם לַחֲבֵרָה "לִהְיוֹת לְבָנָה" מֵרֹב בּוּשָׁה וְעַלְבּוֹן בִּפְנֵי כֻּלָּם. עַכְשָׁיו נְשַׂחֵק בִּזְווּגוֹת: פַּעַם אַחַת נַרְאֶה אֵיךְ זֶה נִרְאֶה כְּשֶׁמַּעֲלִיבִים מוּל כֻּלָּם, וְאַחַר כָּךְ נְשַׂחֵק שׁוּב בְּגִרְסָה מְתֻקֶּנֶת.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/UV-y1VKzN2YLziz3NwfWr.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">דּוּגְמָאוֹת לְתִקּוּן הַהִתְנַהֲגוּת</h2><div class="fit"><p class="txt sub">לִפְנֵי</p><p class="txt p">"הַצִּיּוּר שֶׁלָּךְ מְכוֹעָר!" 😢</p><p class="txt sub">אַחֲרֵי</p><p class="txt p">"רוֹצָה שֶׁאֶעֱזֹר לָךְ קְצָת? יֵשׁ לָךְ רַעֲיוֹן יָפֶה" 😊</p><p class="txt p">מִי שֶׁמְּתַקֵּן אֶת הַמִּשְׁפָּט – מְקַיֵּם "יְהִי כְבוֹד חֲבֵרְךָ חָבִיב עָלֶיךָ כְּשֶׁלָּךְ" וְ"הֱוֵי מְקַדֵּם בְּשָׁלוֹם כָּל אָדָם"!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/fQs9zZmQysybfOd0DtsPP.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">כַּרְזָה כִּתָּתִית מִפִּרְקֵי אָבוֹת</h2><div class="fit"><p class="txt p">בְּסִיּוּם, נָכִין פְּלָקָט כִּתָּתִי יַחַד! לְמַעְלָה נִכְתֹּב: "בַּכִּתָּה שֶׁלָּנוּ – כְּבוֹד הַחֲבֵרָה חָבִיב עָלֵינוּ כְּמוֹ שֶׁלָּנוּ"</p><p class="txt p">לֹא צוֹחֲקוֹת עַל חֲבֵרָה מוּל כֻּלָּם</p><p class="txt p">אוֹמְרוֹת שָׁלוֹם וּמַזְמִינוֹת לְמִשְׂחָק</p><p class="txt p">אִם נִפְגַּעְנוּ – אוֹמְרוֹת "נֶעֱלַבְתִּי כְּשֶׁאָמַרְתְּ..." וְלֹא מַעֲלִיבוֹת בַּחֲזָרָה</p><p class="txt p">כָּל יַלְדָּה תְּצַיֵּר צִיּוּר קָטָן לְיַד מִשְׁפָּט שֶׁבָּחֲרָה!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/tt39RH8gr-Rv5EyOgEiG7.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">סִיכּוּם: חֲבֵרוּת עִם כָּבוֹד</h2><div class="fit"><p class="txt sub">זָכְרִי תָּמִיד:</p><p class="txt p">כָּבוֹד הַחֲבֵרָה חָשׁוּב כְּמוֹ שֶׁלִּי! כְּשֶׁאֲנִי מְכַבֶּדֶת אֶת חֲבֵרוֹתַי, אֲנִי מְקַיֶּמֶת אֶת פִּרְקֵי אָבוֹת וּבוֹנָה כִּתָּה מְאֻשֶּׁרֶת וּבְטוּחָה לְכֻלָּנוּ. שִׁתְפִי אֶת הַשִּׁיעוּר הַזֶּה עִם חֲבֵרוֹת שֶׁלָּךְ! 💝</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/3us6ectj12lsb1h/generated-images/d4Hm8YYJShbbUWjSaCaS-.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/1beclyrygx1wgnk" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 למוד פרקי אבות עם חברות</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "lZA7ozrPv+fhlNW6wvYDzA==", "i": "jIDeFLmvHja7GufC", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

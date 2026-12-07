@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית – שיעור מרתק בנושא ברכת הטוב והמטיב על לידת נכד סוגיה מרתקת - האם מברכים על הנאה רגשית? Last edited over 1 year ago שהחיינו מברכים על טובה אישית שמחה פר…"><title>ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית">
-<meta property="og:description" content="מצגת: ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית – שיעור מרתק בנושא ברכת הטוב והמטיב על לידת נכד סוגיה מרתקת - האם מברכים על הנאה רגשית? Last edited over 1 year ago שהחיינו מברכים על טובה אישית שמחה פר…">
+<meta property="og:description" content="ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-j4zjlz46qov6coj.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,57 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/j4zjlz46qov6coj.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית</h2><div class="fit"><p class="txt p">שיעור מרתק בנושא ברכת הטוב והמטיב על לידת נכד</p><p class="txt p">סוגיה מרתקת - האם מברכים על הנאה רגשית?</p><p class="txt p">Last edited over 1 year ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/e548iIXrb_Bmzx23PTPn8.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">שתי ברכות השמחה - מתי מברכים כל אחת?</h2><div class="fit"><p class="txt sub">שהחיינו</p><p class="txt p">מברכים על טובה אישית</p><p class="txt p">שמחה פרטית של המברך</p><p class="txt sub">הטוב והמטיב</p><p class="txt p">כשהטובה לו ולאחרים</p><p class="txt p">שמחה משותפת לו ולאחרים</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">קושיית הביאור הלכה - שיטת הרשב״א</h2><div class="fit"><p class="txt sub">ספר חסידים</p><p class="txt p">נולד בן לבנו או לבתו - יברך הטוב והמטיב</p><p class="txt sub">קושיית הביאור הלכה</p><p class="txt p">הרשב״א אומר שלא בכל הנאה משותפת מברכים</p><p class="txt sub">דעת הרשב״א</p><p class="txt p">ברכה רק על תועלת והנאה גשמית</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/va-CwewQhRV-0DJl5NzSg.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">שו&quot;ת הרשב&quot;א חלק ד סימן עז</h2><div class="fit"><p class="txt p">ולענין שאמרת ברואה את חבירו אם יש אחרים שנהנים גם הם בראייתו אם מברך הטוב והמטיב כדרך שמבר' בירידת הגשמים ואית ליה לדידיה ארעא ובילדה אשתו זכר דאשתו נהנית ממנו.</p><p class="txt p">תשובה לא בכל דבר שנהנה הוא ואחרים עמו מברך הטוב והמטיב. שאם כן אפי' אקרא חדתא יברך הטוב והמטיב. אלא בדבר שיש לו תועלת והנאה בו ולאחרי' עמו. כגון יריד' הגשמים וירושת הקרובים. ואפי' בריבוי יין ואחרים נהני' ושותים ממנו עמו. אבל בהנאה לבד בראיית פירות חדשים לא מצינו. שא"כ למה שאלו בילדה אשתו זכר מאן איכא אחרינא בהדיה, ואמרו דהתם נמי איכא אשתו בהדיה. תיפוק ליה משום בני ביתו ובניו דנהנים ושמחים עמו. ואפי' הכל נהנין בילידת הזכרים. אלא שהנאת תועלת קאמר. ובלידת אשתו זכר יש לאב ולאם הנאת תועלת. חדא דהוה להו חוטרא לידה ומרא לקבורה. ועוד שהוא כירך האב והאם. ומדת כל אדם תאבין לו ליורשן.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">הבנת שיטת הרשב״א</h2><div class="fit"><p class="txt sub">לא בכל דבר שנהנה הוא ואחרים עמו</p><p class="txt p">לא כל הנאה משותפת מצריכה ברכה</p><p class="txt sub">דבר שיש לו תועלת והנאה</p><p class="txt p">נדרשת הנאה גשמית מוחשית</p><p class="txt sub">דוגמאות הרשב״א</p><p class="txt p">ירידת גשמים, ירושה, יין חדש</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/OBiduz-Q_Stk73qaPx6Ia.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">השאלה המפתיעה - מה עם שמועה טובה?</h2><div class="fit"><p class="txt sub">הקושיה</p><p class="txt p">איך יתכן שהסבא לא יברך?</p><p class="txt sub">שמועה טובה</p><p class="txt p">בשו״ע: מברך הטוב והמטיב</p><p class="txt sub">הנאה רגשית</p><p class="txt p">גם בשמועה טובה אין הנאה גשמית</p><p class="txt sub">הסתירה</p><p class="txt p">למה בשמועה טובה כן ובנכד לא?</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">החילוק המבריק של הקצות השולחן</h2><div class="fit"><p class="txt sub">חידוש מאיר עיניים</p><p class="txt p">הרשב״א עוסק בסוגייה אחרת לגמרי</p><p class="txt sub">שאלה שונה</p><p class="txt p">האם בעל הטובה מברך על שמחת אחרים?</p><p class="txt sub">הפתרון</p><p class="txt p">הסבא מברך על שמחתו-שלו בטובת נכדו</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">שני מצבים שונים לגמרי</h2><div class="fit"><p class="txt sub">בעל הטובה עצמו</p><p class="txt p">האב שנולד לו בן - מברך שהחיינו</p><p class="txt sub">השמח בטובת חברו</p><p class="txt p">הסבא בלידת נכד - מברך הטוב והמטיב</p><p class="txt sub">שתי ברכות נפרדות</p><p class="txt p">לשני מצבים שונים של שמחה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/zSbno--rqKlBifb5dxbtH.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הסבר מעמיק בדעת הרשב״א</h2><div class="fit"><p class="txt sub">העיקרון המרכזי</p><p class="txt p">בעל הטובה לא מברך על שמחת אחרים</p><p class="txt sub">הסיבה</p><p class="txt p">מי יאמר שאחרים שמחים באמת?</p><p class="txt sub">הדוגמא</p><p class="txt p">אב לא מברך על שמחת בני ביתו בבנו</p><p class="txt p">הרשב״א עסק רק בשאלה האם האב יכול לברך הטוב והמטיב, לא בשאלה על ברכת הסבא</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">לב העניין: הסבא מברך על שמחתו-שלו</h2><div class="fit"><p class="txt sub">רכיבי הברכה</p><p class="txt p">הטוב - שמחת הסבא, והמטיב - טובת הנכד</p><p class="txt sub">ודאות השמחה</p><p class="txt p">הסבא בטוח בשמחתו-שלו</p><p class="txt sub">הגורם לברכה</p><p class="txt p">השמחה הרגשית של המברך עצמו</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/IeIvXr-x9dXUfwddUihnH.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">הסבר השיטות השונות</h2><div class="fit"><p class="txt sub">ספר חסידים</p><p class="txt p">סבא מברך הטוב והמטיב על לידת נכד</p><p class="txt sub">הקצות השולחן</p><p class="txt p">מחלק בין בעל השמחה לקרוביו</p><p class="txt sub">ביאור הלכה</p><p class="txt p">חושש שאין לברך כי אין הנאה גשמית</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ESi41bTTDi3IG8OKQE60I.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">ברכה על הנאה רגשית - תמונה רחבה</h2><div class="fit"><p class="txt sub">שמועה טובה</p><p class="txt p">זוכה לברכה למרות היותה רגשית</p><p class="txt sub">דברים גשמיים</p><p class="txt p">יין, ירושה, ירידת גשמים - ברכה ודאית</p><p class="txt sub">שמחה נפשית</p><p class="txt p">שיטות שונות בפוסקים</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/0cvSypZXkkXPQjvBR_X8P.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">פסיקת אדמו״ר הזקן</h2><div class="fit"><p class="txt p">״כל שלבו שמח בטובתו, כגון שהוא אביו או רבו או רעו אשר כנפשו - מברך הטוב והמטיב״</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/height:400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/cp4acpNMotd2P13eoD9oI.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">פסיקה הלכה למעשה</h2><div class="fit"><p class="txt sub">המנהג הרווח</p><p class="txt p">כדעת הביאור הלכה - לא לברך</p><p class="txt sub">הרוצה לברך</p><p class="txt p">יש לו על מי לסמוך</p><p class="txt sub">תנאי לברכה</p><p class="txt p">שמחה אמיתית וודאית בלב</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/fIxETVReSvnpyYCZscLNW.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">המסר הרוחני - הודאה לבורא עולם</h2><div class="fit"><p class="txt sub">שמחת הדורות</p><p class="txt p">הודיה על המשכיות המורשת</p><p class="txt sub">כוח הברכה</p><p class="txt p">הודיה מעומק הלב</p><p class="txt sub">הנאה רוחנית</p><p class="txt p">ערך נצחי שעולה על כל הנאה גשמית</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1000/height:1000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Cb-VzBBVsMMBfk4M7mIhp.png" alt="" loading="lazy"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/j4zjlz46qov6coj" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='lazy'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 ברכת הטוב והמטיב בלידת נכד - בין שמחה גשמית לרוחנית</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "Qaz7PD8d12djP4jn7VdBQQ==", "i": "6j6F/A+c0gwVz7JN", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

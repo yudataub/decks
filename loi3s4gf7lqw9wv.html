@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: הרב משאש ובן גוריון – אל תהיה כמו המרגלים נערך על ידי הרב יהודה טאוב רב בית הספר נעם בקרית אתא 052-7139520 במרוקו הרחוקה, בעיר מקנס היפה, חי רב גדול וצדיק - הרב יוסף משאש.…"><title>הרב משאש ובן גוריון</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>הרב משאש ובן גוריון</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="הרב משאש ובן גוריון">
-<meta property="og:description" content="מצגת: הרב משאש ובן גוריון – אל תהיה כמו המרגלים נערך על ידי הרב יהודה טאוב רב בית הספר נעם בקרית אתא 052-7139520 במרוקו הרחוקה, בעיר מקנס היפה, חי רב גדול וצדיק - הרב יוסף משאש.…">
+<meta property="og:description" content="הרב משאש ובן גוריון">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-loi3s4gf7lqw9wv.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,58 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/loi3s4gf7lqw9wv.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">הרב משאש ובן גוריון</h2><div class="fit"><p class="txt sub">אל תהיה כמו המרגלים</p><p class="txt p">נערך על ידי הרב יהודה טאוב</p><p class="txt p">רב בית הספר נעם בקרית אתא</p><p class="txt p">052-7139520</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/kCOI5cdnG0nJTmLroT0Dp.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">במרוקו הרחוקה</h2><div class="fit"><p class="txt p">במרוקו הרחוקה, בעיר מקנס היפה, חי רב גדול וצדיק - הרב יוסף משאש. הרב היה אהוב על כל תושבי העיר - יהודים וגויים כאחד. אבל בליבו דבר אחד בער תמיד: אהבת ארץ ישראל הקדושה. כל יום הוא התפלל: "מתי אזכה לעלות לארץ הקודש?"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/8a6f537bb5064eab83b54add3ff1f5b9/original/ChatGPT-Image-Jul-29-2025-12_22_53-PM.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הביקור בארץ ישראל</h2><div class="fit"><p class="txt p">ויום אחד - התאפשר לרב לבוא לביקור בארץ ישראל! הוא לא בא לעלות לגמרי - רק לבדוק ולראות. "אני רוצה לדעת איך אוכל לחיות כאן," חשב הרב. "ואחר כך אחזור למרוקו להיפרד מהקהילה שלי."</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/c7e11deb9cf7480f87acd95cec9a7509/original/ChatGPT-Image-Jul-29-2025-12_23_35-PM.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הפגישה המפתיעה</h2><div class="fit"><p class="txt p">ואז קרה משהו מפתיע! ראש הממשלה לשעבר, דוד בן גוריון, ביקש לפגוש את הרב משאש. "כבוד הרב," אמר בן גוריון, "יש לי משהו חשוב לומר לך." הרב הקשיב בתשומת לב. מה רצה להגיד לו המנהיג הגדול?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/VbMOkQHGFv2lvrktyQjgY.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">אל תהיה כמו המרגלים</h2><div class="fit"><p class="txt p">"כבוד הרב," אמר בן גוריון, "אל תהיה כמו המרגלים!" הרב הופתע: "מה אתה מתכוון?" "אם תחזור למרוקו - אפילו רק להיפרד - יגידו שגם אתה לא מצאת טוב בארץ. אבל אם תישאר עכשיו - תהיה דוגמה טובה לכל היהודים!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/zQGDSlu3lPjw6dfxBMko2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">רגע ההתלבטות</h2><div class="fit"><p class="txt p">הרב משאש שתק רגעים ארוכים. הוא חשב על הקהילה במרוקו שחיכתה לו. הוא חשב על כל יהודי העולם שמסתכלים על מה שהוא יעשה. מה עליו לעשות? להיפרד מהקהילה, או להישאר בארץ הקודש?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/oVwVYNGQ6UgBvYuAifFPy.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">ההחלטה הגדולה</h2><div class="fit"><p class="txt p">ואז הרב משאש הרים את ראשו ואמר לבן גוריון: "אתה צודק! מקבל אני את דבריך!" "לא אחזור למרוקו. אישאר כאן בארץ הקודש!" "אהיה דוגמה טובה לכל היהודים!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/iU2G6JmyN3lqAwvkE0aDL.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הדוגמה הטובה</h2><div class="fit"><p class="txt p">וכך הרב יוסף משאש נשאר בארץ ישראל. הוא לא חזר למרוקו, ולא היה כמו המרגלים. הוא הפך לדוגמה יפה לכל יהודי העולם: "אפשר לאהוב את ארץ ישראל בכל הלב ולהישאר בה!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/XWXcdwSmpC7aJ0ZwmrJEz.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הרב משאש - מופת לאהבת הארץ</h2><div class="fit"><p class="txt sub">אהבת ארץ ישראל</p><p class="txt p">הרב משאש הראה לכולם שאפשר לאהוב את ארץ ישראל בכל הלב ולהישאר בה למרות הקשיים.</p><p class="txt sub">אומץ לב</p><p class="txt p">הוא בחר להישאר בארץ ישראל ולא לחזור למרוקו, אפילו לא כדי להיפרד.</p><p class="txt sub">דוגמה אישית</p><p class="txt p">במעשיו הראה דוגמה לכל יהודי העולם - לא להיות כמו המרגלים שהוציאו דיבת הארץ רעה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/up6RJiniIiak5zXZUksaB.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מה אנחנו לומדים מהסיפור?</h2><div class="fit"><p class="txt p">הרב משאש לימד אותנו שיש לאהוב את ארץ ישראל ולדבר עליה טוב.</p><p class="txt p">כשאנחנו מדברים טוב על ארץ ישראל, אנחנו מתקנים את חטא המרגלים.</p><p class="txt p">גם אנחנו יכולים להיות דוגמה טובה לאחרים באהבת הארץ!</p><p class="txt p">נערך על ידי הרב יהודה טאוב, רב בית הספר נעם בקרית אתא, 052-7139520</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ocVPGqDmKG5PV-A6lAgZW.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/loi3s4gf7lqw9wv" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 הרב משאש ובן גוריון</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "OHzT6jFBqinV5S3L7sckkQ==", "i": "hrn9HaIMT4t8VgiS", "c": "oO2cpsmQ6SOENz5DGfLgyzbvE5dQMsvc00DX7bn+J72GOWsdzE8Tg/Ed53J4mcLSbwvbkDh3VdPiTH6J91mc08afTOJQ2i9rWGZrcr6XZ3CwUAmWjLCVYrNQHGW3aQZgRDm9VVGwhc6GHmKePI4OPzOR5WLTaynMj58j/sJ5rXmlsuI3cyTTNgRiGd7I3gwhskxVbLGUQeNuzn5v2VosCQdQrcuUcopvdXqE+k5D+fgE/mJUatNHgs9LGvMWpbM0BpgZ+8zFvxTJL03uwij4itJDN8lEXIzRYQZkONfZuGNNxgxliRCssm+wGN5HfuwBaonH0xg09fLFkcgj+yrBDvClymG9jMNGear40Uh8frEdoXRLq+dQIOBFzFNOxUZaTNTacPYBLq88jtun46YkEYFfGLnWka//1tEESlwc7zqpFV2tVf5/SilwBF4P0X27edPvGJz685xOLOULjyIJ3TFkRar0cGDGyPHikHnHYyt4L7pnyXiNPxncCmTASwvcAsBSKVvY1n2eHSzravpxedHQIP1Fv+XcWvkuSsDZhUenWw+3XL9r/kYk6CxgeFefEnCIuIHMcXvg6fZbnOd9qV+w/z7rQBDx4AiTmK+QFZr8vFt4/ZpTIZXXZdln0Sxr5St9Pn6PXsT1FUpldX5y6fliH1Ie7GPEFyqZE3LrP2Ag6kVFyX3T0pCnxRKS29Ik/O+n8SA2F5kImfCTDURnAmHIN1s3GPdt6YRIZKx9039H58IrcUNILPkOifuCwNO7icai3iA11Qx1dUFNOMEtK38XnVbLoHFJC9s1/mWyA9rWJ7KQqmUqTFu+pU5Fko9tCYnKeZ22Xkiuq3bKfcr91XOJT8pS+7Z5J+OpTwe1AoOlN46lTm9QpfDsjUzHbAYydFP27uBqeaWKPD7s31A0jVcZqKJcCaCmJ6oy1Pbrn+u8Uw9FDBtPgWSBhWSLy7KrdDPJB3rU9rzfdYvkr6y4ATZO6wDA3/As5HYlRekCJZTolAYgpUlk/t8x5ssFTidNU8O2+ifBPj+PGsuaQl8uGBZu7K7Xq1omQFnyPooZ7WZF5NsUAfmGgpWvmbuWKeOb/ttRVmdGbhTMpOBg8b4cG4Di8rf8vGIn0gjyYN9NLUa2RveP0usg887zcDhbxMVYJ4fhsbVdPM2qwmKlCnsIX0zMZVYIiIgpW5jM1zXL6Edy+PDCQb7oBCt4M6fBYozvmgM4MRDsVYfFkukYGvMpOebA0dFGnKghRx1dD9AtXRWMg6EkVY6kZMzFCG9fE0vdqHDlbsTB5WTNLoEe6B1ScJL790O2YFDTjgjEK1ogY7DOEdhtKumWENbFAo+BIT6PCFS1FeAMS8qBlr3H9U4K1bJSwwy27e56ifgv8uz+vMxSkn3Dt7SHLYY8LzbXw7kstOviBez7inV/IIXvyebU7DdgIUC2Dh6nmc/y7ZE+V/php7MRVgLh+UwC0OhuxFU89NZ8ljkKbV5HJGwiCXt9xJ7uS/ynAzocTEhLHTPj796gZQoDKQSWHWulh5CIAqpW45KYQ8vf8BAMrGVi5pIVZk+KmB8Jnqfr0lRQKWi1xuRaFscl9K/TjF2ejb4hpAmm/+y5OzBvY7MKvIgt2dDS7DJ7h02p6rLQNSwloV+8tIhb7lUQzZaVkCx/SuHOElvCaoZpvoUUVB2zkZRAtl6FZNnjrgMWHWv3aVzPlbwj91PkugObwIDdsSTIfCEKFNAxFzGHPuTUXIx7x59lFI2FLKN8NPOfw5MKxzjRKWBCQuybClqt/89kenWZxjv8CbuAZaKCAZkvbmPbtFP9gKwmKmoGJAhicT4e8Gg0ktm56v//mabBMfHmogclZJwK5+zWbmr5RdvODXOVBVESDHMS1BiWoYestdUFKiUpZrvtqeEFptvhNrzJCzVEgbq87kOkZyYduSlSpeUEJwTOKmC6HsNlUbN0pN0sX5lreIbk4AznzpcpRla4wDW8lRgPjtCI7sJTJUNas1CrWKzN+xnw47SPLzXSdvqPuW3vyNUvFVkvDlW2pqWpIY0r4RgTgQ60sQQh1wnSeVUHyNZj9Ck2E96gr1fKuoxRx+OfeCT+7quBN9CL2EHoKJxvBkQMmzciiKhPf75qUMWGM/qZIoZ2AoOZGuqFhidKE+nBCS8EJ7kfUv7rwNPrXlhsLWHw0VPP/z5rqGaJM3GwKXGk7E6ksxun5zdsVZt7X8Mx8FkQAn1CRoN93wJQGS/KHWoPIe0W9WL+yc/S2jB3S4ZOhet/4zR2DqyDN7SW/J5Wf8aJ83jljKMeESXCg1Kd1K5NHuWCeK2JaTng5AEFFHWK8/eNR807+7KEr9Ysz/mRIjs10S9JGWSpWZ+15rNE8rLOO1VQ17d1EqUbu1tMvpfo4une9FdMujyeY6YjWXJPqDpMHFYBp2xBoIuC/vDhcHsYf3sVcFuurV8SZT2NaRmGthQdcAauNLmIbqnihVZ+dU/XAuLpghs2Tt5202SRhlH7vHjbrhoymg9Apk7rtjcE6nY8X62jUKQdqrLJ3Wgi9ruN9XrHrFUjUAlrcHtRI7Y3KKx72vykaIK7M04i2OQYX6rI/wJFkvP8NmaT/FMgp7wmZ0Un3fpAX/ZB503n7PIVQE7LozPFe989k15vZHi1J0OegIYrVoZ9I3Sj5ZFXcXp1AYFrl34XKWG0PHfHX+XxZD4OA6FAsgnEhW/WGOkbWSEpBLsdyZfoqXzupN+liNvwOTN+6P/CGpFHKPF8XLzPcK15KLWQkbLbp37SbMWwY9ArUFVFzzKoskrVhFYT3WFgGbxh2jy1RHJ9QSvYkxqjXvOcg69ZyERUdhIZIl7/bZqYoB4laUp7Cp+fT9mFZvIAqDGgn58pDdSoziMXOyBrhaQZ0wCwAMcLLgFppxw7j6AE4zZmx9lburgn1WIgOLXAnvaqb2i+kATaSxI17DNxuXR2tJNO2ZoS5l6uwgPVzll92nr22I1Cba1Qh71F3DKeIEGo0sHLhs0XKknBRfmrZe8tjUymJgPFYIUFjutRvRaEI+khdgJDkpkJ8ei7nBVw5TE3vm0ZIR6IM+vFvE2LmIWejUTaxtifH02PKgq/cBGMivW4JXmy1Im/qjdrhdHZMsM3ZQvW+HDYhn3jWFbaGR4M1LmbMO6WlUQ7nI6TxhSO55DKktZsLz8jmM0N7e7e7fYH1eTisLOgqfagdsM+TScR26cnlsIv8E0Ru3sHLkW34UizhbTWuESLrFyXx95zdb0WMhT7jbBymZwuUkK41WBInY8Xm1PlrKfaIIPa5ghjNNBcIap9AUskWooPaPJwiUdU57bReNjeAMTYzthZqoxtmA/92gRuguW13vm3qwPHUd9TXcYLI71RTjC8bNtWXsWX7CuwVfbTDUAQOat1Q2j1sd8HrcoAfv2JNgX+Oa+i6QE2l4t44y0klYx97N54UB94eg/PmDH76IQp5qiaiS/GZt1aaqx4D+uyfj0sbWqK7SSPATtK+Ezc4r2SeRfFFSN4ppO4tvuZWLVcNHQgvhu0ISyXlw5cjd7iDr9icCt4qYqcdwW5XsswJ74fjm9sj3PVCkIyDyCc4IfvyxzxCjQpiORxPSCaxelwLeUplHTlT52w0PBy/jKdzsDfOsxKkxriitxdQTYBLgMm9BlNhukeCipEYxJdhmTXMa7Vjj4mNiEbQP/bFHcaDxx37uNH4DMOeawuI0Hvj6ll1LVaufwZTEt8ZGAbmrh/SJ/11A7Cbjn/Zur1w5JQ1yAbmt1HRj5VJhrQkYiCVKogPB4R5Yk+WvajVk/yiFrwou9CkHFg59vYOoWRGYXAK/C8jTBJ4jhaNo/KldU/xPRtYGEqQlj0r9JSBVEMg7gnpot5HRTSvC4Rhd7bbv1GjKdxFBcY2soFXTJ5xKZICDe6kHiiV0JeaApPtc6DJG2beRpiU9tmRdpJADONSdUV+oigcFP4ym2e2aMHgtByNCdk7ph32DV7itC7ccnj31p9IzSXRHxGpNZuPGJ02fMFu+UEHr8D3rTpNlZ8XYLu2nHhMP4M5YEeRMjKlnzAMS/A9s6QcjwPEM3fIqJi/u3lZtvjQWLvnKhbIgUAuKFMFFOFoVnP5ettv62XV21jp0/n9/fSFUXsKy+9WHj92yN3hnfb08ifkhca7K82AaVcOaenh013JFfburx7nkaM9cFC6/2dd9H5KOgE2faPeyAmQsEHE2wy/Klg+a3670xgEdYpAUWPtEvAEfcLBQnHhNsvdpmcJcwVYtnIiyQhkPYA0pEcwFAyli+y3qhTckkmh10Vs0rFJQU9KEcT8G7vu0ZRO2AArv4z3QnYeetPuRvZN++KDwksaQPyoIdejAE5sUUdqHfz/1IziFv7V6aauasVGVV8QsfzSbjaNh0IajPzLfNR/6xnqqkxfr8/Mfo7P269ShTqTMcd6WCuvfHnpcq7f7MXFSayeSaXdJWRX6ATyRnsbX4/JMJGt/E9sAkIWqoRkZNp9UXplJrFT+qHNW5Nj/fRtxRLhpcGN8tw1UqpqE6dFjJNcJQjMblX1N/dnXTVzCxnE1A84kJ7aZv6F0e7EUy5imuDZN+MdsHCCQdIoMFqitQe7nU1Tzwxg+M9IZKkXIE0k0ABaURrF5NPGbwb6qjdHGUV6QXuWlt+p6YjwwxUtPfxiRYBng0YpGBK83fsAlmuSHLUj6h+R4/I6A0wyYKqfkByTI9/oRppogwttMavqHdyy8Yq9X3twbzY1FyJM9++M6OcQnuGpcTPl9VmlYx2NVMh1A3CZE+jVffUs+HVhZlW3WLzs9BxPpacPyt/790SVef/SxBOdNYGLhG8HvMcY2g+Bs9+IQ6ABzGRyArx8BGDPCKwXkkrUXtEBSjKCW7KXYDP9yJ0Gw5w9onyN0T06FlG8V2EZeUpRzqKUuGEA9OzaMPHu780IIQaph8PY9v+KGAjHAXKdDUlcmRH2JmogYy+lq15IOeXNgntA3FT160+ha6LvvGoiyRikBkI06pX6vDap9xSBUuPfBeVjZBic3y/zvqm6fYJQ5e4P6ycyShNlb+c/ORANDIPf3UR+xbpE4Z35UT+a4JK+Wc/kPJGeBX9NddpVPzxNsEX6GPd7VM/pFMlVSXOYP/zvpdp9hhfOhW5HsvL8n8YzfS8Pn23BLI6k70bXWdfIiHE4HPvixuxXGTpIU/IFuqV5OQnAbC2SgNhI/qqbcHjL5IPJSPsraUfPMiixPFQA0YM3fdbsA5f8Q2dZZysJrrIf/ROVzq2ezPnzsEIfk35H2rgGsxkjhzsThOM6jhejMdB1AxqvmAbjISlUODbW2BxdoO5ytS81rV6DbWbm8mNV49GKeHq3xhCZTugUj0IHth/bWCxppmaE+kMZJle4tT+VaSFa3soZTw60NngAryNPDEKXPfz70mz/lOrlCqoT7iIyz4/3338oHCsQmtlV4nhUDXD0cbcynlfCQi5SJ1EoMOvHEPnw6NGTtV5U+g4p/9wTWb0I0MJNFeXmb0Y8bNNJvqlBJ/jtgVZWf5208pc9md80JRqY/qPY0i+GIExCgVZpH2uhhyj3HZLsTk1j2HNRRGvPCUH0OzHBf+pNN1YbG/gx2vTBgZQ1pqdLNz6oBm+wCxWjDOxRim+3wvvXlQv8elZTjKz7fyWmIgNHxVSMXOtWZ/GRyp7hu3bd5klg4+gp64u9ovSemQ0pelDQc/UmERv7hQkYOlrd+m4Lt0PKi1E1sM7Me7ue0Lm/KT0+ZH1W2Uj28xhYtESPEu/+GPKDuh9dqI9/S9cvrPVXuGgJWa2UktK9ZwU6kvnz6+Xx/ftbidGpM+jZ8X9WFOup/C5X0aXPMzCre6OppuxPZqwvRqUNPjKZj30/HR2Yo3tW1u9/uDGC+KRdaprKCX3tWu5DgOXkJti8DXREWGZ1EbKpMdCaGbM78S6TV5fdtRj/lFis/92yt6Pjk0KipSEMbX7Oc5zf66TYrFk5gexXagGQPucgFTBmhKTTIaMJZotUjYF1RPm968jlha4o7MZGzrI3fhc489absxQyaENLq9Y6CXwtAbLPQrMnu+jLk7FDQW+Gc/gGlFpl+NdQG4bzuK7PTKGuAyZFkfe8Xvto0/QQiofBz2e3s7PG5qJEAinu2VsFnqsCr9fa8plnMgEI+s1qG/ZpBgEa1G5OI6IlbQGnVECDhIf5DRdGsWV1Q5pxbPorLYb9TblyRQHC2nt2XDWjAeL0TYznB8Pvm8stBLQYoz0CF4YmN/ZNWE51NVYz0Y7XsWsJm0FObs72CSo8SUtSJyT5rWv/UwBEzV4c3gkeyNulhHKgL9z3gfDBT6eyNfuzTlyKWa0g1fA7u03uflma/74kwSY80uowKMwazn5DMiIQcJnfeyrY5sTCDedp2paujLnL1Z/F0FK4BccqHfXsSUchxecECrfZbt7FElaa83AdFSzZ9U/fG00Mo9pP8X+R9fuZ5ECJONwZpHEyugvKRW5jOaIpBEPaiAS6NHTUxq/tY3Xo8OiHMrFSdrk1hNpxqoC9GC8gWjz4h1rr1ggXaaZe4nSmaqWIr3pGCpJHftstcZFFWue/aedQ6J9rDojYvLTejqlkoBFJroqlnPSu8JL1zuIp5jdbMXF1fNthso2GypuR3VW+vgtrCqEHB7yO415gTs2DMp1zOcuGt/+hdwQmUm8rd7c3az1tRs9AuWqwBB8lN/u+hm05FBzEmBvgV/NiKhk4fVL3+JXUwTa2rWqFHvWB6LSFXP5NvMNFld7qHWJY48yOnQKiWhv9/0w4f02pDaubra1ul9gRfc40/TqpROgijYd5roSpy4CvWDf8yxgBjJKs8ElLNFA9PjeeqP9xQ2zTQsoonQ4VVSW3R0YZX6bVrP5uacZ8djFTG72TJ/MPTYfSkVdha29feoAgOtvYAGfiKawoCKiIOREJuMI39zZLdcuSQkYWADmD/sDkyyGlbnqyoktFc1T93Gcoj6wCYbqaLEsnePztCPh1mCo/Hl6gzRJztSmWASEypcS5qdSEzDaDrV4blnvzwcGKpcNN3GncPtmuL7IEgKSTk28OR6AJWMuTJzrqoFBr24Ce2AOcjH1mmJncpRHeiI1DHPsNMtQHydT+GWvp8psgRTsUODQ0Yf0/IEAzKSxgHsswLUM2bA5hlo7gOu+EU3Fq465tG0bLVo5pFMHEIm1Xx78LhC26DW3ntlJM/c9fhNr2nj1Ojba4d3wo1e8RcizBmyFojiFScsmSTVnCURGecXU6n5lMcnXtby3Xz/aHQppp0dsFVCNApyIvlLC0X4WEZla9LrdoXwI7nrFY08zl3OtUejCSa4Yj6SWyKe0aUU+Nr91VtKa16o0Cs1eY6GqDDIJAG84H4jPkbKLSueZfjc/mGfC8FwYAN+iiMWHQu0hDG/0Wl4RPFrpzwFPyMvF2LEa6NnMnVL1xTldgVWkc6cUc1pYJ8jXws42Z0dgHzInFwp7ejiQ19sp8YLm7iPka1bA3468fwjB+4Sf/8QSrewhPgR3IjNkDuCu+/7ZQy9Hf849meuQHM3XyuW2H92ersBZjvoD00WkE1B2dceFy/M4S+EXd97s+Qv8f+kDJ3bX1d7gXyG/iQqT+PIJk+a8iZ+CL74tSizfjuFYm+WSWVrzUvHLJmzueQdPeDxgGtpOZjgyn67VZmcUUmn9CJeAHe6ImHWwCbaqt17hGCOiUpN0FN9vcxyJZ2LsxgVLEmzTI9IIE5h6aDL1vSSfmpwUoecsH8pWUVrky08bx3g5AjZXQgHVojdm+Znb9pYb2WMWb6w1hZI8RdxFFqE0wkzK/cS7YmA3aRLZKlmWS3Y2ybnlEhSJOoV+rPDg/Y7zFJCu5++FTbuv5ht07Z56UOIs+O9Jqjnmf2O4hlH0rCBRvg1QG1t99AqN0j5p6b7tm+esGD9o/QDHZze81EnqaF7K7d3reBfQUv+sNforXMr86q1XG8LBMZ/Hf2uKqZ3WV1R6p0kL9SW/MR4RST8tStS1QS91Q++Ro1OGxl8QT1kghMr4ZFOlDLYvI3ObNk0NKT6ILA65r1cW8o4DfEoBIfoPwPqjjmRNjw/cS4TlSIBzZ2CR5q6O8bNYiCpKbcAp9q9YaSfgGES6mGM+DSbImgbnooD/aO/p7zYryDoyMGaiTR2lkBo/HrFYiUtzFUsMDFIjplmvh3cSHkLHLWRWXt89bCgBbXV7R6oY8l3p2i7+/VYkAJ86ccQ0hk+ll6yF88tFmczLTXsHSnRrkfyCVBgSEj+zQHaRbQ/rXY3W0JCkMonrnOHAB5oWajTNL6iWNeK/N9rkdzOZGVI+Du9G/qBxz0Ew+NFypLzzGbMC/egP1O2GStuQZoI2i6lTqr3VTqCd44gBE+wJAwPvcR6EJHq0hhyxY6eGLCZ7r5Y0A0JNyKVko158++D6ENYuxfFj8IuR8W/WkenLsHyNuLq6NlnC1YZ3b/K9dcUWA+qlwgcEVFer4h3+UDaMKj4qpsI3TzXK7SLh2AyDn4A87x9+hctLkO91r5fVy89T3vlul1E9SG8BF6Q01dmuYJC9LpOoabVQ78VzOu12108GDBXgj/nfUGaOJImNzcj2BINX42QLYaNqJ0dRRxK5wLnoSxVMPw==", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

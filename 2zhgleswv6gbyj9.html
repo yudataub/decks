@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: 🌟 שבעת החברים וחגי השנה 🌟 – הרפתקה עם שבעת המינים של ארץ ישראל כל אחד מהם מיוחד ומלווה אותנו בחג אחר כל עונה יש לה חבר מיוחד משבעת המינים כאן ניתן לקרוא את החידוש כולו חידוש מהפכ…"><title>🌟 שבעת החברים וחגי השנה 🌟</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>🌟 שבעת החברים וחגי השנה 🌟</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="🌟 שבעת החברים וחגי השנה 🌟">
-<meta property="og:description" content="מצגת: 🌟 שבעת החברים וחגי השנה 🌟 – הרפתקה עם שבעת המינים של ארץ ישראל כל אחד מהם מיוחד ומלווה אותנו בחג אחר כל עונה יש לה חבר מיוחד משבעת המינים כאן ניתן לקרוא את החידוש כולו חידוש מהפכ…">
+<meta property="og:description" content="🌟 שבעת החברים וחגי השנה 🌟">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-2zhgleswv6gbyj9.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,148 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/2zhgleswv6gbyj9.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">🌟 שבעת החברים וחגי השנה 🌟</h2><div class="fit"><p class="txt sub">הרפתקה עם שבעת המינים של ארץ ישראל</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/FG_X3Eu62HbE_3Xfq-m5u.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">בואו נכיר את השבעה חברים הטובים ביותר!</h2><div class="fit"><p class="txt sub">כל אחד מהם מיוחד ומלווה אותנו בחג אחר</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/UwR8J0bo_xNIJqdwwD4tP.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים!</h2><div class="fit"><p class="txt sub">כל עונה יש לה חבר מיוחד משבעת המינים</p><p class="txt sub">כאן ניתן לקרוא את החידוש כולו</p><p class="txt p">חידוש מהפכני: שבעת המינים על פי סדר הגידול השנתי והקשר לחגי ישראל</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 2/8)</h2><div class="fit"><p class="txt p">הבעיה המעוררת את החידוש
-
-הפסוק המפורסם "ארץ חיטה ושעורה וגפן ותאנה ורימון ארץ זית שמן ודבש" (דברים ח, ח) מעורר מספר שאלות יסודיות: מה הסדר של שבעת המינים? מדוע מופיעה המילה "ארץ" באמצע הפסוק? מה הקשר בין סדר המינים לחגי ישראל? התשובה המסורתית של חז"ל
-
-חז"ל קבעו את הכלל: "כל המוקדם לארץ קודם לברכה" - סדר הברכות נקבע על פי הקדימות בפסוק, המשקף סדר חשיבות רוחני ולא בהכרח סדר טבעי. החידוש המהפכני: הפסוק כמבנה רב-שכבתי
-
-השכבה הראשונה: סדר הגידול השנתי
-
-הפסוק מסודר בחלקו על פי זמני הגידול והבשלה לאורך השנה החקלאית:</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 3/8)</h2><div class="fit"><p class="txt p">החלוקה הראשונה: גידולי האביב והקיץ
-
-שעורה - בשלה ראשונה (ניסן)
-
-חיטה - בשלה אחריה (סביב שבועות, סיוון)
-
-גפן - ביכורי ענבים (סיוון-תמוז) - "והימים ימי ביכורי ענבים" (במדבר יג, כ)
-
-תאנה - "קיץ" (אב) - במקורות המילה "קיץ" מציינת את התאנים המיובשות (דבלים)
-
-רימון - בשל בסתיו המוקדם (אלול)
-
-"ארץ" - הפרדה משמעותית
-
-המילה "ארץ" באה להפריד בין שני מחזורי גידול וחשיבות שונים! החלוקה השנייה: גידולי הסתיו והחורף
-
-זית - בשל בסתיו (אוקטובר-דצמבר)
-
-תמר - בשל קודם לזית (יולי-אוקטובר)
-
-השכבה השנייה: הקשר לחגי ישראל
-
-מחזור החגים הראשון (אביב-קיץ-סתיו מוקדם):</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 4/8)</h2><div class="fit"><p class="txt p">שעורה ← פסח (ספירת העומר - קרבן העומר משעורה)
-
-חיטה ← שבועות (שתי הלחם מחיטה)
-
-גפן ← זמן המרגלים - "והימים ימי ביכורי ענבים" (במדבר יג, כ) - המרגלים נשלחו דווקא בעונת ביכורי הענבים ובזמן הזה חזרו עם אשכול הענבים הענק
-
-תאנה ← עונת הקיץ - במקורות יהודיים המילה "קיץ" מתייחסת לא רק לעונה אלא גם לתאנים עצמם. בספר ירמיהו: "עָבַר קָצִיר כָּלָה קָיִץ וַאֲנַחְנוּ לֹא נוֹשַׁעְנוּ" (ירמיהו ח, כ) - מצודת ציון מפרש "קיץ" כ"עת שטיחת התאנים ליבשם". הקשר לטו באב: חג האהבה והחיבור הפרטי בעונת הקיץ
-
-רימון ← ראש השנה (סמל הפוריות ורבוי הזכויות)
-
-מחזור החגים השני (סתיו-חורף):</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 5/8)</h2><div class="fit"><p class="txt p">זית ← חנוכה (שמן למאור)
-
-תמר ← סוכות (ארבעת המינים + סיכוך הסוכה)
-
-הקושיות וההסבר המעמיק
-
-הקושיה המרכזית: הסדר ההפוך
-
-הפסוק מציג שני מקרים של סדר הפוך מהטבעי: חיטה לפני שעורה - למרות ששעורה בשלה ראשונה
-
-זית לפני תמר - למרות שתמר בשל ראשונה (יולי-אוקטובר) לפני הזית (אוקטובר-דצמבר)
-
-ההסבר הגאוני: עקרון הקדימה הכפולה
-
-חז"ל הבינו שהפסוק מלמד על שני עקרונות במקביל: עקרון א': הפסוק מכיר את סדר הטבע
-
-הפסוק מוכיח שהתורה מכירה את סדר הגידול הטבעי: המחזור הראשון מסודר בעיקר לפי זמני בשלה
-
-הקשר לחגים מבוסס על זמני הגידול הטבעיים
-
-עקרון ב':</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 6/8)</h2><div class="fit"><p class="txt p">הפסוק מלמד על סדר חשיבות רוחני
-
-אך במקומות מסוימים הפסוק מקדים במודע את החשוב על הקודם בזמן: חיטה קודמת לשעורה - כי היא עיקר מזונו של אדם
-
-זית קודם לתמר - כי שמן הזית נחוץ למאור המקדש
-
-מכאן למדו חז"ל את הכלל הגדול
-
-"כל המוקדם לארץ קודם לברכה" - הפסוק מלמד שבעניינים רוחניים (ברכות, קדושה) אין מקדימים לפי סדר הטבע, אלא לפי סדר החשיבות הרוחנית. המבנה המושלם של הפסוק
-
-רמה א': זמני גידול טבעיים (הבסיס החקלאי)
-
-רמה ב': קשרי חגים יהודיים (מחזור הזמן הקדוש)
-
-רמה ג': סדר חשיבות הלכתית (מערכת הברכות)
-
-רמה ד':</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 7/8)</h2><div class="fit"><p class="txt p">סמליות רוחנית עמוקה (משמעויות פנימיות)
-
-המסקנה המעמיקה
-
-הפסוק בנוי כמבנה רב-שכבתי מבריק המשלב: הכרה עמוקה בטבע - הפסוק מוכיח שהתורה מכירה את זמני הגידול
-
-חיבור לזמן הקדוש - הקשר בין מחזור החקלאי למחזור החגים
-
-עקרון רוחני מובחן - בעניינים קדושים אין מקדימים לפי הטבע אלא לפי החשיבות
-
-מערכת הלכתית מעשית - הכללים לסדר הברכות
-
-החידוש מראה כיצד הפסוק מלמד אותנו שהיהדות אינה מתעלמת מהטבע, אלא מכירה אותו לעומק ובונה עליו מערכת רוחנית מושלמת.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המעגל הקסום של החגים! (הֶמְשֵׁךְ 8/8)</h2><div class="fit"><p class="txt p">הרלוונטיות לימינו
-
-חידוש זה מראה כיצד התורה מציגה גישה מאוזנת בין הכרת הטבע להבנה רוחנית - עיקרון שרלוונטי מאוד לדורנו, שבו אנו מחפשים איזון בין ידע מדעי לערכים רוחניים.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Lm42TDmhXqxUOFSZ_g9m2.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;בוקר טוב!&quot; קראה שעורה הקטנה</h2><div class="fit"><p class="txt sub">&quot;היום פסח! זמן החירות שלנו!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/TIaP2IBRBH6lYiCphgMlZ.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">שעורה הייתה גאה מאוד!</h2><div class="fit"><p class="txt sub">ממנה עושים את העומר הראשון בפסח</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/NAEEPa9HecNtImIWCX0Pj.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">אחרי 49 יום של ספירה...</h2><div class="fit"><p class="txt sub">הגיע תורה של חיטה הזהובה!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/23bYKZotX8055jDX7r5Wu.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;הגיע זמני!&quot; אמרה חיטה בשמחה</h2><div class="fit"><p class="txt sub">&quot;היום שבועות!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/iW-ItCzW_0UtvxPQIlQiI.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">רק בשבועות מביאים שתי לחם חדשים למקדש</h2><div class="fit"><p class="txt sub">חיטה היא הלחם הטעים ביותר!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/rNL7MKFXZxO97JYYQyYGq.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">באמצע הקיץ החם</h2><div class="fit"><p class="txt sub">גפן האמיצה הכינה ענבים ענקיים!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/mNXCEiZGHe1r7Bv8JEWWt.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">לפני הרבה שנים, 12 מרגלים הלכו לרגל בארץ ישראל</h2><div class="fit"><p class="txt sub">והם מצאו ענבים ענקיים!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/FP3Kmlv6-8a_sHKrNhHBR.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">ענבים כל כך גדולים שצריכו שמונה אנשים לשאת אותם!</h2><div class="fit"><p class="txt sub">זה הוכיח כמה ארץ ישראל מבורכת</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Ffjj5XjGvahKuYxlxoRg_.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">כשהקיץ היה במיטבו</h2><div class="fit"><p class="txt sub">תאנה המתוקה החלה להבשיל</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Vd7_XbttR9Ncangq6nfrj.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;יופי!&quot; קראה תאנה</h2><div class="fit"><p class="txt sub">&quot;הגיע ט&quot;ו באב - החג הכי מתוק של הקיץ!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/psEmjAcEGav6HjgoEyhlI.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">ט&quot;ו באב - היום שבו התאנים מבשילים</h2><div class="fit"><p class="txt sub">והופכים מתוקים כמו דבש!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/1onV6J4m-sHFOoB4qIzRw.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">כשאלול הגיע</h2><div class="fit"><p class="txt sub">רימון האדום התכונן לחג הגדול!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/HIhYM8gfdXJMUDGSGD8Rj.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;ראש השנה מגיע!&quot; הכריז רימון בשמחה</h2><div class="fit"><p class="txt sub">&quot;השנה החדשה מתחילה!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/w5T1HJGVnIU3VsYlJc32b.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;יהיו זכויותיכם מרובות כמו הזרעים שלי!&quot;</h2><div class="fit"><p class="txt sub">בירך רימון את כל המשפחות</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ZVQHzq13ktuVGjE_OIUC_.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">אחרי ראש השנה ויום כיפור</h2><div class="fit"><p class="txt sub">הגיע תורו של תמר הגבוה!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ShaxPkjKJIRUVRdvVVQTa.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;זמן סוכות!&quot; קרא תמר מלמעלה גבוה</h2><div class="fit"><p class="txt sub">&quot;בואו נבנה סוכה יחד!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ohMMfxCevpHrxzgqPPhqV.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">תמר נותן צל נחמד לסוכה</h2><div class="fit"><p class="txt sub">והוא גם חלק מארבעת המינים!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/IIdCoQyvRSPpqhL_Qg6ih.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">כשהחורף הגיע והכל היה חשוך</h2><div class="fit"><p class="txt sub">זית הקטן קרא: &quot;הגיעה שעתי!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/cW9O7JraI7Q2WqPxoY8XS.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;חנוכה כאן!&quot; אמר זית הקטן</h2><div class="fit"><p class="txt sub">זית קטן, אבל השמן שלו הכי חשוב!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/5EhTgatJd5uM9I2dXclG_.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;במקדש מצאו רק קנקן קטן אחד של השמן שלי</h2><div class="fit"><p class="txt sub">אבל הוא בער שמונה ימים שלמים!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/-cpm1Gr7LUU7QU9LT7lfF.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;זה היה נס!</h2><div class="fit"><p class="txt sub">ולכן כל שנה בחנוכה מדליקים נרות שמונה ימים!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/W18mkUQiSpfGFhDL5q_Va.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">כשחנוכה נגמר</h2><div class="fit"><p class="txt sub">כל שבעת החברים התכנסו יחד</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/9ikFcm_ZeaOPsdGznpKbX.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">&quot;רואים?&quot; אמרה שעורה</h2><div class="fit"><p class="txt sub">&quot;אנחנו מלווים את כל השנה!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/rjulZjDBaLkDrlJCXunZz.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מפסח... דרך הקיץ... ועד אלול... והחורף</h2><div class="fit"><p class="txt sub">&quot;אנחנו הלוח השנה החי של עם ישראל!&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/MC47lBEtqfbWfprrp_S86.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🌾 בפסח - שעורה והעומר</h2><div class="fit"><p class="txt sub">🍞 בשבועות - חיטה ושתי הלחם</p><p class="txt sub">🍇 בקיץ - גפן של המרגלים</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Mz-jsz8f0i4BYj3Qn1yhT.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🍯 בט&quot;ו באב - תאנה המתוקה</h2><div class="fit"><p class="txt sub">🔴 בראש השנה - רימון הזרעים</p><p class="txt sub">🌴 בסוכות - תמר ולולב</p><p class="txt sub">🫒 בחנוכה - זית השמן</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/IZXcpZWku0YKqGxswnG2o.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">כל פעם שאוכלים פרי - זוכרים חג</h2><div class="fit"><p class="txt sub">כל פעם שמגיע חג - זוכרים את הפרי</p><p class="txt sub">זה המעגל הקסום של ארץ ישראל!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/XILAU5rLccOafRmT8zD_d.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🎵 &quot;שבעת המינים, חברים טובים</h2><div class="fit"><p class="txt sub">מלווים אותנו בכל החגים</p><p class="txt sub">מפסח ועד חנוכה</p><p class="txt sub">שוב ארץ ישראל בלב!&quot; 🎶</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/zHodU09Hs-4Y7WmSVHIjQ.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🤔 שאלות למחשבה:</h2><div class="fit"><p class="txt sub">• איזה מהחברים הכי מעניין אתכם?</p><p class="txt sub">• באיזה חג הכי אוהבים לאכול שבעת המינים?</p><p class="txt sub">• איך שבעת המינים עוזרים לנו לזכור את השם?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/mVXrOqGkrrnp74L5cxHA1.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🧩 החידה שלנו:</h2><div class="fit"><p class="txt sub">&quot;אני קטן אבל השמן שלי חשוב,</p><p class="txt sub">בחנוכה אני עוזר לכולם להאיר,</p><p class="txt sub">מי אני?&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/tg0dviqKCswfbH_hsg5Op.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🎨 בואו ניצור יחד:</h2><div class="fit"><p class="txt sub">נצייר את שבעת החברים שלנו</p><p class="txt sub">ונכתב איזה חג כל אחד מהם אוהב!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/RL0b7Ko2Mh0kIgTwADjva.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">משחק &quot;מי אני?&quot;</h2><div class="fit"><p class="txt sub">ילד מקבל כרטיס עם אחד מהמינים וחייב לנחש</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/UylHAnS0GphH92sb5mX4A.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">משחק &quot;המרוץ לחג&quot;</h2><div class="fit"><p class="txt sub">סידור כרטיסי המינים לפי סדר החגים</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ZtzELVtMlMpXKAr4c_TrN.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">יצירת לוח שנה עם שבעת המינים</h2><div class="fit"><p class="txt sub">פעילות מהנה לבית</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/V2t2bWhk7GWbx23OXCoTD.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">בכל חג לזכור איזה מין קשור אליו</h2><div class="fit"><p class="txt sub">בזמן אכילת פירות - לשאול &quot;באיזה חג אוכלים אותי?&quot;</p><p class="txt sub">יצירת מסורת משפחתית עם שבעת המינים</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/UW0kLPgMOW2rW7MAw1c79.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🎭 כל שבעת החברים מברכים שנה טובה! 🌟</h2><div class="fit"></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/OzukZ0-MllH25twKdcOhj.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/2zhgleswv6gbyj9" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 🌟 שבעת החברים וחגי השנה 🌟</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "udPQqmNlG5VO2lokWL/MBQ==", "i": "Kzam3df13k66D3Yq", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

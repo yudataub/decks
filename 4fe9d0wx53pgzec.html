@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: שינוי המגמה במגורים בחברה החרדית – בהתבסס על המחקר האחרון של המכון לאסטרטגיה ומדיניות חרדית (מבוסס סקר מאפריל 2025), מתרחש שינוי משמעותי בהתנהגות המגורים של הציבור החרדי. השינוי הזה מונ…"><title>שינוי המגמה במגורים בחברה החרדית</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>שינוי המגמה במגורים בחברה החרדית</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="שינוי המגמה במגורים בחברה החרדית">
-<meta property="og:description" content="מצגת: שינוי המגמה במגורים בחברה החרדית – בהתבסס על המחקר האחרון של המכון לאסטרטגיה ומדיניות חרדית (מבוסס סקר מאפריל 2025), מתרחש שינוי משמעותי בהתנהגות המגורים של הציבור החרדי. השינוי הזה מונ…">
+<meta property="og:description" content="שינוי המגמה במגורים בחברה החרדית">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-4fe9d0wx53pgzec.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,58 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/4fe9d0wx53pgzec.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">שינוי המגמה במגורים בחברה החרדית</h2><div class="fit"><p class="txt p">בהתבסס על המחקר האחרון של המכון לאסטרטגיה ומדיניות חרדית (מבוסס סקר מאפריל 2025), מתרחש שינוי משמעותי בהתנהגות המגורים של הציבור החרדי.</p><p class="txt p">השינוי הזה מונע בעיקר מיוקר המחיה הגבוה, שמקשה על רכישת דירות בערים מסורתיות כמו ירושלים ובני ברק, ומאלץ משפחות חרדיות להתאים את עצמן למציאות הכלכלית החדשה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/UzOgBu-4gVWWuRhmsRAdy.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מחקר מקיף על מגמות הדיור</h2><div class="fit"><p class="txt p">המחקר, שכלל אלפי משיבים חרדים, מציג "תזוזות טקטוניות" בדפוסי המגורים ומדגיש נכונות גוברת להתפשר על מודלים מסורתיים לטובת פתרונות זולים ומגוונים יותר.</p><p class="txt p">הנתונים מצביעים על שינויים משמעותיים בשלושה תחומים עיקריים: שכירות ארוכת טווח, מעבר לפריפריה, ונכונות לחיות בשכנות מעורבת.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/qd_u_o1GZPhy8k1Xk99OR.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">נתונים מרכזיים על שכירות</h2><div class="fit"><p class="txt sub">הורים ללא יכולת סיוע</p><p class="txt p">מההורים החרדים בגילאי 44–59 מעריכים שלא יוכלו לספק לילדיהם סיוע כספי דומה לזה שקיבלו הם בעצמם לרכישת דירה</p><p class="txt sub">נכונות לשכירות</p><p class="txt p">שיעור הנכונים לשכור דירה עלה מ-20% (בסקרים קודמים) לכ-40% כיום</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">הסיבות למעבר לשכירות</h2><div class="fit"><p class="txt p">יוקר הדיור מונע רכישה, והחיבור לאינטרנט מאפשר חיפוש הזדמנויות זולות יותר דרך אתרים כמו יד2.</p><p class="txt p">דירה בפריפריה עולה כ-2,000–3,000 ש"ח לחודש בשכירות, לעומת 5,000+ במרכז, מה שהופך את האפשרות הזו לאטרקטיבית יותר עבור משפחות חרדיות.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Il_g2eULmYcY7aN3rnTCx.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מעבר לפריפריה</h2><div class="fit"><p class="txt sub">השינוי בפיזור הגיאוגרפי</p><p class="txt p">במקום להישאר בקו ירושלים-בני ברק, חרדים רבים עוברים לערי פריפריה צפונית או דרומית, שבהן התכנון העירוני כולל שכונות ייעודיות חרדיות או מעורבות.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/1IJgf7i-kV29uIqNhRz_0.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">נתונים על המעבר לפריפריה</h2><div class="fit"><p class="txt sub">רכישות בפריפריה</p><p class="txt p">יותר מ-50% מרכישות הדיור החרדיות בשנים האחרונות מתבצעות בפריפריה (למשל, קריית גת, נתניה, עפולה או אשדוד)</p><p class="txt sub">עלייה בהגירה</p><p class="txt p">עלייה של כ-15%–30% בשיעור ההגירה לפריפריה בהשוואה ל-2010–2020</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">הסיבות למעבר לפריפריה</h2><div class="fit"><p class="txt p">מחירי דירות בפריפריה נמוכים בכ-30%–50% ממחירי המרכז, והלחץ הכלכלי (כולל משפחות עם 5–10 ילדים) הופך את זה להכרחי.</p><p class="txt p">המחקר מציין גם השפעה של תכנון מואץ של ערים חרדיות חדשות, שמפחית את תחושת הבידוד.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/RoD7vOf1EvxtQSsrDRW8N.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">נכונות לחיות בשכנות לחילונים</h2><div class="fit"><p class="txt sub">השינוי הרדיקלי ביותר</p><p class="txt p">בעבר, רוב החרדים נרתעו ממגורים בערים או שכונות חילוניות מחשש להשפעות תרבותיות. כיום, יש פתיחות גוברת, במיוחד בקרב צעירים, להתגורר בשכנות מעורבת.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/GPClcRurJbopvcSuNW23g.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">נתונים על מגורים מעורבים</h2><div class="fit"><p class="txt sub">נרתעים ממגורים מעורבים</p><p class="txt p">ירידה בשיעור הנרתעים ממגורים מעורבים מ-70%–80% (בשנים קודמות) לכ-50% כיום</p><p class="txt sub">צעירים פתוחים יותר</p><p class="txt p">מהחרדים הצעירים (18–35) מביעים נכונות להתגורר בערים מעורבות, לעומת 25% בקרב מבוגרים</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">הסיבות לנכונות למגורים מעורבים</h2><div class="fit"><p class="txt p">יוקר המחיה הוא הגורם העיקרי – משפחות לא יכולות להרשות לעצמן להישאר בבועה חרדית יקרה, והלחץ הכלכלי גובר על החששות הקהילתיים.</p><p class="txt p">גורמים נוספים: חשיפה לאינטרנט, שינויים חברתיים (כמו תעסוקה מעורבת) והתכנון הממשלתי שמעודד אינטגרציה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/3PG1aO3Zna7eTqLHzobuR.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">דוגמאות למעברים לערים מעורבות</h2><div class="fit"><p class="txt p">דוגמאות מהכתבה והמחקר כוללות מעברים לקריית גת או נתניה, שבהן שכונות חילוניות סמוכות לשכונות חרדיות חדשות.</p><p class="txt p">משפחות עוברות מקהילות צפופות לאזורים עם תשתיות חדשות, כמו פרויקטים ממשלתיים שמתכננים 100,000 יחידות דיור חרדיות עד 2030.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/bmYsKm8kqHro3bKwgb97_.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">השלכות כלליות</h2><div class="fit"><p class="txt sub">תגובה ללחצים כלכליים</p><p class="txt p">השינויים האלה משקפים "תגובה חדה ללחצים כלכליים", כפי שמציין המכון, ומצביעים על התאמה של החברה החרדית למציאות הישראלית הרחבה יותר.</p><p class="txt sub">אתגרים חדשים</p><p class="txt p">שמירה על זהות קהילתית, צורך בתשתיות (כמו בתי כנסת ובתי ספר חרדיים בפריפריה) ופוטנציאל לקונפליקטים עם אוכלוסיות חילוניות.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">המלצות המחקר</h2><div class="fit"><p class="txt p">המחקר ממליץ על מדיניות ממשלתית שתתמוך בתכנון ערים מעורבות ומסובסדות כדי למנוע משבר דיור.</p><p class="txt p">יש צורך בהתאמת תשתיות קהילתיות לצרכי האוכלוסייה החרדית באזורי הפריפריה והערים המעורבות, כדי לאפשר שמירה על אורח החיים לצד ההתאמות הכלכליות.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/auT6c9U8_TiT4xgNnp-zG.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">סיכום: מגמות חדשות בדיור החרדי</h2><div class="fit"><p class="txt sub">שכירות ארוכת טווח</p><p class="txt p">עלייה מ-20% ל-40% בנכונות לשכירות כפתרון קבע</p><p class="txt sub">מעבר לפריפריה</p><p class="txt p">יותר מ-50% מהרכישות החרדיות מתבצעות בערי פריפריה</p><p class="txt sub">מגורים מעורבים</p><p class="txt p">45% מהצעירים החרדים מוכנים לגור בשכנות לחילונים</p><p class="txt p">החברה החרדית עוברת שינויים משמעותיים בדפוסי המגורים, תוך התאמה למציאות הכלכלית המשתנה ושמירה על ערכי הקהילה.</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/4fe9d0wx53pgzec" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 שינוי המגמה במגורים בחברה החרדית</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "tbR2+sc8re7OPG7aB7KlOQ==", "i": "zjMjWqoDU/YvyYL2", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב – 🎮 רעיון המשחק המתקדם: שם המשחק: &quot;מה ההבדל? השכל לבד VS השכל עם הנשמה&quot; מטרת המשחק: להראות לילדים שאפילו כשהשכל צודק - איך אנחנו עושים דברים זה מה שקובע…"><title>משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב">
-<meta property="og:description" content="מצגת: משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב – 🎮 רעיון המשחק המתקדם: שם המשחק: &quot;מה ההבדל? השכל לבד VS השכל עם הנשמה&quot; מטרת המשחק: להראות לילדים שאפילו כשהשכל צודק - איך אנחנו עושים דברים זה מה שקובע…">
+<meta property="og:description" content="משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-720804ax8igoxi7.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,57 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/720804ax8igoxi7.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">🎯 משחק &quot;השכל לבד מול השכל+נשמה&quot; - גרסה מקצועית</h2><div class="fit"><p class="txt sub">🎮 רעיון המשחק המתקדם:</p><p class="txt sub">שם המשחק: &quot;מה ההבדל? השכל לבד VS השכל עם הנשמה&quot;</p><p class="txt sub">מטרת המשחק:</p><p class="txt p">להראות לילדים שאפילו כשהשכל צודק - <b>איך</b> אנחנו עושים דברים זה מה שקובע אם נהיה מאושרים או עצובים!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/7TWEYEXGP19QpMFN91kRO.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">🎭 מבנה המשחק החדש</h2><div class="fit"><p class="txt sub">הצגת המקרה</p><p class="txt p">🛌 בבוקר השעון מצלצל... יוסי עייף מאוד, אבל צריך לקום לבית הכנסת</p><p class="txt sub">תשובות שלוש הדמויות</p><p class="txt li">• 💪 הגוף: "עוד 5 דקות במיטה!"</p><p class="txt li">• 🧠 השכל: "צריך לקום, יש תפילה!"</p><p class="txt li">• ✨ הנשמה: "זמן להתחבר לה'!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/sgXcAdeOjSEM3464pHewc.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">החידוש - שני סיפורים מקבילים!</h2><div class="fit"><p class="txt sub">🎬 סיפור A: יוסי מקשיב רק לשכל</p><p class="txt p">יוסי אומר: "השכל צודק, צריך לקום" אבל הוא קם בכבדות, מתלונן: "אוף, למה צריך לקום כל כך מוקדם?" "אלוהים, למה אתה לא נותן לי עוד קצת לישון?" הוא הולך לבית הכנסת עצוב ומתלונן...</p><p class="txt sub">🎬 סיפור B: יוסי מקשיב לשכל+נשמה</p><p class="txt p">יוסי אומר: "השכל צודק, וגם הנשמה מתרגשת!" הוא קם בשמחה וחושב: "וואי, איזה כיף! עוד רגע אני אתחבר לה'!" "התפילה תיתן לי כוח ושמחה לכל היום" הוא הולך לבית הכנסת עם חיוך גדול...</p><p class="txt sub">השאלה הגדולה לכיתה:</p><p class="txt p">❓ שני הילדים עשו את אותו הדבר - קמו והלכו לבית הכנסת אבל איך הם הרגישו? מי יהיה מאושר יותר כל היום? מי אלוהים מעדיף - מי שעושה מצוות בכעס או בשמחה?</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">יוסי השכלתן - עושה אבל עצוב</h2><div class="fit"><p class="txt sub">😔 יוסי מקשיב רק לשכל:</p><p class="txt p">"צריך לקום... אבל כמה חבל על השינה"</p><p class="txt p">הוא עושה - אבל בלי שמחה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/18dCND8FNJa_oxVdYJv50.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">יוסי הנשמתי - עושה בשמחה</h2><div class="fit"><p class="txt sub">😊 יוסי מקשיב לשכל עם הנשמה:</p><p class="txt p">"איזה כיף! עוד רגע אתחבר לה'!"</p><p class="txt p">הוא עושה - עם שמחה גדולה!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/sgXcAdeOjSEM3464pHewc.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">🎯 10 מקרים מפורטים למשחק המתקדם</h2><div class="fit"><p class="txt sub">השעון מצלצל</p><p class="txt p"><b>שכל לבד:</b> קם בכעס → יום קשה</p><p class="txt p"><b>שכל+נשמה:</b> קם בשמחה → יום מלא ברכה</p><p class="txt sub">עזרה לאמא במטבח</p><p class="txt p"><b>שכל לבד:</b> "חייב לעזור" → עוזר בעצלות</p><p class="txt p"><b>שכל+נשמה:</b> "איזה כיף לעשות חסד!" → עוזר בשמחה</p><p class="txt sub">לימוד לבחינה</p><p class="txt p"><b>שכל לבד:</b> "חייב לקבל ציון טוב" → לחץ ופחד</p><p class="txt p"><b>שכל+נשמה:</b> "אני רוצה להבין ולהתפתח!" → למידה מהנה</p><p class="txt sub">נתינת צדקה</p><p class="txt p"><b>שכל לבד:</b> "צריך לתת" → נותן בכעס על הכסף</p><p class="txt p"><b>שכל+נשמה:</b> "איזה זכות לעזור!" → נותן בשמחה</p><p class="txt sub">כיבוד הורים</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">🎯 10 מקרים מפורטים למשחק המתקדם (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p"><b>שכל לבד:</b> "זה מה שצריך" → מכבד בכפייה</p><p class="txt p"><b>שכל+נשמה:</b> "אני אוהב אותם!" → מכבד באהבה</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">עוד מקרים למשחק</h2><div class="fit"><p class="txt sub">תפילה במניין</p><p class="txt p"><b>שכל לבד:</b> "חייב להשלים מניין" → מתפלל בלי כוונה</p><p class="txt p"><b>שכל+נשמה:</b> "מדבר עם ה'!" → מתפלל בכוונה</p><p class="txt sub">שמירת שבת</p><p class="txt p"><b>שכל לבד:</b> "אסור לי לעשות" → מרגיש מוגבל</p><p class="txt p"><b>שכל+נשמה:</b> "יום מלכה מיוחד!" → נהנה מהקדושה</p><p class="txt sub">אמירת ברכה</p><p class="txt p"><b>שכל לבד:</b> "צריך לברך לפני אוכל" → אומר מהר</p><p class="txt p"><b>שכל+נשמה:</b> "מודה לה' על הטוב!" → מברך בכוונה</p><p class="txt sub">לימוד תורה</p><p class="txt p"><b>שכל לבד:</b> "חייב ללמוד" → לומד בעצלות</p><p class="txt p"><b>שכל+נשמה:</b> "התורה היא חיי!" → לומד בהתלהבות</p><p class="txt sub">סליחה לחבר</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">עוד מקרים למשחק (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p"><b>שכל לבד:</b> "זה הדבר הנכון" → סולח בכעס</p><p class="txt p"><b>שכל+נשמה:</b> "אני רוצה שלום!" → סולח באהבה</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">🎭 פורמט המשחק החדש</h2><div class="fit"><p class="txt sub">שלב א&#x27;: הצגת המקרה</p><p class="txt p">מורה מקריא את המקרה הבסיסי</p><p class="txt sub">שלב ב&#x27;: שלוש הדמויות עונות</p><p class="txt p">קבוצות נותנות תשובות (גוף/שכל/נשמה)</p><p class="txt sub">שלב ג&#x27;: שני הסיפורים</p><p class="txt p">מורה מספר את שני הגרסאות:</p><p class="txt li">• "מה יקרה אם יוסי יעשה רק עם השכל?"</p><p class="txt li">• "מה יקרה אם יוסי יעשה עם שכל+נשמה?"</p><p class="txt sub">שלב ד&#x27;: השאלות לכיתה</p><p class="txt li">• "איך כל יוסי ירגיש?"</p><p class="txt li">• "מי יהיה מאושר יותר?"</p><p class="txt li">• "מה ה' מעדיף?"</p><p class="txt li">• "איך אתם רוצים לעשות מצוות?"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/v8lmRpx004Rp3YHdDI50O.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">📊 מערכת ניקוד מתקדמת</h2><div class="fit"><p class="txt sub">נקודות רגילות:</p><p class="txt p">זיהוי נכון של רגש = <b>1 נקודה</b></p><p class="txt p">הסבר למה זה טוב/רע = <b>2 נקודות</b></p><p class="txt p">דוגמה אישית = <b>3 נקודות</b></p><p class="txt sub">נקודות בונוס:</p><p class="txt p">ציטוט פסוק על שמחה במצוות = <b>5 נקודות</b></p><p class="txt p">רעיון יצירתי איך לעורר שמחה = 4 נקודות</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/DGFKBsS4RfiQq43PJE1MT.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">המצוות הכבדות</h2><div class="fit"><p class="txt sub">😰 כשעושים מצוות רק עם השכל:</p><p class="txt p">מצוות = משימות כבדות ומתישות</p><p class="txt p">"אוף, עוד דבר שחייב לעשות..."</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/GC8B0G5zc7-UM1fgV6Kxe.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">המצוות השמחות</h2><div class="fit"><p class="txt sub">😍 כשעושים מצוות עם שכל+נשמה:</p><p class="txt p">מצוות = מתנות ויהלומים יקרים!</p><p class="txt p">"איזה כיף! עוד הזדמנות להתחבר לה'!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/TZgUsgwcjjTDdTvpLTqqQ.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">🏆 המסר המרכזי של המשחק</h2><div class="fit"><p class="txt sub">💎 הסוד הגדול:</p><p class="txt p">השכל אומר לנו <b>מה</b> לעשות ✓</p><p class="txt p">אבל הנשמה אומרת לנו <b>איך</b> לעשות! ✨</p><p class="txt p"><b>עם שמחה = חיים מאושרים!</b></p><p class="txt p"><b>בלי שמחה = חיים קשים!</b></p><p class="txt p">🎯 המשחק המתקדם הזה יביא לפריצת דרך אמיתית אצל הילדים כי הוא מראה שהבעיה היא לא <b>מה</b> לעשות אלא <b>איך</b> לעשות!</p><p class="txt p">זה מועצם במיוחד לגילאי יסודי שמתחילים להרגיש שמצוות זה "חובות כבדות" - המשחק יראה להם שזה יכול להיות ההפך הגמור! 🚀</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/2AIMwJCaYuCunECvDoViC.png" alt="" loading="lazy"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/720804ax8igoxi7" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='lazy'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "8YY/fWMMbKxIWGbh83ecHg==", "i": "FmLSzTt860LsO65L", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

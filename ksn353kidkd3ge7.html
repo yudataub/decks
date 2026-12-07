@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל – בואו נצלול לעומק הבנתו המיוחדת של הגרש&quot;ז אויערבך זצ&quot;ל בנוגע למהות מצוות נר חנוכה. נגלה יחד את המשמעות העמוקה מאחורי הדין המפתיע &quot;כבתה אין זקוק לה&quot; ואי…"><title>סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל">
-<meta property="og:description" content="מצגת: סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל – בואו נצלול לעומק הבנתו המיוחדת של הגרש&quot;ז אויערבך זצ&quot;ל בנוגע למהות מצוות נר חנוכה. נגלה יחד את המשמעות העמוקה מאחורי הדין המפתיע &quot;כבתה אין זקוק לה&quot; ואי…">
+<meta property="og:description" content="סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-ksn353kidkd3ge7.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,58 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/ksn353kidkd3ge7.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל</h2><div class="fit"><p class="txt p">בואו נצלול לעומק הבנתו המיוחדת של הגרש"ז אויערבך זצ"ל בנוגע למהות מצוות נר חנוכה. נגלה יחד את המשמעות העמוקה מאחורי הדין המפתיע "כבתה אין זקוק לה" ואיך הוא משקף תובנה מהפכנית על מטרת המצווה.</p><p class="txt p">Last edited almost 2 years ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/GzrDNGvjPKcmgt-nPKs84.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הקושיא המתעוררת</h2><div class="fit"><p class="txt sub">נר חנוכה</p><p class="txt p">כבתה אין זקוק לה - אין חובה לחזור ולהדליק</p><p class="txt sub">מנורת המקדש</p><p class="txt p">כבתה זקוק לה - חובה להדליק מחדש</p><p class="txt sub">נרות שבת</p><p class="txt p">אם כבו מבעוד יום, מצווה לשוב ולהדליקם</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">יסוד מחודש של הגרש&quot;ז</h2><div class="fit"><p class="txt sub">מצוות המועדים הרגילות</p><p class="txt p">סוכה, לולב, מצה - נועדו רק להזכיר את הנס שהיה</p><p class="txt sub">נרות חנוכה</p><p class="txt p">עיקר מצוותם לעורר את האדם להודות ולהלל</p><p class="txt sub">הנרות כאמצעי</p><p class="txt p">הנרות הם רק אמצעי להתעוררות ההודאה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/fkmT40IUwpcd_ZEF6GY_b.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הבנה חדשה בדין &quot;כבתה אין זקוק לה&quot;</h2><div class="fit"><p class="txt sub">הדלקת הנר</p><p class="txt p">הנר הוא רק אמצעי להודאה</p><p class="txt sub">התעוררות להודאה</p><p class="txt p">ברגע שהדליק - כבר התעורר להודות</p><p class="txt sub">השגת המטרה</p><p class="txt p">ההודאה היא המטרה, לא האור עצמו</p><p class="txt sub">סיום המצווה</p><p class="txt p">כיון שהתעורר להודאה - הושגה המטרה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/EUbKTZ5AA9fiis7QX2yJk.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">משל להבנת העניין</h2><div class="fit"><p class="txt sub">המפתח</p><p class="txt p">נועד לפתוח את הדלת</p><p class="txt sub">הדלת</p><p class="txt p">אחרי שנפתחה - אין צורך במפתח</p><p class="txt sub">הנר</p><p class="txt p">נועד לפתוח את שערי ההודאה</p><p class="txt sub">ההודאה</p><p class="txt p">אחרי שנפתחו השערים - הושגה המטרה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/theme_images/standard/8fbf60e51bbd48d1bee2b684aa15c832/original/Blues---3.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">המשמעות העמוקה לעבודת ה&#x27;</h2><div class="fit"><p class="txt sub">התעוררות הלב</p><p class="txt p">מצוות כנר חנוכה</p><p class="txt sub">התוצאה החיצונית</p><p class="txt p">מצוות שמטרתן התוצאה</p><p class="txt sub">הפעולה עצמה</p><p class="txt p">מצוות שמטרתן הפעולה</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">העומק בנוסח &quot;הנרות הללו&quot;</h2><div class="fit"><p class="txt sub">הנרות</p><p class="txt p">הם רק הפתח והדרך</p><p class="txt sub">המטרה האמיתית</p><p class="txt p">ההודאה וההלל לקב"ה</p><p class="txt sub">התהליך</p><p class="txt p">מהדלקה חיצונית להתעוררות פנימית</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/fOvnqC-U-wi40kEpCAcO-.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">סיכום: מהות מצוות נר חנוכה</h2><div class="fit"><p class="txt sub">הדלקת הנר</p><p class="txt p">פעולה חיצונית המעוררת את הלב</p><p class="txt sub">התעוררות להודאה</p><p class="txt p">הנר מעורר את האדם להכיר בניסי ה'</p><p class="txt sub">הודאה והלל</p><p class="txt p">המטרה האמיתית של המצווה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/zdlb4Qb1FL8GXy0dB_VXJ.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/ksn353kidkd3ge7" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 סוד &quot;כבתה אין זקוק לה&quot; במשנתו של הגרש&quot;ז אויערבך זצ&quot;ל</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "a1y/pBNN+wDxfYm8s5L99A==", "i": "/30ZoiXL5xA+TXyr", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

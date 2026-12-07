@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: מיני ישראל - לטרון – פארק מיניאטורות בלטרון המציג דגמים של אתרים בישראל, כולל בית המקדש. בית המקדש, או בית המקדש, עומד כאבן יסוד בהיסטוריה היהודית, ברוחניות וזהות לאומית.…"><title>מיני ישראל - לטרון</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>מיני ישראל - לטרון</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="מיני ישראל - לטרון">
-<meta property="og:description" content="מצגת: מיני ישראל - לטרון – פארק מיניאטורות בלטרון המציג דגמים של אתרים בישראל, כולל בית המקדש. בית המקדש, או בית המקדש, עומד כאבן יסוד בהיסטוריה היהודית, ברוחניות וזהות לאומית.…">
+<meta property="og:description" content="מיני ישראל - לטרון">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-r76xys9b8kignix.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,58 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/r76xys9b8kignix.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">מיני ישראל - לטרון</h2><div class="fit"><p class="txt p">פארק מיניאטורות בלטרון המציג דגמים של אתרים בישראל, כולל בית המקדש.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/KIkgg5Qdcu1APAtwM2Wuc.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מבוא: מורשתו המתמשכת של בית המקדש בחינוך חוויתי</h2><div class="fit"><p class="txt p">בית המקדש, או בית המקדש, עומד כאבן יסוד בהיסטוריה היהודית, ברוחניות וזהות לאומית. זכרו ממשיך לעורר השראה ולעצב את החיים היהודיים, גם אלפי שנים לאחר חורבנו. עבור ילדים ומשפחות, התחברות למורשת עמוקה זו באמצעות למידה חוויתית מציעה השפעה עוצמתית ומתמשכת, והופכת נרטיבים היסטוריים מופשטים לחוויות מוחשיות ומרתקות.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/HeANrmBsFukCwCYkT33vU.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">יתרונות הלמידה החוויתית</h2><div class="fit"><p class="txt p">המעבר לחינוך חוויתי, שבו הלמידה מתרחשת באמצעות "עשייה" ומעורבות ישירה, מוכר באופן נרחב כיעיל במיוחד בטיפוח הבנה עמוקה יותר וחיבור רגשי. גישה זו, כפי שמודגש בהקשרים חינוכיים שונים, מאפשרת למשתתפים "לבנות משמעות משלהם" ו"לעורר מחשבות ודמיון".</p><p class="txt sub">שיפור בזכירת מידע</p><p class="txt p">אחוז התלמידים שזוכרים מידע טוב יותר לאחר למידה חוויתית</p><p class="txt sub">עלייה במוטיבציה</p><p class="txt p">אחוז התלמידים שמדווחים על מוטיבציה גבוהה יותר ללמידה</p><p class="txt sub">חיבור רגשי</p><p class="txt p">אחוז המשתתפים שחשים חיבור רגשי חזק יותר לנושא הנלמד</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">מוקדים מובילים לחינוך בנושא בית המקדש מחוץ לירושלים</h2><div class="fit"><p class="txt p">חלק זה מפרט מיקומים בולטים ותוכניות ניידות המציעות חוויות חינוכיות הקשורות לבית המקדש עבור ילדים ומשפחות ברחבי ישראל, באופן ספציפי מחוץ לירושלים.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/tgw4wffIFMrq-3OP4EwcO.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מיני ישראל, לטרון</h2><div class="fit"><p class="txt p">מיני ישראל, הממוקם בלטרון, מציע הזדמנות ייחודית לחקור את ציוני הדרך של המדינה במיניאטורה, כולל קטע ייעודי לבית המקדש.</p><p class="txt sub">מוקד התערוכה</p><p class="txt p">הפארק כולל את "ארץ התנ"ך ואוהל המקדש", הכולל מיניאטורות של בית המקדש. המבקרים יכולים לחוות סרט תלת מימד המציג את ישראל ממעוף הציפור, עם זמני הקרנה המפורסמים בכניסה לקולנוע. התערוכה נועדה לספק "חוויה עוצמתית לכל המשפחה" הקשורה לבית המקדש.</p><p class="txt sub">תוכן</p><p class="txt p">תערוכת המקדש כוללת "דגם בקנה מידה מושלם" של הכותל המערבי והר הבית בירושלים, עם דמויות זעירות המתארות אנשים מתפללים, במטרה להחיות את הסיפור. הפארק כולו מתוכנן לאפשר למבקרים "ללכת" בארץ ישראל מצפון לדרום, מה שהופך אותו לנגיש לכיסאות גלגלים, עגלות ותחבורה חשמלית.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">מיני ישראל - התאמה לגילאים ומצב נוכחי</h2><div class="fit"><p class="txt sub">התאמה לגילאים</p><p class="txt p">הפארק מתאים באופן כללי לילדים, עם פעילויות כמו חידות ומשחקי ניווט דיגיטלי הזמינים בכניסה כללית.</p><p class="txt sub">מצב נוכחי וביקורות</p><p class="txt p">ביקורות עדכניות מצביעות על חוויות מעורבות לגבי תחזוקת הדגמים בפארק. חלק מהמבקרים ציינו כי דגמים רבים "מתפוררים, חלקים מפורקים, שלטים דוהים, ומיושנים מאוד". אלמנטים דינמיים כמו רכבות ומתקני מים מדווחים כלא פעילים, וחלקים מסוימים בפארק עלולים להיות סגורים או לשמש למיזמים אחרים. עם זאת, דגם המקדש הספציפי עדיין מתואר על ידי חלק כ"בקנה מידה מושלם" ומציאותי.</p><p class="txt p">פרטי התקשרות: לבירורים כלליים בפארק, מספר הטלפון הוא 1700-559-559.</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/r76xys9b8kignix" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
- [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 מיני ישראל - לטרון</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "FYCtY794LnPFpHKnAwBxIA==", "i": "RnSq7KVd39ce48Wl", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

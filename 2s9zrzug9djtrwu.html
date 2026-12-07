@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: תכלת מכפר על לשון הרע: מבט מעמיק – שיעור זה מציע מבט מעמיק על הקשר בין צבע התכלת במעיל הכהן הגדול לבין תיקון חטא לשון הרע. נגלה משמעויות רוחניות עמוקות הנוגעות לאופן שבו אנו מביטים על ה…"><title>תכלת מכפר על לשון הרע: מבט מעמיק</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>תכלת מכפר על לשון הרע: מבט מעמיק</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="תכלת מכפר על לשון הרע: מבט מעמיק">
-<meta property="og:description" content="מצגת: תכלת מכפר על לשון הרע: מבט מעמיק – שיעור זה מציע מבט מעמיק על הקשר בין צבע התכלת במעיל הכהן הגדול לבין תיקון חטא לשון הרע. נגלה משמעויות רוחניות עמוקות הנוגעות לאופן שבו אנו מביטים על ה…">
+<meta property="og:description" content="תכלת מכפר על לשון הרע: מבט מעמיק">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-2s9zrzug9djtrwu.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,57 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/2s9zrzug9djtrwu.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">תכלת מכפר על לשון הרע: מבט מעמיק</h2><div class="fit"><p class="txt p">שיעור זה מציע מבט מעמיק על הקשר בין צבע התכלת במעיל הכהן הגדול לבין תיקון חטא לשון הרע. נגלה משמעויות רוחניות עמוקות הנוגעות לאופן שבו אנו מביטים על העולם ועל זולתנו.</p><p class="txt p">Last edited over 1 year ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Y-9au1h62FHKYgR38X3pn.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">תוכן העניינים</h2><div class="fit"><p class="txt sub">הסמליות של בגדי הכהונה</p><p class="txt p">הקשר העמוק בין בגדי הכהן הגדול למידות האדם ותיקון הנפש.</p><p class="txt sub">תכלת המעיל ומשמעותה</p><p class="txt p">הסמליות המיוחדת של צבע התכלת כמתקן לשון הרע.</p><p class="txt sub">ראייה רחבה וראייה מצומצמת</p><p class="txt p">המבט המתוקן על הזולת ועל העולם כדרך לתיקון הדיבור.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/uxduqWeSwYpborfyRLXHT.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הסמליות של בגדי הכהונה</h2><div class="fit"><p class="txt sub">הציץ</p><p class="txt p">מכפר על עזות פנים ומתקן את מחשבות האדם.</p><p class="txt sub">החושן</p><p class="txt p">מכפר על עיוות הדין ומביא משפט צדק.</p><p class="txt sub">האפוד</p><p class="txt p">מכפר על עבודה זרה ומחזק את האמונה.</p><p class="txt sub">המעיל</p><p class="txt p">מכפר על לשון הרע ומתקן את הדיבור.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">המעיל ותכונותיו הייחודיות</h2><div class="fit"><p class="txt sub">כולו תכלת</p><p class="txt p">נצטווה הכהן הגדול ללבוש מעיל שכולו צבוע בתכלת.</p><p class="txt sub">פעמונים ורימונים</p><p class="txt p">בשולי המעיל היו פעמונים המשמיעים קול בעת ההליכה.</p><p class="txt sub">דבר שבקול</p><p class="txt p">נועד לכפר על דבר שבקול - לשון הרע.</p><p class="txt sub">תיקון הראייה</p><p class="txt p">מעבר לקול, מכוון לתקן את אופן ההסתכלות שלנו.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/NnjfahTqQeNoUjj-997Le.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">תכלת המעיל - משמעות עמוקה</h2><div class="fit"><p class="txt sub">הסמל של הים</p><p class="txt p">התכלת דומה לים, והים דומה לרקיע. הרקיע דומה לכסא הכבוד.</p><p class="txt p">הצבע מעורר התבוננות במרחבי האינסוף ובגדולת הבורא.</p><p class="txt sub">ראייה כוללת</p><p class="txt p">כשמביטים בים השלם - רואים יופי מרהיב ותמונה שלמה.</p><p class="txt p">הים במלואו מעורר התפעלות ומראה את האחדות השלמה בבריאה.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">משל רבי אהרן קוטלר</h2><div class="fit"><p class="txt sub">ראיית הים</p><p class="txt p">כשמביטים בים השלם - רואים יופי מרהיב ותמונה מושלמת.</p><p class="txt sub">כוס מים מהים</p><p class="txt p">כשבוחנים רק כוס אחת ממי הים - רואים מים דלוחים.</p><p class="txt sub">ראייה מעוותת</p><p class="txt p">כך לשון הרע - התמקדות בפגם בודד במקום בשלמות האדם.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">לשון הרע - שורש בראייה מצומצמת</h2><div class="fit"><p class="txt sub">התמקדות בפגם</p><p class="txt p">המספר לשון הרע מתמקד בנקודת חולשה אחת ומתעלם מהשלמות.</p><p class="txt sub">עיוורון לטוב</p><p class="txt p">ראייה מצומצמת המחמיצה את מכלול האישיות והמעשים הטובים.</p><p class="txt sub">חוסר איזון</p><p class="txt p">שיפוט האדם על פי חיסרון בודד במקום ראייה מאוזנת ושלמה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/xyKfp598MqwmP7oIRR1k4.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">השוואה בין ראייה רחבה לראייה מצומצמת</h2><div class="fit"><p class="txt p">ראייה מצומצמת</p><p class="txt p">ראייה רחבה</p><p class="txt p">התמקדות בפגמים</p><p class="txt p">ראיית התמונה השלמה</p><p class="txt p">תפיסת האדם כ"כוס מים"</p><p class="txt p">תפיסת האדם כ"ים שלם"</p><p class="txt p">גורמת ללשון הרע</p><p class="txt p">מובילה להערכה ולכבוד</p><p class="txt p">ראיית פרטים שליליים</p><p class="txt p">ראיית האיזון והיופי הכללי</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Pmv-XVPJ1c3XhS2yJZ8rj.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הקשר בין הודאה ללשון הרע</h2><div class="fit"><p class="txt sub">תכלית הפה</p><p class="txt p">"לא נברא הפה אלא להודות ולא לדבר לשון הרע"</p><p class="txt sub">ראייה נכונה</p><p class="txt p">הודאה מבוססת על ראיית הטוב והיפה</p><p class="txt sub">לשון הרע</p><p class="txt p">נובע מראייה צרה המתמקדת בפגמים</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הודאה כהיפוך ללשון הרע</h2><div class="fit"><p class="txt sub">הכרת הטוב</p><p class="txt p">מי שרואה את הטוב בחייו, יראה גם את הטוב בזולתו.</p><p class="txt sub">התמקדות ברע</p><p class="txt p">מי שרואה רק את הרע בחברו, רואה גם את הרע בחייו.</p><p class="txt sub">דיבור חיובי</p><p class="txt p">הפה שנברא להודות ייטיב גם את דיבורו על אחרים.</p><p class="txt sub">דיבור שלילי</p><p class="txt p">הפה שאינו מודה, יתרגל לדבר רע על הכל.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">תיקון המבט - דרך לתיקון הדיבור</h2><div class="fit"><p class="txt sub">מודעות לנטייה</p><p class="txt p">הכרה בנטייה האנושית להתמקד בשלילי. זיהוי דפוסי המחשבה המעוותים שלנו.</p><p class="txt sub">אימון המבט</p><p class="txt p">תרגול של ראייה כוללת. חיפוש מכוון של הטוב והיפה בכל אדם.</p><p class="txt sub">שינוי הדיבור</p><p class="txt p">כשהמבט משתנה, גם הדיבור משתנה. המילים נובעות ממה שהלב רואה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/gWJEqBMKFA5--5_ij6R3q.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">תרגילים לשינוי הראייה</h2><div class="fit"><p class="txt sub">רשימת מעלות</p><p class="txt p">כתבו מדי יום שלוש מעלות שזיהיתם באדם שקשה לכם איתו.</p><p class="txt sub">&quot;משקפי תכלת&quot;</p><p class="txt p">דמיינו שאתם מביטים על העולם דרך צבע התכלת של הים.</p><p class="txt sub">חיפוש זכות</p><p class="txt p">תרגלו ללמד זכות על מעשה שלילי שראיתם. חפשו הסבר חיובי.</p><p class="txt sub">הודאה יומית</p><p class="txt p">הקדישו זמן מדי יום להודות על חמישה דברים טובים בחייכם.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/z7NDH4xqbhRmc2phoHzcU.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">היבטים נוספים של תכלת</h2><div class="fit"><p class="txt sub">בציצית</p><p class="txt p">פתיל תכלת בציצית מזכיר את כסא הכבוד ומעורר יראת שמים.</p><p class="txt sub">באבני החושן</p><p class="txt p">אבני ספיר וכו' שבחושן המשפט משלבות את גוון התכלת.</p><p class="txt sub">במקדש</p><p class="txt p">יריעות המשכן שולבו בתכלת, ארגמן ותולעת שני.</p><p class="txt sub">בכתר מלכות</p><p class="txt p">התכלת נחשב צבע מלכותי המסמל אצילות וקדושה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/xCeLtbx1aLGctrERHQT-y.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">לימוד מעשי: התבוננות בים</h2><div class="fit"><p class="txt sub">דקות התבוננות</p><p class="txt p">התבוננות יומית בים או בתמונת ים למשך שבע דקות.</p><p class="txt sub">נשימות עמוקות</p><p class="txt p">שלוש נשימות עמוקות בצבע התכלת לפני שיפוט אדם.</p><p class="txt sub">מבט כולל</p><p class="txt p">ראייה אחת שלמה במקום שיפוט חלקי ומקוטע.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/i5DFm0uvxBuh_kzItlWGp.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">סיכום: מתכלת המעיל לחיים של הודאה</h2><div class="fit"><p class="txt p"><b>התכלת מלמדת אותנו לפתח ראייה כוללת ומעמיקה. נזכה לראות את הזולת כים הגדול - שלם ויפה. נאמץ חיים של הודאה, שמחה וטהרת הדיבור, ונקיים את ייעודו האמיתי של הפה.</b></p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/height:400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/HH87WTdcQBuGrzQUndswu.png" alt="" loading="lazy"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/2s9zrzug9djtrwu" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='lazy'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 תכלת מכפר על לשון הרע: מבט מעמיק</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "4ynmwAAWjCSfGmJ/26Ua8A==", "i": "caFx2nvQ08h+XmMz", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>

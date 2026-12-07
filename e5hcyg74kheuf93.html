@@ -1,66 +1,20 @@
-<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: עקרונות האמונה בעשר המכות – מכות מצרים נועדו לחזק את אמונת עם ישראל בשלושה עקרונות יסוד. מציאות הבורא. השגחתו על העולם. ייחודו בין כל הכוחות. נלמד כיצד המכות חולקו לשלוש קבוצות:…"><title>עקרונות האמונה בעשר המכות</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
-#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
-.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
- background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
-.slide.on{display:flex}
-.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
-.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
-.narrow .pic{width:380px}.nopic .pic{display:none}
-.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
-.cols h2{font-size:40px;margin-bottom:8px}
-.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
-.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
-.answer .num{background:var(--green);color:#fff}
-h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
- padding-bottom:10px;border-bottom:4px solid var(--gold)}
-h2.long{font-size:54px}
-.txt.sub{font-size:calc(var(--fs) * .95)}
-.part h1{font-family:"Frank Ruhl Libre",serif}
-.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
- background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
-.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
-.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
-.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
-.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
-.txt.li{padding-right:.2em}
-.txt a{color:#0d47a1}
-mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
-.ask{font-size:48px;font-weight:900;color:var(--red)}
-.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
-.play:hover{transform:scale(1.06)}
-.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
-.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
-.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
-.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
-.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
-.play.empty{display:none}
-.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
-.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
-.play.done .ring{stroke:#ff5a4e}
-.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
-.right b{color:var(--green)}
-.src{display:block;font-size:24px;color:#555;margin-top:4px}
-.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
-.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
-.part .num{align-self:center;font-size:36px}
-.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
-#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
-#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
-#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
-/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
-#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
- font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
-#mode:hover{background:rgba(13,27,61,.95)}
-html.scroll,html.scroll body{overflow:auto;height:auto}
-html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
-html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
-html.scroll #hint{display:none}
+<!-- deck-locked -->
+<!doctype html>
+<html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>עקרונות האמונה בעשר המכות</title>
+<style>
+:root{--bg:#f6f3fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--acc:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--card:#221f2c;--ink:#ece8f6;--muted:#a49cbb;--acc:#a78bfa}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif}
+form{background:var(--card);padding:30px 26px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12);width:min(360px,92vw);text-align:center}
+h1{margin:0 0 6px;font-size:24px} p{margin:0 0 18px;color:var(--muted);font-size:15px}
+input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:18px;border:2px solid #d8cff0;border-radius:10px;text-align:center;direction:ltr}
+button{margin-top:14px;width:100%;padding:12px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer}
+#e{color:#dc2626;min-height:24px;margin-top:10px;font-size:15px}
 </style><meta property="og:title" content="עקרונות האמונה בעשר המכות">
-<meta property="og:description" content="מצגת: עקרונות האמונה בעשר המכות – מכות מצרים נועדו לחזק את אמונת עם ישראל בשלושה עקרונות יסוד. מציאות הבורא. השגחתו על העולם. ייחודו בין כל הכוחות. נלמד כיצד המכות חולקו לשלוש קבוצות:…">
+<meta property="og:description" content="עקרונות האמונה בעשר המכות">
 <meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-e5hcyg74kheuf93.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,57 +22,39 @@ html.scroll #hint{display:none}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.kol-toda.co.il/decks/e5hcyg74kheuf93.html">
 <script async src="https://www.kol-toda.co.il/a.js"></script>
-</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">עקרונות האמונה בעשר המכות</h2><div class="fit"><p class="txt p">מכות מצרים נועדו לחזק את אמונת עם ישראל בשלושה עקרונות יסוד. מציאות הבורא. השגחתו על העולם. ייחודו בין כל הכוחות.</p><p class="txt p">נלמד כיצד המכות חולקו לשלוש קבוצות: דצ"ך, עד"ש, באח"ב. כל קבוצה מלמדת יסוד אמוני אחר.</p><p class="txt p">Last edited over 1 year ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/7P_z4tuIgnkfZ4_y8xTWc.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">שלוש בחינות באמונה</h2><div class="fit"><p class="txt sub">מציאותו</p><p class="txt p">הידיעה שיש בורא עולם. זוהי הבחינה הראשונה והבסיסית.</p><p class="txt sub">השגחתו</p><p class="txt p">הידיעה שהבורא משגיח על כל מה שקורה בארץ. אין דבר מקרי.</p><p class="txt sub">יחודו</p><p class="txt p">הידיעה שהבורא חי אתנו. הוא מרגיש את צרותינו. בבחינת "בכל צרתם לו צר".</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/AOZ9wTaLO9pRZpWO64uj1.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">רמזים לשלושת העקרונות</h2><div class="fit"><p class="txt sub">אחד</p><p class="txt p">יחודו של הקב"ה - אין עוד מלבדו</p><p class="txt sub">אלוקינו</p><p class="txt p">השגחתו - הוא אלוקינו המשגיח עלינו</p><p class="txt sub">ה&#x27;</p><p class="txt p">מציאותו - עצם קיומו של הבורא</p><p class="txt p">שלושת העקרונות הללו רמוזים בקריאת שמע. ה' - מציאותו. אלוקינו - השגחתו. אחד - יחודו.</p><p class="txt p">גם חלוקת המכות לדצ"ך, עד"ש, באח"ב מקבילה לשלושת העקרונות הללו.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">סדר המכות לפי המלבי&quot;ם</h2><div class="fit"><p class="txt sub">דצ&quot;ך</p><p class="txt p">להורות על מציאות ה'</p><p class="txt sub">עד&quot;ש</p><p class="txt p">להורות על השגחת ה'</p><p class="txt sub">באח&quot;ב</p><p class="txt p">להורות על יחוד ה'</p><p class="txt p">המכות נחלקו לשלושה סדרים, כמו שכתב רבי יהודה. בכל סדר, שתי המכות הראשונות באו בהתראה והשלישית בלא התראה.</p><p class="txt p">המכה העשירית - מכת בכורות - היא חוץ לסדרים. מטרתה השונה הייתה לכפות את פרעה לשלח את ישראל.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">דם וצפרדע - הוכחת מציאות ה&#x27;</h2><div class="fit"><p class="txt sub">מכת דם</p><p class="txt p">המכה הפכה את היאור - אליל מצרים - לדם. הדגים מתו. הנהר הבאיש. המצרים לא יכלו לשתות.</p><p class="txt p">המסר: יש אלוהים העליון על אלוהי מצרים.</p><p class="txt sub">מכת צפרדע</p><p class="txt p">הצפרדעים יצאו מהיאור, אליל מצרים, וגרמו להרס ומטרד. היאור שהיה מקור ברכה הפך למקור קללה.</p><p class="txt p">המסר: אלוהי מצרים מציית לפקודת ה'.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">סדר קבוע בכל קבוצת מכות</h2><div class="fit"><p class="txt sub">התראה ראשונה</p><p class="txt p">באה בבוקר ליד היאור</p><p class="txt p">נאמר "התיצב לפני פרעה"</p><p class="txt sub">התראה שנייה</p><p class="txt p">באה בארמון פרעה בחצות היום</p><p class="txt p">נאמר "בא אל פרעה"</p><p class="txt sub">ללא התראה</p><p class="txt p">המכה השלישית בכל קבוצה</p><p class="txt p">באה כעונש אחרי שכבר הוכח העיקרון</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">ערב ודבר - הוכחת השגחת ה&#x27;</h2><div class="fit"><p class="txt sub">מכת ערוב</p><p class="txt p">חיות רעות פשטו במצרים</p><p class="txt sub">הפליה ראשונה</p><p class="txt p">ארץ גושן נותרה מוגנת</p><p class="txt sub">מכת דבר</p><p class="txt p">מקנה מצרים מת</p><p class="txt sub">הפליה מורחבת</p><p class="txt p">גם מקנה ישראל ניצל</p><p class="txt p">בקבוצת עד"ש מודגשת ההשגחה הפרטית. ה' הפלה בין מצרים לישראל. אפילו בהמה השייכת למצרי, אם היה לישראלי חלק בה, ניצלה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Pg2n4eatgw_ixY3S8w7k-.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">מכות עד&quot;ש - מעשי ה&#x27; בעצמו</h2><div class="fit"><p class="txt p">דצ"ך</p><p class="txt p">נעשו על ידי אהרן</p><p class="txt p">עד"ש</p><p class="txt p">נעשו על ידי ה' בעצמו</p><p class="txt p">באח"ב</p><p class="txt p">נעשו על ידי משה</p><p class="txt p">מכות הקבוצה השנייה נעשו על ידי ה' בעצמו, ללא תיווך משה ואהרן. זאת כדי להראות שה' אינו זקוק לאמצעים כדי להשגיח ולהנהיג.</p><p class="txt p">הדבר מדגיש את השגחתו הישירה והפרטית על כל פרט בבריאה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/8OlrbE8fQ0FFuDAyqUz0e.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">באח&quot;ב - הוכחת יחוד ה&#x27;</h2><div class="fit"><p class="txt sub">מכת ברד</p><p class="txt p">"למען תדע כי אין כמוני בכל הארץ"</p><p class="txt sub">מכת ארבה</p><p class="txt p">"אשר לא ראו אבותיך ואבות אבותיך"</p><p class="txt sub">מכת חושך</p><p class="txt p">רשעים בחושך ידמו</p><p class="txt p">הקבוצה השלישית של המכות הביאה לידי ביטוי את ייחודו של ה'. אלו היו מכות מופלאות שלא היו כמותן מעולם.</p><p class="txt p">כל אחת מהן הייתה בגדר "לא היה כמוהו" - דבר שמוכיח שאין כמו ה' בכל הארץ.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/hunzxRWqFV10caQ3Jveli.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">מכת ברד - נס בתוך נס</h2><div class="fit"><p class="txt sub">אש ומים משמשים יחד</p><p class="txt p">"ואש מתלקחת בתוך הברד"</p><p class="txt p">שני יסודות מנוגדים התאחדו כדי לעשות רצון קונם</p><p class="txt sub">עדות לכוח עליון</p><p class="txt p">התאחדות ההפכים מוכיחה על כוח עליון שהוא למעלה מכל החלוקות הטבעיות</p><p class="txt sub">מופת ליחוד ה&#x27;</p><p class="txt p">אין עוד מלבדו - כל כוחות הטבע בטלים לרצונו</p><p class="txt p">כשיש סתירה בין כוחות הטבע, רצון ה' גובר</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/_htAP00YboTV15FQ6ozye.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">כל המגפות - ביטוי יכולתו המוחלטת</h2><div class="fit"><p class="txt p">המלבי"ם מסביר שבמכת ברד, תחילת סדר באח"ב, ה' אומר "בפעם הזאת אני שולח את כל מגפותי".</p><p class="txt p">רש"י למד מכאן שמכת בכורות שקולה כנגד כל המכות. הגור אריה מסביר שכל המכות האחרונות מוכיחות יחד את יחוד ה'.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">תכלית הנסים - למען תספר</h2><div class="fit"><p class="txt sub">ענישת המצרים</p><p class="txt p">"את אשר התעללתי במצרים"</p><p class="txt sub">קביעת האמונה</p><p class="txt p">"ואת אותותי אשר שמתי בם"</p><p class="txt sub">הכרת הנהגת ה&#x27;</p><p class="txt p">"וידעתם כי אני ה'"</p><p class="txt p">תכלית הנסים והנפלאות הייתה שנספר לבנינו. ה' רצה לקבוע בלבנו את שלושת עקרונות האמונה.</p><p class="txt p">ה' יכול היה להוציא את ישראל בדרכים טבעיות. אבל בחר בנסים גלויים כדי ללמדנו על הנהגת שם הוי"ה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/7KmjikSqeM8hrO7BAq-vt.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">הנהגה פלאית לעם ישראל</h2><div class="fit"><p class="txt sub">נסים גלויים</p><p class="txt p">מעת יציאת מצרים ה' הנהיג את ישראל בהנהגה פלאית. נסים גלויים שאין קשר בינם לבין הטבע.</p><p class="txt sub">שם הוי&quot;ה</p><p class="txt p">הנהגה זו מיוחסת לשם הוי"ה. זוהי הנהגה שמעל הטבע, לא כמו שם אלקים או שד"י.</p><p class="txt sub">תכלית ייחודית</p><p class="txt p">ההנהגה המיוחדת נועדה ללמד את ישראל על הקשר המיוחד בינם לבין הקב"ה, שחורג מגדרי הטבע.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1000/height:1000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/MEKKEAlWSI9rMrW2qn3G0.png" alt="" loading="lazy"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/e5hcyg74kheuf93" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
-const SONGS={}, NAMES=[];
-const s=[...document.querySelectorAll('.slide')];let i=0;
-const player=document.getElementById('player');let curBtn=null;
-document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
-function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
-function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
-player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
-player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
-document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
-function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
-function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
- while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
-// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
-function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
- shrink(f,sl,30);if(!over(f))return;
- if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
-  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
- sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
- shrink(f,sl,16,26)}
-// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
-let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
-const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
-function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
- stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
-function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
-function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
- document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
- mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
- if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='lazy'});s.forEach(fitText);
-  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
-mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
-addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
- if(k!=i){i=k;mark()}},{passive:true});
-function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
- if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
- s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
- const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';mark()}
-addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
- if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
- else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
- else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
- else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
- else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
-addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
-addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
-addEventListener('resize',()=>{fit();fitText(s[i])});fit();
-document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
-i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
-</script></body></html>
+</head><body>
+<form id="f" autocomplete="off">
+<h1>🔒 עקרונות האמונה בעשר המכות</h1><p>יש במצגת תמונות של נשים. כדי לצפות – הכניסו את הקוד</p>
+<input id="k" type="password" autofocus aria-label="קוד גישה">
+<button>כניסה</button><div id="e"></div>
+</form>
+<script>
+const D = {"s": "xMgFMU8LAPqc+0/GCHH2ag==", "i": "mXjnkul56hJVnUBR", "c": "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", "r": 600000, "z": 1};
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function open_(code) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name: "PBKDF2", salt: b64(D.s), iterations: D.r, hash: "SHA-256"},
+                                             base, {name: "AES-GCM", length: 256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name: "AES-GCM", iv: b64(D.i)}, key, b64(D.c));
+  if (D.z) return await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return new TextDecoder().decode(pt);
+}
+async function go(code, quiet) {
+  const e = document.getElementById("e");
+  if (!quiet) e.textContent = "פותח…";
+  try {
+    const page = await open_(code);
+    try { sessionStorage.setItem("kp", code); } catch (_) {}
+    document.open(); document.write(page); document.close();
+  } catch (_) {
+    try { sessionStorage.removeItem("kp"); } catch (_) {}
+    if (!quiet) e.textContent = "קוד שגוי";
+  }
+}
+if (!window.crypto || !crypto.subtle) document.getElementById("e").textContent = "הדפדפן לא תומך בפתיחת הדף";
+document.getElementById("f").addEventListener("submit", ev => { ev.preventDefault(); go(document.getElementById("k").value.trim()); });
+let saved = null; try { saved = sessionStorage.getItem("kp"); } catch (_) {}
+if (saved) go(saved, true);
+</script>
+</body></html>
