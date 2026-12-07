@@ -1,0 +1,125 @@
+<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: האם בית המקדש ירד מן השמים או ייבנה בידיים? – מה הכוונה ש&quot;בית המקדש ירד מן השמים&quot;? האם נבנה אותו בעצמנו או שהוא ירד בנוי משמים? Last edited over 1 year ago האם בית המקדש השלישי יבנה ע&quot;י בני אדם?…"><title>האם בית המקדש ירד מן השמים או ייבנה בידיים?</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
+.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
+.slide.on{display:flex}
+.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
+.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
+.narrow .pic{width:380px}.nopic .pic{display:none}
+.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
+.cols h2{font-size:40px;margin-bottom:8px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
+.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
+.answer .num{background:var(--green);color:#fff}
+h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
+ padding-bottom:10px;border-bottom:4px solid var(--gold)}
+h2.long{font-size:54px}
+.txt.sub{font-size:calc(var(--fs) * .95)}
+.part h1{font-family:"Frank Ruhl Libre",serif}
+.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
+ background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
+.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
+.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
+.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
+.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
+.txt.li{padding-right:.2em}
+.txt a{color:#0d47a1}
+mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
+.ask{font-size:48px;font-weight:900;color:var(--red)}
+.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
+.play:hover{transform:scale(1.06)}
+.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
+.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
+.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
+.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
+.play.empty{display:none}
+.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
+.play.done .ring{stroke:#ff5a4e}
+.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
+.right b{color:var(--green)}
+.src{display:block;font-size:24px;color:#555;margin-top:4px}
+.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
+.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
+.part .num{align-self:center;font-size:36px}
+.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
+#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
+#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
+#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
+/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
+#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
+ font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
+#mode:hover{background:rgba(13,27,61,.95)}
+html.scroll,html.scroll body{overflow:auto;height:auto}
+html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
+html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
+html.scroll #hint{display:none}
+</style><meta property="og:title" content="האם בית המקדש ירד מן השמים או ייבנה בידיים?">
+<meta property="og:description" content="מצגת: האם בית המקדש ירד מן השמים או ייבנה בידיים? – מה הכוונה ש&quot;בית המקדש ירד מן השמים&quot;? האם נבנה אותו בעצמנו או שהוא ירד בנוי משמים? Last edited over 1 year ago האם בית המקדש השלישי יבנה ע&quot;י בני אדם?…">
+<meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-xpbafjpw1slooi6.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/decks/xpbafjpw1slooi6.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/decks/xpbafjpw1slooi6.html">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">האם בית המקדש ירד מן השמים או ייבנה בידיים?</h2><div class="fit"><p class="txt p"><b>מה הכוונה ש"בית המקדש ירד מן השמים"?</b> <b>האם נבנה אותו בעצמנו או שהוא ירד בנוי משמים?</b></p><p class="txt p">Last edited over 1 year ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/h7ajF5pxPaMxleFPK1lTD.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הצגת השאלה המרכזית</h2><div class="fit"><p class="txt sub">האם בית המקדש השלישי יבנה ע&quot;י בני אדם?</p><p class="txt sub">או שירד בנוי ומשוכלל מן השמיים?</p><p class="txt sub">סתירה לכאורה בין דברי רשב&quot;י, רש&quot;י, והרמב&quot;ם.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/3ZtJ7wXCmv2lpiFPnAHL8.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">דברי רש&quot;י – מסכת סוכה נ&quot;ב ע&quot;א</h2><div class="fit"><p class="txt sub">&quot;מקדש עתיד להיבנות ולהיות מוכן ומזומן ויירד בנוי מן השמיים...&quot;</p><p class="txt sub">לפי פשט לשון רש&quot;י: המקדש יורד בשלמותו.</p><p class="txt sub">גישה מקובלת בזוהר: מקדש רוחני עליון.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/6vu_zrsC7auI3NLC5eNk_.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">דברי רש&quot;י – יחזקאל מ&quot;ג, י&#x27;-י&quot;א</h2><div class="fit"><p class="txt sub">&quot;וילמדו ענייני הבית וצורתו כדי שידעו לעשותו לעת קץ...&quot;</p><p class="txt p">מפורש: <b>המקדש נבנה ע"י בני אדם!</b></p><p class="txt p">הדרכה מעשית – לדעת כיצד לבנות בעת הגאולה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/WZ2Cd0KJgbeg7hRHrb7kW.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">קושיית תפארת ישראל</h2><div class="fit"><p class="txt sub">אם המקדש יורד מהשמים – למה ללמוד את צורתו?</p><p class="txt sub">מדוע מסכת מידות מפרטת קומה אחר קומה?</p><p class="txt sub">הרי לא נצטרך לבנותו?</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/2v4SpiOKzv5bFzmy9en8a.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">תשובת תפארת ישראל</h2><div class="fit"><p class="txt p">"ודאי שיעשו אותו בעצמם – אלא שהכוונה 'בידי שמיים' היא: בעזרת סייעתא דשמיא, ובדרך נס."</p><p class="txt sub">המקדש לא נופל מהשמים ממש.</p><p class="txt sub">אלא: הקב&quot;ה יסייע בצורה ניסית – אך המעשה בידינו.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/rzAGbdWU8oDxDiSfCyIOu.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">רמז לכך בדברי רש&quot;י בזכריה ב&#x27;, ט&#x27;</h2><div class="fit"><p class="txt sub">&quot;ואני אהיה לה חומת אש סביב...&quot;</p><p class="txt sub">אין חומה פיזית</p><p class="txt sub">אבל הקב&quot;ה שומר עליה כשם שחומה מגינה.</p><p class="txt sub">כך גם ב&quot;בידי שמיים&quot; – שמירה וסיוע עליון.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">הרמב&quot;ם – הקדמה למסכת מידות</h2><div class="fit"><p class="txt sub">לימוד</p><p class="txt p">"כדי שלא תשתכח צורת הבית מלבנו..."</p><p class="txt sub">תכנון</p><p class="txt p">לימוד צורת המקדש – <b>הכנה לבניין ממשי</b>.</p><p class="txt sub">בנייה</p><p class="txt p"><b>לא תיאוריה</b> – אלא תכנית ביצוע מעשית.</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/245d85300c3a4035868070cbcb2e52c7/optimized/file.svg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הרמב&quot;ם – הלכות מלכים פרק י&quot;א</h2><div class="fit"><p class="txt sub">המשיח</p><p class="txt sub">&quot;ובונה מקדש במקומו...&quot;</p><p class="txt sub">המשיח יפעל בפועל לבנות את הבית.</p><p class="txt sub">הכוונה למקדש פיזי בבניין ממשי – בידיים!</p></div></div><div class="pic"><img src="https://cdn.gamma.app/2u4dd0h6zyv5ciz/ec49da2ad75841c59f395c19e1ade851/optimized/magnifying-glass.svg" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">סיכום ומסקנה</h2><div class="fit"><p class="txt p">מקור</p><p class="txt p">משמעות "מן השמים"</p><p class="txt p">רשב"י</p><p class="txt p">השראה אלוקית, סיוע ניסי</p><p class="txt p">רש"י ביחזקאל</p><p class="txt p">עשייה בפועל של עם ישראל</p><p class="txt p">תפארת ישראל</p><p class="txt p">שילוב: בני אדם בונים – וה' מסייע</p><p class="txt p">✅ חייבים ללמוד את תבנית הבית</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/R2iAzqwN2Dkf9h7W7BMFU.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">סיכום ומסקנה (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p">✅ להתכונן לבנייה מעשית</p><p class="txt p">✅ לצפות לנס – אבל לפעול!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/R2iAzqwN2Dkf9h7W7BMFU.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מסר חינוכי לסיום</h2><div class="fit"><p class="txt p">"אל תאמר: כשיבוא משיח אז נלמד... אלא תלמד כדי שיבוא המשיח!"</p><p class="txt p">הלימוד הוא חלק מבניין המקדש!</p><p class="txt p">ככל שנלמד, נעמיק ונבין – כך נתקרב ליום בו נזכה לבנותו.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/height:400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/5I9Wh0B3yOyG1GwHzCsIZ.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">הכנה רוחנית לבניית המקדש</h2><div class="fit"><p class="txt sub">לימוד הלכות המקדש</p><p class="txt p">העמקה במסכת מידות ובהלכות בית הבחירה</p><p class="txt sub">תיקון המידות</p><p class="txt p">הכנה רוחנית פנימית לקראת בניית בית ה'</p><p class="txt sub">ציפייה לגאולה</p><p class="txt p">אמונה ותקווה לבניין בית המקדש במהרה</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">משמעות הלימוד בזמן הזה</h2><div class="fit"><p class="txt sub">שימור הידע</p><p class="txt p">"כדי שלא תשתכח צורת הבית מלבנו" - הרמב"ם</p><p class="txt sub">העברה לדורות הבאים</p><p class="txt p">המשכיות המסורת והציפייה לבניין המקדש</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1000/height:1000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/x3BiwnFx0cIkzN_9lyG9q.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הקשר בין לימוד ובנייה</h2><div class="fit"><p class="txt sub">מצוות התורה</p><p class="txt p">מתוכן רבות קשורות לבית המקדש</p><p class="txt sub">מצוות נוהגות בזמן המקדש</p><p class="txt p">כמעט חצי מהמצוות תלויות בבית המקדש</p><p class="txt sub">ספרים במסכת מידות</p><p class="txt p">העוסקים בפרטי מבנה המקדש</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Xaen-cLYgGfzKOhj6wgRU.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">לקראת הגאולה השלמה</h2><div class="fit"><p class="txt sub">לימוד</p><p class="txt p">העמקה בהלכות המקדש</p><p class="txt sub">ציפייה</p><p class="txt p">כמיהה לבניין בית המקדש</p><p class="txt sub">מעשה</p><p class="txt p">הכנה מעשית לבנייה</p><p class="txt sub">אמונה</p><p class="txt p">ביטחון בסיוע שמימי</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/xpbafjpw1slooi6" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
+const SONGS={}, NAMES=[];
+const s=[...document.querySelectorAll('.slide')];let i=0;
+const player=document.getElementById('player');let curBtn=null;
+document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
+function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
+function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
+player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
+player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
+function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
+function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
+ while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
+// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
+function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
+ shrink(f,sl,30);if(!over(f))return;
+ if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
+  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
+ sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
+ shrink(f,sl,16,26)}
+// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
+let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
+const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
+function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
+ stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
+function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
+ document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
+ mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
+ if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
+  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
+mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
+addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
+ if(k!=i){i=k;mark()}},{passive:true});
+function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
+ if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
+ s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
+ // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
+ [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
+addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
+ if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
+ else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
+ else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
+ else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
+ else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
+addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
+addEventListener('resize',()=>{fit();fitText(s[i])});fit();
+document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
+i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
+</script></body></html>

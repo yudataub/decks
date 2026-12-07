@@ -1,0 +1,125 @@
+<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: 🎯 10 שאלות ויזואליות לכתה א&#x27; - ספור רבי עקיבא – 📚 הנחיות למורה: - כל שאלה מגיעה עם תמונה ברורה שהילדים מבינים ממנה את השאלה - קרא את השאלה בקול - אבל התמונה עושה את העבודה העקרית - תנו לילדים להרים…"><title>🎯 10 שאלות ויזואליות לכתה א&#x27; - ספור רבי עקיבא</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
+.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
+.slide.on{display:flex}
+.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
+.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
+.narrow .pic{width:380px}.nopic .pic{display:none}
+.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
+.cols h2{font-size:40px;margin-bottom:8px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
+.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
+.answer .num{background:var(--green);color:#fff}
+h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
+ padding-bottom:10px;border-bottom:4px solid var(--gold)}
+h2.long{font-size:54px}
+.txt.sub{font-size:calc(var(--fs) * .95)}
+.part h1{font-family:"Frank Ruhl Libre",serif}
+.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
+ background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
+.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
+.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
+.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
+.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
+.txt.li{padding-right:.2em}
+.txt a{color:#0d47a1}
+mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
+.ask{font-size:48px;font-weight:900;color:var(--red)}
+.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
+.play:hover{transform:scale(1.06)}
+.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
+.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
+.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
+.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
+.play.empty{display:none}
+.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
+.play.done .ring{stroke:#ff5a4e}
+.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
+.right b{color:var(--green)}
+.src{display:block;font-size:24px;color:#555;margin-top:4px}
+.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
+.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
+.part .num{align-self:center;font-size:36px}
+.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
+#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
+#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
+#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
+/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
+#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
+ font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
+#mode:hover{background:rgba(13,27,61,.95)}
+html.scroll,html.scroll body{overflow:auto;height:auto}
+html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
+html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
+html.scroll #hint{display:none}
+</style><meta property="og:title" content="🎯 10 שאלות ויזואליות לכתה א&#x27; - ספור רבי עקיבא">
+<meta property="og:description" content="מצגת: 🎯 10 שאלות ויזואליות לכתה א&#x27; - ספור רבי עקיבא – 📚 הנחיות למורה: - כל שאלה מגיעה עם תמונה ברורה שהילדים מבינים ממנה את השאלה - קרא את השאלה בקול - אבל התמונה עושה את העבודה העקרית - תנו לילדים להרים…">
+<meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-tfa78fdg9f1nbp6.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/decks/tfa78fdg9f1nbp6.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/decks/tfa78fdg9f1nbp6.html">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">🎯 10 שְׁאֵלוֹת וִיזוּאָלִיּוֹת לְכִתָּה א&#x27; - סִפּוּר רַבִּי עֲקִיבָא</h2><div class="fit"><p class="txt sub">📚 הַנְחָיוֹת לַמּוֹרֶה:</p><p class="txt sub">- כָּל שְׁאֵלָה מַגִּיעָה עִם תְּמוּנָה בְּרוּרָה שֶׁהַיְּלָדִים מְבִינִים מִמֶּנָּה אֶת הַשְּׁאֵלָה</p><p class="txt sub">- קְרָא אֶת הַשְּׁאֵלָה בְּקוֹל - אֲבָל הַתְּמוּנָה עוֹשָׂה אֶת הָעֲבוֹדָה הָעִקָּרִית</p><p class="txt sub">- תְּנוּ לַיְּלָדִים לְהָרִים יָד וְלַעֲנוֹת</p><p class="txt sub">- אֵין תְּשׁוּבוֹת &quot;לֹא נְכוֹנוֹת&quot; - כָּל תְּשׁוּבָה מִתְקַבֶּלֶת בְּשִׂמְחָה!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/qZlH_d_aezIt80XUtJzrP.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><div class="num">שְׁאֵלָה 1</div><h2 class="">מָה רַבִּי עֲקִיבָא לָקַח לַמַּסָּע?</h2><div class="fit"></div></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 1</div><h2 class="">מָה רַבִּי עֲקִיבָא לָקַח לַמַּסָּע?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 1️⃣</p><p class="txt sub">מָה רַבִּי עֲקִיבָא לָקַח אִתּוֹ לַמַּסָּע?</p><p class="txt sub">🐴 חֲמוֹר</p><p class="txt sub">🐓 תַּרְנְגוֹל</p><p class="txt sub">🕯️ נֵר</p><p class="txt sub">🍎 תַּפּוּחַ</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: חֲמוֹר, תַּרְנְגוֹל, נֵר ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Dd_jYO1Bn7bqNtPBHerT1.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 2</div><h2 class="">לָמָּה הַחֲמוֹר הָיָה חָשׁוּב?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 2️⃣</p><p class="txt sub">לָמָּה רַבִּי עֲקִיבָא צָרִיךְ אֶת הַחֲמוֹר?</p><p class="txt sub">🎒 לָשֵׂאת אֶת הַחֲפָצִים הַכְּבֵדִים</p><p class="txt sub">🏃 לָרוּץ מַהֵר מַהֵר</p><p class="txt sub">🎵 לָשִׁיר לוֹ שִׁירִים</p><p class="txt sub">🎨 לְצַיֵּר תְּמוּנוֹת יָפוֹת</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: לָשֵׂאת אֶת הַחֲפָצִים הַכְּבֵדִים ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/B9fUvXgR9TTm-OH-rtsI7.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 3</div><h2 class="">מָה הַתַּרְנְגוֹל עָשָׂה בַּבֹּקֶר?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 3️⃣</p><p class="txt sub">מָה הַתַּרְנְגוֹל עָשָׂה כָּל בֹּקֶר?</p><p class="txt sub">⏰ הֵעִיר אֶת רַבִּי עֲקִיבָא עִם קְרִיאָה</p><p class="txt sub">🥚 הֵטִיל בֵּיצִים לְאָרוּחַת בֹּקֶר</p><p class="txt sub">💃 רָקַד רִקּוּדִים שְׂמֵחִים</p><p class="txt sub">📚 קָרָא סְפָרִים עִם רַבִּי עֲקִיבָא</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: הֵעִיר אֶת רַבִּי עֲקִיבָא עִם קְרִיאָה ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/_I_DBdxuOBIc03p9GcHth.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 4</div><h2 class="">מָה קָרָה כְּשֶׁרַבִּי עֲקִיבָא הִגִּיעַ לָעִיר?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 4️⃣</p><p class="txt sub">מָה קָרָה כְּשֶׁרַבִּי עֲקִיבָא בִּקֵּשׁ מָקוֹם לִישׁוֹן?</p><p class="txt sub">🚪 כָּל הַדְּלָתוֹת הָיוּ סְגוּרוֹת</p><p class="txt sub">🎉 עָשׂוּ לוֹ מְסִבַּת קַבָּלַת פָּנִים</p><p class="txt sub">🛏️ נָתְנוּ לוֹ מִטָּה גְּדוֹלָה וְנוֹחָה</p><p class="txt sub">🍕 הִזְמִינוּ לוֹ פִּיצָה טְעִימָה</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: כָּל הַדְּלָתוֹת הָיוּ סְגוּרוֹת ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/iAFc71npOHrIpFUUghyQk.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 5</div><h2 class="">מָה רַבִּי עֲקִיבָא אָמַר כְּשֶׁלֹּא נָתְנוּ לוֹ מָקוֹם?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 5️⃣</p><p class="txt sub">מָה רַבִּי עֲקִיבָא אָמַר?</p><p class="txt sub">💫 &quot;הַכֹּל לְטוֹבָה!&quot;</p><p class="txt sub">😢 &quot;זֶה לֹא הוֹגֵן!&quot;</p><p class="txt sub">😠 &quot;אֲנִי כּוֹעֵס עֲלֵיכֶם!&quot;</p><p class="txt sub">😴 &quot;אֲנִי עַיֵּף מְאֹד&quot;</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: &quot;הַכֹּל לְטוֹבָה!&quot; ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/KicLav1KUzA-PgYy19q8H.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 6</div><h2 class="">אֵיפֹה רַבִּי עֲקִיבָא יָשַׁן בְּאוֹתוֹ לַיְלָה?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 6️⃣</p><p class="txt sub">אֵיפֹה רַבִּי עֲקִיבָא יָשַׁן?</p><p class="txt sub">🌳 מִתַּחַת לָעֵץ בַּשָּׂדֶה</p><p class="txt sub">🏨 בְּמָלוֹן יוֹקְרָתִי</p><p class="txt sub">🏠 בְּבַיִת שֶׁל חָבֵר</p><p class="txt sub">⛺ בְּאֹהֶל צִבְעוֹנִי</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: מִתַּחַת לָעֵץ בַּשָּׂדֶה ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ee9eaAfEtRE1WQlR6Shs8.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 7</div><h2 class="">מִי טָרַף אֶת הַחֲמוֹר?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 7️⃣</p><p class="txt sub">מִי לָקַח אֶת הַחֲמוֹר שֶׁל רַבִּי עֲקִיבָא?</p><p class="txt sub">🦁 אַרְיֵה גָּדוֹל</p><p class="txt sub">🐰 אַרְנָב קָטָן וְחָמוּד</p><p class="txt sub">🦋 פַּרְפַּר צִבְעוֹנִי</p><p class="txt sub">🐌 חִלָּזוֹן אִטִּי</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: אַרְיֵה גָּדוֹל ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/3q-3tMRQSr7BF0P1rqUnA.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 8</div><h2 class="">אֵיךְ רַבִּי עֲקִיבָא הִרְגִּישׁ אַחֲרֵי שֶׁאִבֵּד הַכֹּל?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 8️⃣</p><p class="txt sub">אֵיךְ רַבִּי עֲקִיבָא הִרְגִּישׁ?</p><p class="txt sub">😌 שָׁלֵו וּבָטוּחַ בַּה&#x27;</p><p class="txt sub">😭 עָצוּב וּבוֹכֶה</p><p class="txt sub">😡 כּוֹעֵס עַל כֻּלָּם</p><p class="txt sub">😱 מְפַחֵד מְאֹד</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: שָׁלֵו וּבָטוּחַ בַּה&#x27; ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/CMAy-rsIISRjKtIkEV03G.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 9</div><h2 class="">לָמָּה הַחַיָּלִים לֹא רָאוּ אֶת רַבִּי עֲקִיבָא?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 9️⃣</p><p class="txt sub">לָמָּה הַחַיָּלִים לֹא מָצְאוּ אֶת רַבִּי עֲקִיבָא?</p><p class="txt sub">🌑 הוּא הָיָה מוּסְתָּר בַּחֹשֶׁךְ</p><p class="txt sub">🎭 הוּא לָבַשׁ תַּחְפֹּשֶׂת</p><p class="txt sub">🏃 הוּא בָּרַח מַהֵר מְאֹד</p><p class="txt sub">🧙 הוּא הִשְׁתַּמֵּשׁ בְּקֶסֶם</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: הוּא הָיָה מוּסְתָּר בַּחֹשֶׁךְ ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/vsOBKgnjOyonLlxlLTTZf.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><div class="num">שְׁאֵלָה 10</div><h2 class="">מָה הָיָה קוֹרֶה אִם הָיָה לְרַבִּי עֲקִיבָא חֲמוֹר?</h2><div class="fit"><p class="txt sub">שְׁאֵלָה 🔟</p><p class="txt sub">מָה הָיָה קוֹרֶה אִם הַחֲמוֹר הָיָה שָׁם?</p><p class="txt sub">🔊 הַחֲמוֹר הָיָה עוֹשֶׂה רַעַשׁ וְהַחַיָּלִים הָיוּ שׁוֹמְעִים</p><p class="txt sub">💤 הַחֲמוֹר הָיָה יָשֵׁן בְּשֶׁקֶט</p><p class="txt sub">🎵 הַחֲמוֹר הָיָה שָׁר שִׁיר יָפֶה</p><p class="txt sub">🌟 הַחֲמוֹר הָיָה זוֹהֵר בַּחֹשֶׁךְ</p><p class="txt sub">תְּשׁוּבָה נְכוֹנָה: הַחֲמוֹר הָיָה עוֹשֶׂה רַעַשׁ וְהַחַיָּלִים הָיוּ שׁוֹמְעִים ✅</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/P4fe9qCaRwsjmAcotBRjr.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🎉 שְׁאֵלַת בּוֹנוּס - הַכִּי חֲשׁוּבָה!</h2><div class="fit"><p class="txt sub">שְׁאֵלָה בּוֹנוּס! 🌟</p><p class="txt sub">מָה אֲנַחְנוּ אוֹמְרִים כְּשֶׁקּוֹרֶה מַשֶּׁהוּ קָשֶׁה?</p><p class="txt sub">💫 &quot;הַכֹּל לְטוֹבָה!&quot;</p><p class="txt sub">הַכֹּל לְטוֹבָה!</p><p class="txt sub">תְּשׁוּבָה: כֻּלָּם אוֹמְרִים בְּיַחַד: &quot;הַכֹּל לְטוֹבָה!&quot; 🎊</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ipO-XeTBKB0a3ZG1fJ_XP.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">📊 סִכּוּם לַמּוֹרֶה:</h2><div class="fit"><p class="txt sub">אֵיךְ לְהִשְׁתַּמֵּשׁ בַּשְּׁאֵלוֹת:</p><p class="txt sub">1. הַצֵּג אֶת הַתְּמוּנָה קוֹדֶם - תֵּן לַיְּלָדִים לְהִסְתַּכֵּל 5 שְׁנִיּוֹת</p><p class="txt sub">2. קְרָא אֶת הַשְּׁאֵלָה בְּקוֹל - לְאַט וּבָרוּר</p><p class="txt sub">3. הַצְבַּע עַל הָאוֹפְּצִיּוֹת בָּזוֹ אַחַר זוֹ</p><p class="txt sub">4. תֵּן לַיְּלָדִים לְהָרִים יָד וְלַעֲנוֹת</p><p class="txt sub">5. חַזֵּק כָּל תְּשׁוּבָה - &quot;מְעַנְיֵן! מָה עוֹד?&quot;</p><p class="txt sub">6. הַרְאֵה אֶת הַתְּשׁוּבָה הַנְּכוֹנָה בַּתְּמוּנָה אַחֲרֵי שֶׁעָנוּ</p><p class="txt sub">טִיפִּים לְכִתָּה א&#x27;:</p><p class="txt sub">✅ תֵּן זְמַן - אַל תְּמַהֵר</p><p class="txt sub">✅ שַׁבֵּחַ אֶת כֻּלָּם עַל הַשְּׁתַּתְּפוּת</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">📊 סִכּוּם לַמּוֹרֶה: (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt sub">✅ חֲזוֹר עַל הַתְּשׁוּבָה הַנְּכוֹנָה בְּיַחַד</p><p class="txt sub">✅ תֵּן לָהֶם &quot;לַחְגּוֹג&quot; כָּל תְּשׁוּבָה נְכוֹנָה</p><p class="txt sub">✅ שְׁאַל &quot;אֵיךְ יְדַעְתֶּם?&quot; כְּדֵי לְחַזֵּק הֲבָנָה</p><p class="txt sub">בְּהַצְלָחָה! 🌟</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/tfa78fdg9f1nbp6" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
+const SONGS={}, NAMES=[];
+const s=[...document.querySelectorAll('.slide')];let i=0;
+const player=document.getElementById('player');let curBtn=null;
+document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
+function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
+function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
+player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
+player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
+function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
+function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
+ while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
+// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
+function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
+ shrink(f,sl,30);if(!over(f))return;
+ if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
+  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
+ sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
+ shrink(f,sl,16,26)}
+// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
+let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
+const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
+function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
+ stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
+function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
+ document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
+ mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
+ if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
+  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
+mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
+addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
+ if(k!=i){i=k;mark()}},{passive:true});
+function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
+ if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
+ s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
+ // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
+ [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
+addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
+ if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
+ else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
+ else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
+ else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
+ else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
+addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
+addEventListener('resize',()=>{fit();fitText(s[i])});fit();
+document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
+i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
+</script></body></html>

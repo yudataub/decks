@@ -1,0 +1,125 @@
+<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: סיכום שינוי המגמה במגורים בחברה החרדית – בהתבסס על המחקר האחרון של המכון לאסטרטגיה ומדיניות חרדית (מבוסס סקר מאפריל 2025, ששימש בסיס לכתבה ב-TheMarker מיולי 2025), מתרחש שינוי משמעותי בהתנהגו…"><title>סיכום שינוי המגמה במגורים בחברה החרדית</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
+.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
+.slide.on{display:flex}
+.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
+.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
+.narrow .pic{width:380px}.nopic .pic{display:none}
+.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
+.cols h2{font-size:40px;margin-bottom:8px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
+.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
+.answer .num{background:var(--green);color:#fff}
+h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
+ padding-bottom:10px;border-bottom:4px solid var(--gold)}
+h2.long{font-size:54px}
+.txt.sub{font-size:calc(var(--fs) * .95)}
+.part h1{font-family:"Frank Ruhl Libre",serif}
+.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
+ background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
+.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
+.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
+.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
+.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
+.txt.li{padding-right:.2em}
+.txt a{color:#0d47a1}
+mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
+.ask{font-size:48px;font-weight:900;color:var(--red)}
+.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
+.play:hover{transform:scale(1.06)}
+.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
+.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
+.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
+.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
+.play.empty{display:none}
+.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
+.play.done .ring{stroke:#ff5a4e}
+.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
+.right b{color:var(--green)}
+.src{display:block;font-size:24px;color:#555;margin-top:4px}
+.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
+.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
+.part .num{align-self:center;font-size:36px}
+.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
+#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
+#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
+#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
+/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
+#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
+ font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
+#mode:hover{background:rgba(13,27,61,.95)}
+html.scroll,html.scroll body{overflow:auto;height:auto}
+html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
+html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
+html.scroll #hint{display:none}
+</style><meta property="og:title" content="סיכום שינוי המגמה במגורים בחברה החרדית">
+<meta property="og:description" content="מצגת: סיכום שינוי המגמה במגורים בחברה החרדית – בהתבסס על המחקר האחרון של המכון לאסטרטגיה ומדיניות חרדית (מבוסס סקר מאפריל 2025, ששימש בסיס לכתבה ב-TheMarker מיולי 2025), מתרחש שינוי משמעותי בהתנהגו…">
+<meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-hqekk0g42ucdbf3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/decks/hqekk0g42ucdbf3.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/decks/hqekk0g42ucdbf3.html">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">סיכום שינוי המגמה במגורים בחברה החרדית</h2><div class="fit"><p class="txt p">בהתבסס על המחקר האחרון של המכון לאסטרטגיה ומדיניות חרדית (מבוסס סקר מאפריל 2025, ששימש בסיס לכתבה ב-TheMarker מיולי 2025), מתרחש שינוי משמעותי בהתנהגות המגורים של הציבור החרדי. השינוי הזה מונע בעיקר מיוקר המחיה הגבוה, שמקשה על רכישת דירות בערים מסורתיות כמו ירושלים ובני ברק, ומאלץ משפחות חרדיות להתאים את עצמן למציאות הכלכלית.</p><p class="txt p">המחקר, שכלל אלפי משיבים חרדים, מציג "תזוזות טקטוניות" – כפי שמתואר – ומדגיש נכונות גוברת להתפשר על מודלים מסורתיים לטובת פתרונות זולים ומגוונים יותר.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/ZkpZJauTDBsmC8pUD7Lvj.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">נכונות גוברת להתגורר בשכירות ארוכת טווח</h2><div class="fit"><p class="txt p">בעבר, רכישת דירה הייתה "חלום חרדי" כמעט מקודש, כחלק מבניית חיסכון משפחתי ויציבות. כיום, יש מעבר משמעותי לשכירות כפתרון קבוע או ארוך טווח, במיוחד בקרב זוגות צעירים ומשפחות גדולות.</p><p class="txt p">הסיבה העיקרית: יוקר הדיור מונע רכישה, והחיבור לאינטרנט מאפשר חיפוש הזדמנויות זולות יותר דרך אתרים כמו יד2.</p><p class="txt sub">הורים ללא יכולת סיוע</p><p class="txt p">מההורים החרדים בגילאי 44–59 מעריכים שלא יוכלו לספק לילדיהם סיוע כספי דומה לזה שקיבלו הם בעצמם לרכישת דירה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/vuk38-6VRazuKSDXUIqrk.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">נכונות גוברת להתגורר בשכירות ארוכת טווח (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt sub">נכונות לשכירות</p><p class="txt p">שיעור הנכונים לשכור דירה עלה מ-20% (בסקרים קודמים) לכ-40% כיום</p><p class="txt sub">שכירות בפריפריה</p><p class="txt p">דירה בפריפריה עולה כ-2,000–3,000 ש"ח לחודש לעומת 5,000+ במרכז</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/vuk38-6VRazuKSDXUIqrk.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מעבר לפריפריה</h2><div class="fit"><p class="txt p">במקום להישאר בקו ירושלים-בני ברק, חרדים רבים עוברים לערי פריפריה צפונית או דרומית, שבהן התכנון העירוני כולל שכונות ייעודיות חרדיות או מעורבות.</p><p class="txt sub">נתונים מרכזיים</p><p class="txt li">• יותר מ-50% מרכישות הדיור החרדיות בשנים האחרונות מתבצעות בפריפריה</p><p class="txt li">• עלייה של כ-15%–30% בשיעור ההגירה לפריפריה בהשוואה ל-2010–2020</p><p class="txt li">• תכנון ממשלתי ל-100,000 יחידות דיור חרדיות עד 2030</p><p class="txt sub">סיבות למעבר</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/SEH8f1qKjyeH8lRfDdwQq.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מעבר לפריפריה (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt li">• מחירי דירות בפריפריה נמוכים בכ-30%–50% ממחירי המרכז</p><p class="txt li">• לחץ כלכלי במשפחות עם 5–10 ילדים</p><p class="txt li">• תכנון מואץ של ערים חרדיות חדשות, שמפחית את הבידוד</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/SEH8f1qKjyeH8lRfDdwQq.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">ערי פריפריה פופולריות</h2><div class="fit"><p class="txt sub">קריית גת</p><p class="txt p">עיר דרומית שהפכה ליעד מבוקש בקרב משפחות חרדיות בזכות פרויקטי בנייה חדשים ומחירים נוחים יחסית למרכז</p><p class="txt sub">נתניה</p><p class="txt p">עיר חוף במרכז הארץ עם קהילות חרדיות מתפתחות ואפשרויות דיור מגוונות</p><p class="txt sub">עפולה</p><p class="txt p">עיר בצפון שמציעה מחירי דיור נמוכים משמעותית ומושכת משפחות חרדיות צעירות</p><p class="txt sub">אשדוד</p><p class="txt p">עיר נמל דרומית עם קהילות חרדיות ותיקות ומתפתחות ומגוון אפשרויות דיור</p><p class="txt p">דוגמה מהמחקר: משפחות עוברות מקהילות צפופות לאזורים עם תשתיות חדשות, כמו פרויקטים ממשלתיים שמתכננים 100,000 יחידות דיור חרדיות עד 2030.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">נכונות לחיות בשכנות לחילונים (מגורים מעורבים)</h2><div class="fit"><p class="txt p">זהו השינוי הרדיקלי ביותר – בעבר, רוב החרדים נרתעו ממגורים בערים או שכונות חילוניות מחשש להשפעות תרבותיות. כיום, יש פתיחות גוברת, במיוחד בקרב צעירים, להתגורר בשכנות מעורבת.</p><p class="txt sub">נרתעים ממגורים מעורבים</p><p class="txt p">ירידה מ-70%–80% בשנים קודמות לכ-50% כיום</p><p class="txt sub">צעירים פתוחים למגורים מעורבים</p><p class="txt p">כ-45% מהחרדים הצעירים (18–35) מביעים נכונות להתגורר בערים מעורבות</p><p class="txt sub">מבוגרים פתוחים למגורים מעורבים</p><p class="txt p">רק כרבע מהחרדים המבוגרים מוכנים לשקול מגורים בסביבה מעורבת</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">סיבות לנכונות למגורים מעורבים</h2><div class="fit"><p class="txt sub">יוקר המחיה</p><p class="txt p">משפחות לא יכולות להרשות לעצמן להישאר בבועה חרדית יקרה, והלחץ הכלכלי גובר על החששות הקהילתיים</p><p class="txt sub">חשיפה לאינטרנט</p><p class="txt p">גישה למידע ולרשתות חברתיות מרחיבה את האופקים ומפחיתה חששות מפני האוכלוסייה הכללית</p><p class="txt sub">תעסוקה מעורבת</p><p class="txt p">יותר חרדים עובדים במקומות עבודה מעורבים, מה שמפחית את החשש ממגורים בסביבה מעורבת</p><p class="txt sub">תכנון ממשלתי</p><p class="txt p">מדיניות ממשלתית שמעודדת אינטגרציה ובניית שכונות מעורבות עם תשתיות מתאימות לציבור החרדי</p><p class="txt p">דוגמאות מהכתבה והמחקר כוללות מעברים לקריית גת או נתניה, שבהן שכונות חילוניות סמוכות.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">השוואת מחירי דיור: מרכז מול פריפריה</h2><div class="fit"><p class="txt sub">ערים חרדיות מסורתיות</p><p class="txt p">ירושלים (שכונות חרדיות)</p><p class="txt p">2.5-3 מיליון ₪</p><p class="txt p">בני ברק</p><p class="txt p">2-2.5 מיליון ₪</p><p class="txt p">אלעד</p><p class="txt p">1.8-2.2 מיליון ₪</p><p class="txt p">מודיעין עילית</p><p class="txt p">1.7-2 מיליון ₪</p><p class="txt p">ביתר עילית</p><p class="txt p">1.6-1.9 מיליון ₪</p><p class="txt sub">ערי פריפריה</p><p class="txt p">קריית גת</p><p class="txt p">1-1.5 מיליון ₪</p><p class="txt p">נתניה (שכונות חדשות)</p><p class="txt p">1.3-1.8 מיליון ₪</p><p class="txt p">עפולה</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">השוואת מחירי דיור: מרכז מול פריפריה (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p">0.9-1.3 מיליון ₪</p><p class="txt p">אשדוד (שכונות מרוחקות)</p><p class="txt p">1.2-1.6 מיליון ₪</p><p class="txt p">טבריה</p><p class="txt p">0.8-1.2 מיליון ₪</p><p class="txt p">מחירי דירות בפריפריה נמוכים בכ-30%–50% ממחירי המרכז, והלחץ הכלכלי (כולל משפחות עם 5–10 ילדים) הופך את המעבר להכרחי.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">השלכות כלליות של שינוי המגמה</h2><div class="fit"><p class="txt sub">שמירה על זהות קהילתית</p><p class="txt p">המעבר לאזורים מעורבים או מרוחקים מציב אתגר בשמירה על הזהות והמסורת החרדית, במיוחד עבור משפחות צעירות וילדיהן</p><p class="txt sub">צורך בתשתיות ייעודיות</p><p class="txt p">נדרשת הקמה של בתי כנסת, בתי ספר חרדיים, מקוואות ושירותים קהילתיים נוספים באזורי הפריפריה החדשים</p><p class="txt sub">פוטנציאל לקונפליקטים</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Wsib9_lb7OEK4WrpGQWl-.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">השלכות כלליות של שינוי המגמה (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p">המפגש בין אוכלוסיות חרדיות וחילוניות עלול ליצור מתחים על רקע אורח חיים, שימוש במרחב הציבורי ואופי השכונה</p><p class="txt sub">התאמה למציאות הישראלית</p><p class="txt p">השינויים משקפים "תגובה חדה ללחצים כלכליים", כפי שמציין המכון, ומצביעים על התאמה של החברה החרדית למציאות הישראלית הרחבה יותר</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Wsib9_lb7OEK4WrpGQWl-.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המלצות המחקר למדיניות ממשלתית</h2><div class="fit"><p class="txt sub">תכנון ערים מעורבות</p><p class="txt p">פיתוח מודלים עירוניים שמאפשרים דו-קיום בין אוכלוסיות שונות תוך שמירה על צרכים ייחודיים</p><p class="txt sub">סבסוד דיור</p><p class="txt p">הגדלת היצע הדיור המסובסד באזורי פריפריה עם תשתיות מתאימות לציבור החרדי</p><p class="txt sub">פיתוח קהילתי</p><p class="txt p">השקעה בתשתיות קהילתיות שיאפשרו שמירה על אורח חיים חרדי גם באזורים מעורבים</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/e4Y_soOw-RHCPpJevNPD8.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">המלצות המחקר למדיניות ממשלתית (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p">המחקר ממליץ על מדיניות ממשלתית שתתמוך בתכנון ערים מעורבות ומסובסדות כדי למנוע משבר דיור.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/e4Y_soOw-RHCPpJevNPD8.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מסקנות המחקר של המכון לאסטרטגיה ומדיניות חרדית</h2><div class="fit"><p class="txt p">השינויים האלה משקפים "תזוזות טקטוניות" בחברה החרדית ו"תגובה חדה ללחצים כלכליים", כפי שמציין המכון, ומצביעים על התאמה של החברה החרדית למציאות הישראלית הרחבה יותר.</p><p class="txt sub">עבר</p><p class="txt p">מגורים בערים חרדיות מסורתיות</p><p class="txt p">רכישת דירה כ"חלום חרדי" מקודש</p><p class="txt p">הימנעות ממגורים בשכנות לחילונים</p><p class="txt sub">הווה (2025)</p><p class="txt p">מעבר לפריפריה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/PwcLNpw2ll62syHFWlvZw.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">מסקנות המחקר של המכון לאסטרטגיה ומדיניות חרדית (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p">נכונות לשכירות ארוכת טווח</p><p class="txt p">פתיחות למגורים מעורבים</p><p class="txt sub">עתיד</p><p class="txt p">אינטגרציה מוגברת בחברה הישראלית</p><p class="txt p">פיתוח מודלים חדשים של קהילות חרדיות</p><p class="txt p">אתגרים בשמירה על זהות ומסורת</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/PwcLNpw2ll62syHFWlvZw.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/hqekk0g42ucdbf3" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
+const SONGS={}, NAMES=[];
+const s=[...document.querySelectorAll('.slide')];let i=0;
+const player=document.getElementById('player');let curBtn=null;
+document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
+function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
+function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
+player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
+player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
+function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
+function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
+ while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
+// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
+function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
+ shrink(f,sl,30);if(!over(f))return;
+ if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
+  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
+ sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
+ shrink(f,sl,16,26)}
+// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
+let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
+const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
+function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
+ stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
+function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
+ document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
+ mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
+ if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
+  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
+mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
+addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
+ if(k!=i){i=k;mark()}},{passive:true});
+function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
+ if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
+ s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
+ // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
+ [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
+addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
+ if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
+ else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
+ else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
+ else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
+ else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
+addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
+addEventListener('resize',()=>{fit();fitText(s[i])});fit();
+document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
+i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
+</script></body></html>

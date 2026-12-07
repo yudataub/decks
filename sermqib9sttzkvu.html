@@ -1,0 +1,125 @@
+<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: נשימה, כתפיים וקול פתוח – תרגול קצר למורים ולמלמדים &quot;כל הנשמה תהלל י-ה – נשימה היא מתנה.&quot; כל דיבור מתחיל מנשימה. כשאנחנו נושמים נכון – המילים יוצאות ממקום רגוע, שלם ובריא. כשאנ…"><title>נשימה, כתפיים וקול פתוח</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&family=Frank+Ruhl+Libre:wght@700;900&family=David+Libre:wght@500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
+.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
+.slide.on{display:flex}
+.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
+.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
+.narrow .pic{width:380px}.nopic .pic{display:none}
+.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
+.cols h2{font-size:40px;margin-bottom:8px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
+.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
+.answer .num{background:var(--green);color:#fff}
+h2{font-family:"Frank Ruhl Libre",serif;font-size:70px;font-weight:900;margin:4px 0 18px;color:#7a1f1f;line-height:1.22;
+ padding-bottom:10px;border-bottom:4px solid var(--gold)}
+h2.long{font-size:54px}
+.txt.sub{font-size:calc(var(--fs) * .95)}
+.part h1{font-family:"Frank Ruhl Libre",serif}
+.txt.verse{font-family:"David Libre","Frank Ruhl Libre",serif;font-weight:700;font-size:calc(var(--fs) * 1.08);line-height:1.6;
+ background:#fff3cf;border-right:10px solid var(--gold);border-radius:14px;padding:.25em .6em;margin:.15em 0 .45em;color:#2a1f05}
+.txt.pirush{font-size:calc(var(--fs) * .82);line-height:1.65;color:#3b4060;padding-right:.6em}
+.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
+.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
+.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
+.txt.li{padding-right:.2em}
+.txt a{color:#0d47a1}
+mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
+.ask{font-size:48px;font-weight:900;color:var(--red)}
+.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
+.play:hover{transform:scale(1.06)}
+.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
+.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
+.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
+.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
+.play.empty{display:none}
+.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
+.play.done .ring{stroke:#ff5a4e}
+.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
+.right b{color:var(--green)}
+.src{display:block;font-size:24px;color:#555;margin-top:4px}
+.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
+.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
+.part .num{align-self:center;font-size:36px}
+.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
+#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
+#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
+#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
+/* 7.12.2026, the user (tablet): "כל שקופית אחת אחרי השנייה כמו בגמה, לדפדף בגלילה למעלה ולמטה" – scroll mode */
+#mode{position:fixed;top:10px;left:12px;z-index:5;border:0;border-radius:12px;background:rgba(13,27,61,.78);color:#fff;
+ font:700 16px "Noto Sans Hebrew",Heebo,Arial,sans-serif;padding:9px 16px;cursor:pointer;backdrop-filter:blur(4px)}
+#mode:hover{background:rgba(13,27,61,.95)}
+html.scroll,html.scroll body{overflow:auto;height:auto}
+html.scroll #stage{position:relative;left:auto;top:auto;transform:none!important;height:auto;margin:0 auto;padding:60px 0 50px}
+html.scroll .slide{display:flex;position:relative;inset:auto;width:1600px;height:900px;margin:0 0 44px}
+html.scroll #hint{display:none}
+</style><meta property="og:title" content="נשימה, כתפיים וקול פתוח">
+<meta property="og:description" content="מצגת: נשימה, כתפיים וקול פתוח – תרגול קצר למורים ולמלמדים &quot;כל הנשמה תהלל י-ה – נשימה היא מתנה.&quot; כל דיבור מתחיל מנשימה. כשאנחנו נושמים נכון – המילים יוצאות ממקום רגוע, שלם ובריא. כשאנ…">
+<meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-sermqib9sttzkvu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/decks/sermqib9sttzkvu.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/decks/sermqib9sttzkvu.html">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">נשימה, כתפיים וקול פתוח</h2><div class="fit"><p class="txt sub">תרגול קצר למורים ולמלמדים</p><p class="txt p">"כל הנשמה תהלל י-ה – נשימה היא מתנה." כל דיבור מתחיל מנשימה. כשאנחנו נושמים נכון – המילים יוצאות ממקום רגוע, שלם ובריא.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/C3-x_haVje47oR18oGa0i.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">הבנת הבעיה</h2><div class="fit"><p class="txt p"><b>כשאנחנו מדברים רק מהגרון –</b></p><p class="txt p">הכתפיים נסגרות והקול נלחץ.</p><p class="txt p"><b>כשאנחנו מדברים מתוך הבטן –</b></p><p class="txt p">הקול זורם בחופשיות ובחום.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/bR5Hx6Nr_0rgMdHKKAv6W.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="long">להלן סדרת תרגילים ממוקדת ומוכחת לפתיחת אזור הכתפיים (כולל הנחיות מדויקות לפי שלבים).</h2><div class="fit"><p class="txt sub">🧘‍♂️ שלב 1: שחרור בסיסי של הכתפיים</p><p class="txt sub">🎯 מטרה: לשחרר את השרירים התפוסים שמושכים את הצוואר</p><p class="txt p"><b>תרגיל 1 – סיבובי כתפיים איטיים</b></p><p class="txt li">• עמוד או שב זקוף.</p><p class="txt li">• גלגל את הכתפיים קדימה בסיבוב איטי – 10 פעמים.</p><p class="txt li">• אחר כך אחורה – 10 פעמים.</p><p class="txt li">• הקפד לנשום לאט — נשיפה בזמן הסיבוב לאחור.</p><p class="txt p">🩵 <i>עוזר להחזיר את הכתפיים למקומן הטבעי ולפתוח מקום לנשימה.</i></p><p class="txt p"><b>תרגיל 2 – “הרמה ושחרור”</b></p><p class="txt li">• הרם כתפיים למעלה כאילו אתה אומר “לא יודע 🤷‍♂️”.</p><p class="txt li">• החזק 2 שניות ושחרר בבת אחת בנשיפה.</p><p class="txt li">• חזור 10 פעמים.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="long">להלן סדרת תרגילים ממוקדת ומוכחת לפתיחת אזור הכתפיים (כולל הנחיות מדויקות לפי שלבים). (הֶמְשֵׁךְ 2/5)</h2><div class="fit"><p class="txt p">🔹 התרגיל משחרר מתח סמוי מהצוואר ומגרון.</p><p class="txt sub">🧍‍♂️ שלב 2: פתיחת בית חזה ושרירי הנשימה</p><p class="txt sub">🎯 מטרה: ליצור “חלל נשימה” רחב ופתוח</p><p class="txt p"><b>תרגיל 3 – פתיחת חזה עם ידיים מאחורי הגב</b></p><p class="txt li">• שים את שתי הידיים מאחורי הגב, שלב אצבעות.</p><p class="txt li">• משוך את הכתפיים לאחור ולמטה.</p><p class="txt li">• הרם בעדינות את הסנטר (לא להטות ראש אחורה).</p><p class="txt li">• החזק 15–20 שניות ונשום עמוק דרך האף.</p><p class="txt p">💨 פותח את כל שרירי בית החזה העליון, מאפשר נשימה עמוקה יותר.</p><p class="txt p"><b>תרגיל 4 – “דלת פתוחה” (Doorway stretch)</b></p><p class="txt li">• עמוד במפתן דלת, הנח את האמות על המשקוף בזווית של 90°.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="long">להלן סדרת תרגילים ממוקדת ומוכחת לפתיחת אזור הכתפיים (כולל הנחיות מדויקות לפי שלבים). (הֶמְשֵׁךְ 3/5)</h2><div class="fit"><p class="txt li">• התחלט קדימה בעדינות עד שתרגיש מתיחה בחזה.</p><p class="txt li">• החזק 20 שניות, נשום עמוק.</p><p class="txt p">🟢 תרגיל מעולה לשחרור שרירי החזה התפוסים – חובה למרצים!</p><p class="txt sub">🪑 שלב 3: שחרור צוואר וחיבור בין כתף-צוואר</p><p class="txt sub">🎯 מטרה: להפחית עומס שמועבר למיתרי הקול</p><p class="txt p"><b>תרגיל 5 – מתיחת צוואר צדית</b></p><p class="txt li">• אחוז יד ימין בראשך והטה אותו בעדינות לצד ימין.</p><p class="txt li">• שמאל נשארת רפויה למטה.</p><p class="txt li">• החזק 15 שניות, חזור לצד השני.</p><p class="txt p">⚠️ לא ללחוץ! רק למתוח עד תחושת “נמתח נעים”.</p><p class="txt p"><b>תרגיל 6 – סיבוב צוואר איטי</b></p><p class="txt li">• עמוד זקוף, סנטר פנימה.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="long">להלן סדרת תרגילים ממוקדת ומוכחת לפתיחת אזור הכתפיים (כולל הנחיות מדויקות לפי שלבים). (הֶמְשֵׁךְ 4/5)</h2><div class="fit"><p class="txt li">• סובב את הראש באיטיות מצד לצד, 5 פעמים לכל כיוון.</p><p class="txt p">💡 נשום תוך כדי — לא לעצור נשימה.</p><p class="txt sub">💪 שלב 4: תרגילי נשימה מהבטן (תמיכה קולית)</p><p class="txt sub">🎯 מטרה: שהנשימה תגיע מהבטן – לא מהכתפיים</p><p class="txt p"><b>תרגיל 7 – נשימה דיאפרגמטית</b></p><p class="txt li">• הנח יד אחת על הבטן, אחת על החזה.</p><p class="txt li">• נשום כך שהבטן תתרומם והחזה יישאר כמעט קבוע.</p><p class="txt li">• נשיפה איטית דרך הפה (אפשר עם צליל “סססס” ארוך).</p><p class="txt p">🫁 תרגול זה פותח את הסרעפת, מרגיע ומונע צרידות.</p><p class="txt p"><b>תרגיל 8 – “נשימת בלון”</b></p><p class="txt li">• דמיין שאתה מנפח בלון גדול מהבטן.</p><p class="txt li">• בשאיפה – הבלון מתרחב.</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="long">להלן סדרת תרגילים ממוקדת ומוכחת לפתיחת אזור הכתפיים (כולל הנחיות מדויקות לפי שלבים). (הֶמְשֵׁךְ 5/5)</h2><div class="fit"><p class="txt li">• בנשיפה – תוציא אוויר לאט, תוך שמירה על תחושת תמיכה בבטן.</p><p class="txt p">🌬️ תרגול מצוין לשלב לפני שאתה מלמד או נואם.</p><p class="txt sub">⏰ משך מומלץ</p><p class="txt p">🕒 <b>5–10 דקות כל בוקר או לפני כל שיעור.</b>אם תתרגל בעקביות במשך שבוע – תרגיש שינוי אמיתי בקול ובנשימה.</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">🔄</h2><div class="fit"><p class="txt sub">סיבובי כתפיים איטיים</p><p class="txt sub">קדימה ואחורה</p><p class="txt p">10 סיבובים קדימה, 10 אחורה. נשום בכל תנועה – נשיפה בזמן הסיבוב לאחור.</p><p class="txt sub">התועלת</p><p class="txt p">💨 עוזר להחזיר את הכתפיים למקומן ולפתוח מקום לנשימה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/5z-rlSt_p5l8VyRr-_2yM.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🤷</h2><div class="fit"><p class="txt sub">הרמה ושחרור כתפיים</p><p class="txt p"><b>הרם כתפיים למעלה</b> כאילו אתה אומר "לא יודע".</p><p class="txt p">החזק 2 שניות ושחרר בבת אחת בנשיפה.</p><p class="txt p">משחרר מתח סמוי מהצוואר והגרון.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/6lgcyqxpghG6cuIOeh7xw.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">💪</h2><div class="fit"><p class="txt sub">פתיחת חזה</p><p class="txt sub">(ידיים מאחורי הגב)</p><p class="txt li">• שלב אצבעות מאחורי הגב, משוך כתפיים לאחור ולמטה.</p><p class="txt li">• הרם בעדינות את הסנטר, החזק 15 שניות ונשום עמוק.</p><p class="txt p">פותח את כל שרירי בית החזה העליון ומאפשר נשימה עמוקה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/gU2tJO6P8Gy1f4pSEsuBC.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🧘‍♂️</h2><div class="fit"><p class="txt sub">מתיחת צוואר צדית</p><p class="txt li">• אחוז יד ימין בראשך, הטה את הראש בעדינות לצד ימין.</p><p class="txt li">• שמאל נשארת רפויה למטה.</p><p class="txt li">• החזק 15 שניות, חזור לצד השני.</p><p class="txt p">⚠️ לא ללחוץ – רק למתוח בעדינות.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/APoPOINZLZUEZcmv_7THe.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🔄</h2><div class="fit"><p class="txt sub">סיבוב צוואר איטי</p><p class="txt sub">עמוד זקוף</p><p class="txt p">סנטר פנימה.</p><p class="txt sub">סובב את הראש</p><p class="txt p">באיטיות מצד לצד.</p><p class="txt sub">נשום תוך כדי</p><p class="txt p">אל תעצור נשימה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/dq7Bg6HJr3rldFP5ikcVs.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🌬️</h2><div class="fit"><p class="txt sub">נשימה דיאפרגמטית</p><p class="txt sub">נשימת בטן</p><p class="txt p"><b>יד אחת על הבטן, יד אחת על החזה.</b></p><p class="txt p">בשאיפה – רק הבטן מתרוממת.</p><p class="txt p"><b>בנשיפה –</b> צליל "סססס" ארוך ורך.</p><p class="txt p">פותח את הסרעפת, מרגיע ומונע צרידות.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/Ve7brThmyO_7jeVX83qCk.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🎈</h2><div class="fit"><p class="txt sub">נשימת בלון</p><p class="txt p"><b>דמיין שאתה מנפח בלון מהבטן.</b></p><p class="txt sub">בשאיפה</p><p class="txt p">הבלון מתרחב.</p><p class="txt sub">בנשיפה</p><p class="txt p">שחרר לאט תוך שמירה על תמיכה.</p><p class="txt p">מחזק את השליטה הקולית והנשימה העמוקה.</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/adeq0YOscD7fkrK3iSPsd.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain"><div class="content"><h2 class="">🌅</h2><div class="fit"><p class="txt sub">הנשימה היא לא רק אוויר</p><p class="txt sub">&quot;היא הודיה לבורא.&quot;</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/pndQBi1k3LSRxe2C-TACb.png" alt="" loading="lazy" onerror="this.parentNode.remove()"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">&quot;כל נשימה היא הזדמנות לדבר ברוך, באהבה, בלי מאמץ.&quot;</h2><div class="fit"><p class="txt p">"כל נשימה היא הזדמנות לדבר ברוך, באהבה, בלי מאמץ."</p><p class="txt sub">דקה של נשימה ביום</p><p class="txt sub">שעה של קול פתוח בלימוד</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">🙏</h2><div class="fit"><p class="txt sub">יהודה טאוב – הקול החמישי</p><p class="txt sub">לומדים לראות גאולה</p><p class="txt p">"כל הנשמה תהלל י-ה"</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/presentations/">← לקטלוג המצגות</a> · <a href="https://gamma.app/docs/sermqib9sttzkvu" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
+const SONGS={}, NAMES=[];
+const s=[...document.querySelectorAll('.slide')];let i=0;
+const player=document.getElementById('player');let curBtn=null;
+document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
+function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
+function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
+player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
+player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
+function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
+function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
+ while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
+// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
+function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
+ shrink(f,sl,30);if(!over(f))return;
+ if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,27);if(!over(f))return;
+  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
+ sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
+ shrink(f,sl,16,26)}
+// scroll mode (7.12.2026): every slide one under the other, the width of the screen; the choice is remembered
+let SC=false;try{SC=localStorage.getItem('gdeck-scroll')==='1'}catch(e){}
+const stg=document.getElementById('stage'),mb=document.createElement('button');mb.id='mode';document.body.appendChild(mb);
+function fit(){if(SC){stg.style.transform='';stg.style.zoom=Math.min(innerWidth/1600,1)*0.96;return}
+ stg.style.zoom='';const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;stg.style.transform=`translate(-50%,-50%) scale(${k})`}
+function mark(){document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+function setScroll(on){const keep=i;SC=on;try{localStorage.setItem('gdeck-scroll',on?'1':'0')}catch(e){}
+ document.documentElement.classList.toggle('scroll',on);mb.textContent=on?'🖥️ מצגת':'📜 גלילה';
+ mb.title=on?'שקופית אחת במסך':'כל השקופיות אחת מתחת לשנייה';fit();
+ if(on){s.forEach(x=>{x.classList.add('on');const im=x.querySelector('img');if(im)im.loading='eager'});s.forEach(fitText);
+  i=keep;s[keep].scrollIntoView({block:'start'});mark()}else go(keep)}
+mb.addEventListener('click',e=>{e.stopPropagation();setScroll(!SC)});
+addEventListener('scroll',()=>{if(!SC)return;let k=0;for(let j=0;j<s.length;j++){if(s[j].getBoundingClientRect().top<innerHeight/3)k=j;else break}
+ if(k!=i){i=k;mark()}},{passive:true});
+function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));
+ if(SC){s[i].scrollIntoView({block:'start',behavior:'smooth'});mark();return}
+ s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
+ // 7.12.2026: on a tablet a lazy picture inside the scaled stage never loaded (the user: "בחשיבות הלידה אין אפילו תמונה אחת")
+ [s[i],s[i+1],s[i+2]].forEach(x=>{const im=x&&x.querySelector('img');if(im)im.loading='eager'});mark()}
+addEventListener('keydown',e=>{if(SC&&['ArrowLeft','ArrowRight','Backspace','Enter'].includes(e.key))return;   // scrolling keys stay the browser's
+ if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
+ else if(['ArrowRight','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
+ else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
+ else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
+ else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(SC||e.target.closest('a,.play,#mode'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=SC||e.target.closest('.play,a,#mode')?null:e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
+addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
+addEventListener('resize',()=>{fit();fitText(s[i])});fit();
+document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
+i=Math.max(0,Math.min(s.length-1,(parseInt(location.hash.slice(1))||1)-1));setScroll(SC);
+</script></body></html>
