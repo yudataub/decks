@@ -1,0 +1,95 @@
+<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: אחרית הימים – ויהי באחרית הימים, ויתעורר רוח ה׳ בקרב עמו ישראל, ויתן בלבם עז ותעצומות לרשת אתכלארץ הקדש אשר נשבע ה׳ לאבותינו לתת להם ולזרעם אחריהם עדעולם Last edite…"><title>אחרית הימים</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
+.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
+.slide.on{display:flex}
+.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
+.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
+.narrow .pic{width:380px}.nopic .pic{display:none}
+.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
+.cols h2{font-size:40px;margin-bottom:8px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
+.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
+.answer .num{background:var(--green);color:#fff}
+h2{font-size:52px;font-weight:900;margin:10px 0 14px;color:var(--bg);line-height:1.35}
+h2.long{font-size:42px}
+.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
+.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
+.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
+.txt.li{padding-right:.2em}
+.txt a{color:#0d47a1}
+mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
+.ask{font-size:48px;font-weight:900;color:var(--red)}
+.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
+.play:hover{transform:scale(1.06)}
+.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
+.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
+.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
+.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
+.play.empty{display:none}
+.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
+.play.done .ring{stroke:#ff5a4e}
+.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
+.right b{color:var(--green)}
+.src{display:block;font-size:24px;color:#555;margin-top:4px}
+.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
+.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
+.part .num{align-self:center;font-size:36px}
+.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
+#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
+#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
+#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
+</style><meta property="og:title" content="אחרית הימים">
+<meta property="og:description" content="מצגת: אחרית הימים – ויהי באחרית הימים, ויתעורר רוח ה׳ בקרב עמו ישראל, ויתן בלבם עז ותעצומות לרשת אתכלארץ הקדש אשר נשבע ה׳ לאבותינו לתת להם ולזרעם אחריהם עדעולם Last edite…">
+<meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-z759dg8lfexunrs.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/decks/z759dg8lfexunrs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/decks/z759dg8lfexunrs.html">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">אחרית הימים</h2><div class="fit"><p class="txt p">וַיְהִי בְּאַחֲרִית הַיָּמִים, וַיִּתְעוֹרֵר רוּחַ ה׳ בְּקֶרֶב עַמּוֹ יִשְׂרָאֵל, וַיִּתֵּן בְּלִבָּם עֹז וְתַעֲצוּמוֹת לָרֶשֶׁת אֶת־כָּל־אֶרֶץ הַקֹּדֶשׁ אֲשֶׁר נִשְׁבַּע ה׳ לַאֲבוֹתֵינוּ לָתֵת לָהֶם וּלְזַרְעָם אַחֲרֵיהֶם עַד־עוֹלָם׃</p><p class="txt p">Last edited over 1 year ago</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/2JuVVF3Ty0jYvm65uYxl6.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">צבא ישראל וכיבוש הארץ</h2><div class="fit"><p class="txt sub">התעוררות רוח ה׳</p><p class="txt p">וַיְהִי בְּאַחֲרִית הַיָּמִים, וַיִּתְעוֹרֵר רוּחַ ה׳ בְּקֶרֶב עַמּוֹ יִשְׂרָאֵל, וַיִּתֵּן בְּלִבָּם עֹז וְתַעֲצוּמוֹת לָרֶשֶׁת אֶת־כָּל־אֶרֶץ הַקֹּדֶשׁ</p><p class="txt sub">עליית צבא ישראל</p><p class="txt p">וַיַּעַל צְבָא יִשְׂרָאֵל בְּחַיִל גָּדוֹל, וַיַּךְ אֶת־כָּל־אוֹיְבֵי יִשְׂרָאֵל מִסָּבִיב</p><p class="txt sub">כיבוש הארץ המובטחת</p><p class="txt p">וַיִּכְבֹּשׁ אֶת־כָּל־הָאָרֶץ אֲשֶׁר הִבְטִיחַ ה׳ לְאַבְרָהָם בִּבְרִיתוֹ לֵאמֹר: "לְזַרְעֲךָ נָתַתִּי אֶת־הָאָרֶץ הַזֹּאת מִנְּהַר מִצְרַיִם עַד־הַנָּהָר הַגָּדֹל נְהַר־פְּרָת"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/uSB3giH7AwnA_gJOTOCmg.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">גבולות ארץ ישראל</h2><div class="fit"><p class="txt sub">מדן ועד באר שבע</p><p class="txt p">וַיִּקְבַּע יִשְׂרָאֵל אֶת־גְּבוּלוֹתָיו מִדָּן וְעַד־בְּאֵר שָׁבַע</p><p class="txt sub">מהים הגדול עד נהר פרת</p><p class="txt p">וּמִן־הַיָּם הַגָּדוֹל עַד־נְהַר פְּרָת, כַּאֲשֶׁר הִבְטִיחַ ה׳ לְאַבְרָהָם בַּבְּרִית בֵּין הַבְּתָרִים</p><p class="txt sub">הארץ המובטחת</p><p class="txt p">וַיָּבִיאוּ תַחַת כַּנְפֵי הַמְּדִינָה אֶת־כָּל־הָאָרֶץ הַמֻּבְטַחַת: יְהוּדָה וְשׁוֹמְרוֹן, הַגָּלִיל וְהַבָּשָׁן, הַגִּלְעָד וְהָעֲרָבָה</p><p class="txt sub">ארץ המכפלה והלבנון</p><p class="txt p">וְכָל־אֶרֶץ הַמַּכְפֵּלָה וְהַלְּבָנוֹן, וְכָל־הַשְּׁפֵלָה וְהַנֶּגֶב</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">קיבוץ נדחי ישראל</h2><div class="fit"><p class="txt sub">התעוררות התשוקה</p><p class="txt p">וַיָּפֶן ה׳ אֶל־כָּל־נִדְחֵי יִשְׂרָאֵל בְּכָל־אַרְבַּע כַּנְפוֹת הָאָרֶץ, וַיִּזְרַע בְּלִבָּם תְּשׁוּקָה עַזָּה לָשׁוּב אֶל־אַרְצָם</p><p class="txt sub">קיבוץ הגלויות</p><p class="txt p">וַיִּתְקַבְּצוּ כָּל־יְהוּדֵי תֵּבֵל מִמִּזְרָח וּמִמַּעֲרָב, מִצָּפוֹן וּמִדָּרוֹם, וַיַּעֲלוּ אֲרָמָה אֶל־אֶרֶץ הַקֹּדֶשׁ</p><p class="txt sub">שיבת ציון</p><p class="txt p">וַיַּעֲלוּ יְהוּדֵי אֲמֶרִיקָה וְאֵירוֹפָּה, אֲפְרִיקָה וְאַסְיָה, וַיַּעֲזְבוּ אֶת־כָּל־עָשְׁרָם וּרְכוּשָׁם, וַיָּשִׂימוּ פְּנֵיהֶם אֶל־אֶרֶץ הַקֹּדֶשׁ</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/BIm4Gh-sVl--PkFfR5ir0.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">בקשת ה׳ ודוד המלך</h2><div class="fit"><p class="txt sub">בקשת ה׳</p><p class="txt p">וַיְבַקְּשׁוּ אֶת־ה׳ אֱלֹהֵיהֶם וְאֵת דָּוִד מַלְכָּם</p><p class="txt sub">פחד אל ה׳</p><p class="txt p">וּפָחֲדוּ אֶל־ה׳ וְאֶל־טוּבוֹ בְּאַחֲרִית הַיָּמִים</p><p class="txt sub">זרע ברך ה׳</p><p class="txt p">וַיִּשְׂאוּ הַגּוֹיִם אֶת־בְּנֵי יִשְׂרָאֵל עַל־כַּפַּיִם, וַיִּשְׁתַּחֲווּ אַפַּיִם אָרְצָה וַיֹּאמְרוּ: "אָכֵן אַתֶּם זֶרַע בֵּרַךְ ה׳"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/E3E3CQDRKOtMZ6eipDZZM.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">הגויים מביאים את ישראל כמנחה</h2><div class="fit"><p class="txt sub">משלוח ישראל כמנחה</p><p class="txt p">וַיְשַׁלְּחוּ אֶת־יִשְׂרָאֵל בְּמִנְחָה לַה׳, בַּסּוּסִים וּבָרֶכֶב</p><p class="txt sub">הבאה בכלי תחבורה</p><p class="txt p">וּבַצַּבִּים וּבַפְּרָדִים, וּבַכִּרְכָּרוֹת, עַל־הַר קָדְשִׁי יְרוּשָׁלִַם, אָמַר ה׳</p><p class="txt sub">הכרת הגויים</p><p class="txt p">וַיִּשְׂאוּ הַגּוֹיִם אֶת־בְּנֵי יִשְׂרָאֵל עַל־כַּפַּיִם, וַיִּשְׁתַּחֲווּ אַפַּיִם אָרְצָה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1000/height:1000/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/4F38YlEVU0_xEzkoUvemk.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">קיבוץ כל ישראל לארצם</h2><div class="fit"><p class="txt sub">קיום הנבואה</p><p class="txt p">וַיִּתְקַיֵּם מִקְרָא שֶׁכָּתוּב</p><p class="txt sub">השיבה לאדמת ישראל</p><p class="txt p">"וְהֵבֵאתִי אֶתְכֶם אֶל־אַדְמַתְכֶם..."</p><p class="txt sub">ברכה בכל מושבי הארץ</p><p class="txt p">"וּבִרְכוּ אֶת־עַמִּי אֲשֶׁר בֶּהָרִים יִשְׂרָאֵל, וּבַגְּבָעוֹת וּבָאֲפִיקִים וּבְכָל־מוֹשְׁבֵי הָאָרֶץ"</p><p class="txt sub">סיום הגלות</p><p class="txt p">וַיְהִי עַם יִשְׂרָאֵל כֻּלּוֹ בְּאַרְצוֹ, וְלֹא־נוֹתַר עוֹד יְהוּדִי אֶחָד בַּגּוֹלָה</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">חלוקת הארץ לשבטים</h2><div class="fit"><p class="txt sub">העמדת הארץ לשבטים</p><p class="txt p">וַיַּעַמְדוּ הָעָם אֶת־כָּל־הָאָרֶץ לִשְׁבָטֶיהָ, אִישׁ עַל־נַחֲלָתוֹ וְאִישׁ עַל־מִשְׁפַּחְתּוֹ</p><p class="txt sub">חלוקת הארץ בגורל</p><p class="txt p">וַיַּחֲלֹק יְהוֹשֻׁעַ בֶּן־נוּן אֶת־הָאָרֶץ בְּחֶבֶל וּבְגוֹרָל, כַּאֲשֶׁר צִוָּה ה׳ אֵת מֹשֶׁה עַבְדּוֹ</p><p class="txt sub">ישיבה בטח בארץ</p><p class="txt p">וַיֵּשְׁבוּ כָּל־יִשְׂרָאֵל לָבֶטַח, אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ, מִדָּן וְעַד־בְּאֵר שָׁבַע, כָּל־יְמֵי מֶלֶךְ הַמָּשִׁיחַ</p></div></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/z759dg8lfexunrs" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
+const SONGS={}, NAMES=[];
+const s=[...document.querySelectorAll('.slide')];let i=0;
+const player=document.getElementById('player');let curBtn=null;
+document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
+function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
+function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
+player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
+player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
+function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
+function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
+ while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
+// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
+function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
+ shrink(f,sl,30);if(!over(f))return;
+ if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
+  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
+ sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
+ shrink(f,sl,16,26)}
+function fit(){const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${k})`}
+function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
+ const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';
+ document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+addEventListener('keydown',e=>{if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key))go(i+1);
+ else if(['ArrowRight','PageUp','Backspace'].includes(e.key))go(i-1);
+ else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
+ else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
+ else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(e.target.closest('a,.play'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=e.target.closest('.play,a')?null:e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
+addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
+addEventListener('resize',()=>{fit();fitText(s[i])});fit();
+document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
+go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

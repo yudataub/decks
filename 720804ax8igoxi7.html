@@ -1,0 +1,95 @@
+<!doctype html><html lang="he" dir="rtl"><head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="מצגת: משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב – 🎮 רעיון המשחק המתקדם: שם המשחק: &quot;מה ההבדל? השכל לבד VS השכל עם הנשמה&quot; מטרת המשחק: להראות לילדים שאפילו כשהשכל צודק - איך אנחנו עושים דברים זה מה שקובע…"><title>משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#0d1b3d;--card:#fffaf0;--gold:#f2b705;--ink:#1d2340;--red:#c0392b;--green:#1e8449}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);font-family:"Noto Sans Hebrew",Heebo,Arial,sans-serif;overflow:hidden}
+#stage{position:absolute;width:1600px;height:900px;left:50%;top:50%;transform-origin:center}
+.slide{display:none;position:absolute;inset:0;border-radius:28px;overflow:hidden;color:var(--ink);
+ background:radial-gradient(circle at 85% 10%,#fff 0,var(--card) 60%);box-shadow:0 0 0 10px var(--gold) inset;flex-direction:row}
+.slide.on{display:flex}
+.content{flex:1;display:flex;flex-direction:column;padding:50px 60px 44px 50px;min-width:0}
+.pic{width:540px;flex:none;padding:10px 10px 10px 0;transition:width .2s}
+.narrow .pic{width:380px}.nopic .pic{display:none}
+.cols .fit{display:block;column-count:2;column-gap:56px;column-rule:2px solid #f2b70555;column-fill:auto}
+.cols h2{font-size:40px;margin-bottom:8px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 20px;display:block;background:#e8e2cf}
+.num{align-self:flex-start;background:var(--bg);color:var(--gold);font-weight:900;font-size:32px;padding:6px 28px;border-radius:40px}
+.answer .num{background:var(--green);color:#fff}
+h2{font-size:52px;font-weight:900;margin:10px 0 14px;color:var(--bg);line-height:1.35}
+h2.long{font-size:42px}
+.fit{flex:1;display:flex;flex-direction:column;min-height:0;--fs:44px}
+.txt{font-size:var(--fs);line-height:1.75;margin:0 0 .35em}
+.txt.sub{font-weight:900;color:var(--bg);margin-top:.2em}
+.txt.li{padding-right:.2em}
+.txt a{color:#0d47a1}
+mark{background:#ffe066;color:var(--red);font-weight:700;padding:0 6px;border-radius:8px;text-decoration:underline wavy var(--red) 3px;text-underline-offset:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:16px}
+.ask{font-size:48px;font-weight:900;color:var(--red)}
+.play{position:relative;width:130px;height:130px;border:none;border-radius:50%;background:var(--bg);cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(13,27,61,.35);transition:transform .15s}
+.play:hover{transform:scale(1.06)}
+.play svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.play circle{fill:none;stroke-width:8}.ring-bg{stroke:#ffffff30}
+.ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5}
+.play .ico{position:relative;color:var(--gold);font-size:56px;line-height:130px;display:block;padding-left:8px}
+.play.on .ico{padding-left:0}.play.on{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(242,183,5,.25)}}
+.play.empty{display:none}
+.pwrap{display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.pwrap .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--bg)}
+.play.done .ring{stroke:#ff5a4e}
+.right{margin-top:auto;background:#e8f8ee;border-right:14px solid var(--green);border-radius:18px;padding:18px 26px;font-size:calc(var(--fs) * .82);line-height:1.7}
+.right b{color:var(--green)}
+.src{display:block;font-size:24px;color:#555;margin-top:4px}
+.part{background:radial-gradient(circle at 50% 30%,#1f3470 0,var(--bg) 70%);color:#fff}
+.part .content{align-items:center;justify-content:center;text-align:center;padding:80px 120px}
+.part .num{align-self:center;font-size:36px}
+.part h1{font-size:76px;font-weight:900;line-height:1.35;margin:30px 0 0;color:#fff}
+#bar{position:fixed;bottom:0;right:0;height:6px;background:var(--gold);transition:width .3s}
+#hint{position:fixed;bottom:12px;left:16px;color:#9fb0d8;font-size:14px}
+#hint a{color:#f2b705;text-decoration:none;margin-right:14px}
+</style><meta property="og:title" content="משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב">
+<meta property="og:description" content="מצגת: משחק &quot;השכל לבד מול השכל+נשמה&quot; - שלב ב – 🎮 רעיון המשחק המתקדם: שם המשחק: &quot;מה ההבדל? השכל לבד VS השכל עם הנשמה&quot; מטרת המשחק: להראות לילדים שאפילו כשהשכל צודק - איך אנחנו עושים דברים זה מה שקובע…">
+<meta property="og:image" content="https://www.kol-toda.co.il/decks/og/sr-decks-720804ax8igoxi7.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/decks/720804ax8igoxi7.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/decks/720804ax8igoxi7.html">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head><body><div id="stage"><section class="slide plain"><div class="content"><h2 class="">🎯 משחק &quot;השכל לבד מול השכל+נשמה&quot; - גרסה מקצועית</h2><div class="fit"><p class="txt sub">🎮 רעיון המשחק המתקדם:</p><p class="txt sub">שם המשחק: &quot;מה ההבדל? השכל לבד VS השכל עם הנשמה&quot;</p><p class="txt sub">מטרת המשחק:</p><p class="txt p">להראות לילדים שאפילו כשהשכל צודק - <b>איך</b> אנחנו עושים דברים זה מה שקובע אם נהיה מאושרים או עצובים!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/7TWEYEXGP19QpMFN91kRO.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">🎭 מבנה המשחק החדש</h2><div class="fit"><p class="txt sub">הצגת המקרה</p><p class="txt p">🛌 בבוקר השעון מצלצל... יוסי עייף מאוד, אבל צריך לקום לבית הכנסת</p><p class="txt sub">תשובות שלוש הדמויות</p><p class="txt li">• 💪 הגוף: "עוד 5 דקות במיטה!"</p><p class="txt li">• 🧠 השכל: "צריך לקום, יש תפילה!"</p><p class="txt li">• ✨ הנשמה: "זמן להתחבר לה'!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:2400/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/sgXcAdeOjSEM3464pHewc.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">החידוש - שני סיפורים מקבילים!</h2><div class="fit"><p class="txt sub">🎬 סיפור A: יוסי מקשיב רק לשכל</p><p class="txt p">יוסי אומר: "השכל צודק, צריך לקום" אבל הוא קם בכבדות, מתלונן: "אוף, למה צריך לקום כל כך מוקדם?" "אלוהים, למה אתה לא נותן לי עוד קצת לישון?" הוא הולך לבית הכנסת עצוב ומתלונן...</p><p class="txt sub">🎬 סיפור B: יוסי מקשיב לשכל+נשמה</p><p class="txt p">יוסי אומר: "השכל צודק, וגם הנשמה מתרגשת!" הוא קם בשמחה וחושב: "וואי, איזה כיף! עוד רגע אני אתחבר לה'!" "התפילה תיתן לי כוח ושמחה לכל היום" הוא הולך לבית הכנסת עם חיוך גדול...</p><p class="txt sub">השאלה הגדולה לכיתה:</p><p class="txt p">❓ שני הילדים עשו את אותו הדבר - קמו והלכו לבית הכנסת אבל איך הם הרגישו? מי יהיה מאושר יותר כל היום? מי אלוהים מעדיף - מי שעושה מצוות בכעס או בשמחה?</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">יוסי השכלתן - עושה אבל עצוב</h2><div class="fit"><p class="txt sub">😔 יוסי מקשיב רק לשכל:</p><p class="txt p">"צריך לקום... אבל כמה חבל על השינה"</p><p class="txt p">הוא עושה - אבל בלי שמחה</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/18dCND8FNJa_oxVdYJv50.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">יוסי הנשמתי - עושה בשמחה</h2><div class="fit"><p class="txt sub">😊 יוסי מקשיב לשכל עם הנשמה:</p><p class="txt p">"איזה כיף! עוד רגע אתחבר לה'!"</p><p class="txt p">הוא עושה - עם שמחה גדולה!</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/sgXcAdeOjSEM3464pHewc.png" alt="" loading="lazy"></div></section><section class="slide plain noimg"><div class="content"><h2 class="">🎯 10 מקרים מפורטים למשחק המתקדם</h2><div class="fit"><p class="txt sub">השעון מצלצל</p><p class="txt p"><b>שכל לבד:</b> קם בכעס → יום קשה</p><p class="txt p"><b>שכל+נשמה:</b> קם בשמחה → יום מלא ברכה</p><p class="txt sub">עזרה לאמא במטבח</p><p class="txt p"><b>שכל לבד:</b> "חייב לעזור" → עוזר בעצלות</p><p class="txt p"><b>שכל+נשמה:</b> "איזה כיף לעשות חסד!" → עוזר בשמחה</p><p class="txt sub">לימוד לבחינה</p><p class="txt p"><b>שכל לבד:</b> "חייב לקבל ציון טוב" → לחץ ופחד</p><p class="txt p"><b>שכל+נשמה:</b> "אני רוצה להבין ולהתפתח!" → למידה מהנה</p><p class="txt sub">נתינת צדקה</p><p class="txt p"><b>שכל לבד:</b> "צריך לתת" → נותן בכעס על הכסף</p><p class="txt p"><b>שכל+נשמה:</b> "איזה זכות לעזור!" → נותן בשמחה</p><p class="txt sub">כיבוד הורים</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">🎯 10 מקרים מפורטים למשחק המתקדם (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p"><b>שכל לבד:</b> "זה מה שצריך" → מכבד בכפייה</p><p class="txt p"><b>שכל+נשמה:</b> "אני אוהב אותם!" → מכבד באהבה</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">עוד מקרים למשחק</h2><div class="fit"><p class="txt sub">תפילה במניין</p><p class="txt p"><b>שכל לבד:</b> "חייב להשלים מניין" → מתפלל בלי כוונה</p><p class="txt p"><b>שכל+נשמה:</b> "מדבר עם ה'!" → מתפלל בכוונה</p><p class="txt sub">שמירת שבת</p><p class="txt p"><b>שכל לבד:</b> "אסור לי לעשות" → מרגיש מוגבל</p><p class="txt p"><b>שכל+נשמה:</b> "יום מלכה מיוחד!" → נהנה מהקדושה</p><p class="txt sub">אמירת ברכה</p><p class="txt p"><b>שכל לבד:</b> "צריך לברך לפני אוכל" → אומר מהר</p><p class="txt p"><b>שכל+נשמה:</b> "מודה לה' על הטוב!" → מברך בכוונה</p><p class="txt sub">לימוד תורה</p><p class="txt p"><b>שכל לבד:</b> "חייב ללמוד" → לומד בעצלות</p><p class="txt p"><b>שכל+נשמה:</b> "התורה היא חיי!" → לומד בהתלהבות</p><p class="txt sub">סליחה לחבר</p></div></div></section><section class="slide plain noimg"><div class="content"><h2 class="">עוד מקרים למשחק (הֶמְשֵׁךְ 2/2)</h2><div class="fit"><p class="txt p"><b>שכל לבד:</b> "זה הדבר הנכון" → סולח בכעס</p><p class="txt p"><b>שכל+נשמה:</b> "אני רוצה שלום!" → סולח באהבה</p></div></div></section><section class="slide plain"><div class="content"><h2 class="">🎭 פורמט המשחק החדש</h2><div class="fit"><p class="txt sub">שלב א&#x27;: הצגת המקרה</p><p class="txt p">מורה מקריא את המקרה הבסיסי</p><p class="txt sub">שלב ב&#x27;: שלוש הדמויות עונות</p><p class="txt p">קבוצות נותנות תשובות (גוף/שכל/נשמה)</p><p class="txt sub">שלב ג&#x27;: שני הסיפורים</p><p class="txt p">מורה מספר את שני הגרסאות:</p><p class="txt li">• "מה יקרה אם יוסי יעשה רק עם השכל?"</p><p class="txt li">• "מה יקרה אם יוסי יעשה עם שכל+נשמה?"</p><p class="txt sub">שלב ד&#x27;: השאלות לכיתה</p><p class="txt li">• "איך כל יוסי ירגיש?"</p><p class="txt li">• "מי יהיה מאושר יותר?"</p><p class="txt li">• "מה ה' מעדיף?"</p><p class="txt li">• "איך אתם רוצים לעשות מצוות?"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/v8lmRpx004Rp3YHdDI50O.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">📊 מערכת ניקוד מתקדמת</h2><div class="fit"><p class="txt sub">נקודות רגילות:</p><p class="txt p">זיהוי נכון של רגש = <b>1 נקודה</b></p><p class="txt p">הסבר למה זה טוב/רע = <b>2 נקודות</b></p><p class="txt p">דוגמה אישית = <b>3 נקודות</b></p><p class="txt sub">נקודות בונוס:</p><p class="txt p">ציטוט פסוק על שמחה במצוות = <b>5 נקודות</b></p><p class="txt p">רעיון יצירתי איך לעורר שמחה = 4 נקודות</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/DGFKBsS4RfiQq43PJE1MT.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">המצוות הכבדות</h2><div class="fit"><p class="txt sub">😰 כשעושים מצוות רק עם השכל:</p><p class="txt p">מצוות = משימות כבדות ומתישות</p><p class="txt p">"אוף, עוד דבר שחייב לעשות..."</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/GC8B0G5zc7-UM1fgV6Kxe.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">המצוות השמחות</h2><div class="fit"><p class="txt sub">😍 כשעושים מצוות עם שכל+נשמה:</p><p class="txt p">מצוות = מתנות ויהלומים יקרים!</p><p class="txt p">"איזה כיף! עוד הזדמנות להתחבר לה'!"</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/TZgUsgwcjjTDdTvpLTqqQ.png" alt="" loading="lazy"></div></section><section class="slide plain"><div class="content"><h2 class="">🏆 המסר המרכזי של המשחק</h2><div class="fit"><p class="txt sub">💎 הסוד הגדול:</p><p class="txt p">השכל אומר לנו <b>מה</b> לעשות ✓</p><p class="txt p">אבל הנשמה אומרת לנו <b>איך</b> לעשות! ✨</p><p class="txt p"><b>עם שמחה = חיים מאושרים!</b></p><p class="txt p"><b>בלי שמחה = חיים קשים!</b></p><p class="txt p">🎯 המשחק המתקדם הזה יביא לפריצת דרך אמיתית אצל הילדים כי הוא מראה שהבעיה היא לא <b>מה</b> לעשות אלא <b>איך</b> לעשות!</p><p class="txt p">זה מועצם במיוחד לגילאי יסודי שמתחילים להרגיש שמצוות זה "חובות כבדות" - המשחק יראה להם שזה יכול להיות ההפך הגמור! 🚀</p></div></div><div class="pic"><img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/2u4dd0h6zyv5ciz/generated-images/2AIMwJCaYuCunECvDoViC.png" alt="" loading="lazy"></div></section></div><div id="bar"></div><div id="hint">חיצים / לחיצה – מעבר · F – מסך מלא · M – שיר<a href="https://www.kol-toda.co.il/t/iyun.html">← למדור מאמרים ונושאים</a> · <a href="https://gamma.app/docs/720804ax8igoxi7" target="_blank" rel="noopener">פתיחה בגאמה</a> · <a href="https://www.kol-toda.co.il/">הקול החמישי – חומרי לימוד חינם</a></div><audio id="player" preload="none"></audio><script>
+const SONGS={}, NAMES=[];
+const s=[...document.querySelectorAll('.slide')];let i=0;
+const player=document.getElementById('player');let curBtn=null;
+document.querySelectorAll('.play').forEach(b=>{if(!SONGS[b.dataset.song])b.classList.add('empty');else b.parentNode.querySelector('.lbl').textContent='🎵 '+(NAMES[b.dataset.song-1]||'')});
+function stopSong(){player.pause();try{player.currentTime=0}catch(e){}if(curBtn){curBtn.classList.remove('on');curBtn.querySelector('.ico').textContent='▶';curBtn.querySelector('.ring').style.strokeDashoffset=276.5}curBtn=null}
+function toggle(b){if(curBtn===b){stopSong();return}stopSong();player.src=SONGS[b.dataset.song];player.play();curBtn=b;b.classList.add('on');b.querySelector('.ico').textContent='■'}
+player.addEventListener('timeupdate',()=>{if(curBtn&&player.duration)curBtn.querySelector('.ring').style.strokeDashoffset=276.5*(1-player.currentTime/player.duration)});
+player.addEventListener('ended',()=>{const b=curBtn;stopSong();if(b){b.querySelector('.ico').textContent='⏰';b.classList.add('done');setTimeout(()=>{b.querySelector('.ico').textContent='▶';b.classList.remove('done')},4000)}});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();toggle(b)}));
+function over(f){return f.scrollHeight>f.clientHeight+2||f.scrollWidth>f.clientWidth+2}
+function shrink(f,sl,min,start){let fs=start||(sl.classList.contains('answer')?40:46);f.style.setProperty('--fs',fs+'px');
+ while(over(f)&&fs>min){fs-=1;f.style.setProperty('--fs',fs+'px')}return fs}
+// 6.12.2026: never cut text – smaller image, then no image, then two columns, and only then smaller letters
+function fitText(sl){const f=sl.querySelector('.fit');if(!f)return;sl.classList.remove('narrow','nopic','cols');
+ shrink(f,sl,30);if(!over(f))return;
+ if(sl.querySelector('.pic')){sl.classList.add('narrow');shrink(f,sl,30);if(!over(f))return;
+  sl.classList.remove('narrow');sl.classList.add('nopic');shrink(f,sl,30);if(!over(f))return}
+ sl.classList.add('nopic','cols');shrink(f,sl,26,40);if(!over(f))return;
+ shrink(f,sl,16,26)}
+function fit(){const k=Math.min(innerWidth/1600,innerHeight/900)*0.97;document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${k})`}
+function go(n){stopSong();i=Math.max(0,Math.min(s.length-1,n));s.forEach((e,j)=>e.classList.toggle('on',j==i));fitText(s[i]);
+ const nx=s[i+1]&&s[i+1].querySelector('img');if(nx)nx.loading='eager';
+ document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+addEventListener('keydown',e=>{if(['ArrowLeft','PageDown',' ','Enter'].includes(e.key))go(i+1);
+ else if(['ArrowRight','PageUp','Backspace'].includes(e.key))go(i-1);
+ else if(e.key=='Home')go(0);else if(e.key=='End')go(s.length-1);
+ else if(['m','M','צ'].includes(e.key)){const b=s[i].querySelector('.play:not(.empty)');if(b)toggle(b)}
+ else if(e.key=='f'||e.key=='F'||e.key=='כ'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+addEventListener('click',e=>{if(e.target.closest('a,.play'))return;go(e.clientX<innerWidth/2?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=e.target.closest('.play,a')?null:e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(d>0?i+1:i-1);tx=null});
+addEventListener('hashchange',()=>{const n=(parseInt(location.hash.slice(1))||1)-1;if(n!=i)go(n)});
+addEventListener('resize',()=>{fit();fitText(s[i])});fit();
+document.fonts&&document.fonts.ready.then(()=>fitText(s[i]));
+go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
