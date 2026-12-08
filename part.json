@@ -4769,6 +4769,12 @@
    "noindex": true
   },
   {
+   "path": "tefila-seder-noam.html",
+   "title": "סדר התפילה – בית ספר נועם: כל הדפים במצגת אחת",
+   "description": "",
+   "noindex": true
+  },
+  {
    "path": "tefila-seder.html",
    "title": "סדר התפילה – מצגת אחת מברכות השחר ועד ערבית",
    "description": "",
@@ -5742,8 +5748,8 @@
    "noindex": true
   }
  ],
- "n_pages": 979,
+ "n_pages": 980,
  "lastmod": "2026-12-08",
- "source": "964687b5a740abde42023719f15efbc0d7c99d1c",
- "context": "0237673013ebd3db"
+ "source": "120468e59c9296af75f6573626b483778a69c865",
+ "context": "6881670fb1628a27"
 }
