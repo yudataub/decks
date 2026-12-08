@@ -4622,6 +4622,24 @@
    "noindex": true
   },
   {
+   "path": "siddur-boker.html",
+   "title": "סדור התפלה לבוקר – שחרית לימות החול",
+   "description": "",
+   "noindex": true
+  },
+  {
+   "path": "siddur-min-halev.html",
+   "title": "שחרית מן הלב – סידור עם פירוש",
+   "description": "",
+   "noindex": true
+  },
+  {
+   "path": "siddur-vered.html",
+   "title": "תפלה מוורד שלי – סידור מצויר לילדים",
+   "description": "",
+   "noindex": true
+  },
+  {
    "path": "sk59ucn6n3jb4ab.html",
    "title": "סעודת ברית מילה - משמעות ומנהגים",
    "description": "",
@@ -5748,8 +5766,8 @@
    "noindex": true
   }
  ],
- "n_pages": 980,
+ "n_pages": 983,
  "lastmod": "2026-12-08",
- "source": "a88005a16ecfcef079ae4bc5c290da0157492a2c",
+ "source": "f1e41ae437b12109f1c00c3dc793471c17fc9c9d",
  "context": "48bc2db6dcd40b76"
 }
