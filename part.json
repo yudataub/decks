@@ -5354,6 +5354,36 @@
    "noindex": true
   },
   {
+   "path": "torah-bamidbar.html",
+   "title": "חומש במדבר",
+   "description": "",
+   "noindex": true
+  },
+  {
+   "path": "torah-bereshit.html",
+   "title": "חומש בראשית",
+   "description": "",
+   "noindex": true
+  },
+  {
+   "path": "torah-devarim.html",
+   "title": "חומש דברים",
+   "description": "",
+   "noindex": true
+  },
+  {
+   "path": "torah-shemot.html",
+   "title": "חומש שמות",
+   "description": "",
+   "noindex": true
+  },
+  {
+   "path": "torah-vayikra.html",
+   "title": "חומש ויקרא",
+   "description": "",
+   "noindex": true
+  },
+  {
    "path": "tsesxn0in4ivo9b.html",
    "title": "אושא - העיר שהצילה את התורה!",
    "description": "",
@@ -6408,8 +6438,8 @@
    "noindex": true
   }
  ],
- "n_pages": 1090,
+ "n_pages": 1095,
  "lastmod": "2026-12-08",
- "source": "39fde8bb9e90bc5a2c00f9e2875fb03645c67511",
+ "source": "edb90d6d088d92dbf2cc145c1b28c956ae347e28",
  "context": "456e30b29ed8881e"
 }
